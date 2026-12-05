@@ -21,7 +21,7 @@ narration:
 
 I've got a lot of time for Peter Gabriel. Ever since his early days with Genesis he's kept reinventing himself, and he was what the AI crowd would now call multi-modal long before anyone had coined the term, as much a force in visual storytelling as in sound. So when a new interview with him popped up on YouTube this week, I was all ears.
 
-It was with Rick Beato, which made it a double treat. Rick does long, unhurried interviews, and being a musician and producer himself he tends to ask far more interesting questions than your run-of-the-mill journalist. At one point the two of them were talking about studio effects, drifted on to AI, and Gabriel said this:
+It was with [Rick Beato](https://youtu.be/CtxuF6wESZA), which made it a double treat. Rick does long, unhurried interviews, and being a musician and producer himself he tends to ask far more interesting questions than your run-of-the-mill journalist. At one point the two of them were talking about studio effects, drifted on to AI, and Gabriel said this:
 
 > "...all algorithms I think in the end will do everything better than we do given time... but I love the idea that nothing is off limits.
 >
