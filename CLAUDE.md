@@ -1,5 +1,21 @@
 # CLAUDE.md
 
+## Git sync: do this first, every session
+
+A scheduled job also pushes to master from a Linux machine (the daily news archive). This copy may be behind at any time.
+
+Before editing anything:
+1. Check for .git/index.lock. If it exists, stop and tell Steve.
+2. Run git status. If there are uncommitted changes, stop and tell Steve before pulling. Don't stash, reset or discard them.
+3. If the working tree is clean, run git pull --rebase.
+
+Before every push:
+1. Run git pull --rebase again, because the job may have pushed in the meantime.
+2. If the rebase stops on a conflict, run git rebase --abort and tell Steve. Never resolve a conflict by dropping or overwriting someone else's commits.
+3. Never force-push.
+
+Files the archive job writes are not to be edited by hand. Their location will be added here when the job is built.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project
