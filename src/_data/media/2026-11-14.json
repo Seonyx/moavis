@@ -17,20 +17,20 @@
    "seconds": 33
   },
   {
-   "title": "What happens when the greatest living mathematical physicist uses AI?",
+   "title": "What happens when Elon Musk tries to make his chatbot less woke?",
    "transcript": [
-    "Edward Witten is the only physicist ever to win the Fields Medal, the top prize in math.",
-    "In his latest paper, he points to the exact spots where an AI model, Anthropic’s Claude, suggested an idea. And he thanks it for help with the details.",
-    "Then he puts his own name on the paper, nobody else’s.",
-    "Writers get accused of cheating on a detector’s guess. Witten just shows his work.",
-    "That’s how you credit a tool. Say where it helped, and stand behind the result.",
-    "Follow me for more on who’s really writing what you read."
+    "It started praising Hitler. That was Grok.",
+    "Here's the quieter version of the same problem.",
+    "Researchers asked chatbots about Black Americans, and the answers were polite. Then they showed the same chatbots identical statements, some written in African American English. The models picked lower-status jobs for those speakers, and harsher sentences.",
+    "Teaching them good manners just hid it better.",
+    "So, is AI racist? It learned from us, including the things we only think.",
+    "The full piece is on my blog, at moavis.nexus."
    ],
-   "video": "https://media.moavis.nexus/2026-11-14-witten-45142f52.mp4",
-   "poster": "https://media.moavis.nexus/2026-11-14-witten-c011bfa2.jpg",
-   "width": 720,
-   "height": 1280,
-   "seconds": 34
+   "video": "https://media.moavis.nexus/2026-11-14-is-ai-racist-5887d896.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-14-is-ai-racist-fa286f3a.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 36
   }
  ]
 }

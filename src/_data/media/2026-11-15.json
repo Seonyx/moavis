@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-15",
+ "videos": [
+  {
+   "title": "What happens when the greatest living mathematical physicist uses AI?",
+   "transcript": [
+    "Edward Witten is the only physicist ever to win the Fields Medal, the top prize in math.",
+    "In his latest paper, he points to the exact spots where an AI model, Anthropic’s Claude, suggested an idea. And he thanks it for help with the details.",
+    "Then he puts his own name on the paper, nobody else’s.",
+    "Writers get accused of cheating on a detector’s guess. Witten just shows his work.",
+    "That’s how you credit a tool. Say where it helped, and stand behind the result.",
+    "Follow me for more on who’s really writing what you read."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-14-witten-45142f52.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-14-witten-c011bfa2.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 34
+  },
+  {
+   "title": "Here's a question worth asking whenever AI makes the headlines. Who was holding it?",
+   "transcript": [
+    "My weekly roundup of stories from the world of AI writing and publishing is out now. And this week, story after story said the same thing.",
+    "When the machine did something ugly, there was a person standing right behind it. From accused novelists to school library shelves, someone pointed the software at the job. And someone was supposed to check its work, and didn't.",
+    "Blaming the machine is easy, it's also usually wrong.",
+    "For the whole shebang, visit maureenavis.substack.com."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-15-trained-on-us-74a38897.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-15-trained-on-us-d8df9ba7.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 32
+  }
+ ]
+}
