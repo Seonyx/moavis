@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-08",
+ "title": "What happens when AI reads human writing and asks if it's right, instead of who wrote it?",
+ "transcript": [
+  "Google DeepMind has tried it. Its AI rewrote tens of thousands of published math and computer science papers in a language called Lean, so a computer can check every step.",
+  "One outside count says about one paper in twenty-five failed on a key claim.",
+  "But DeepMind warns they aren't proof the papers are wrong. If the AI drops one word, like positive, a true theorem can turn false.",
+  "The machine finds problems. A person still decides if the fault is in the paper, or the translation.",
+  "Follow for more daily AI writing news."
+ ],
+ "video": "https://media.moavis.nexus/2026-12-08-deepmind-1251f9b5.mp4",
+ "poster": "https://media.moavis.nexus/2026-12-08-deepmind-5adf2ec0.jpg",
+ "width": 720,
+ "height": 1280,
+ "seconds": 33
+}

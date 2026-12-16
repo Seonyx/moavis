@@ -25,7 +25,7 @@ eleventyExcludeFromCollections: true
             <summary>{{ month.dateObj | monthName }} {{ month.dateObj | year }} <span class="picks-count">({{ month.count }} stories)</span></summary>
             <ul>
                 {% for d in month.days %}
-                <li><a href="{{ d.url }}">{{ d.dateObj | readableDate }}</a> <span class="picks-count">({{ d.picks.length }})</span></li>
+                <li><a href="{{ d.url }}">{{ d.dateObj | readableDate }}</a> <span class="picks-count">({{ d.picks.length }}{% if d.video %}, video{% endif %})</span></li>
                 {% endfor %}
             </ul>
         </details>
