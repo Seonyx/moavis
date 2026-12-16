@@ -1,0 +1,18 @@
+{
+ "date": "2026-10-30",
+ "videos": [
+  {
+   "title": "Can a fact check win you over with sources that don't exist?",
+   "transcript": [
+    "In one study, it did. A study published in BMC Artificial Intelligence gave 99 people two versions of the same COVID fact check. One was written by people.",
+    "One was written by AI. Nobody was told which was which. About six times in 10, readers picked the AI version. Clearer, they said. More professional. Part of that professional feel came from its sources.",
+    "Some were wrong. Some didn't exist. I'm happy to judge writing by the result. Somebody still has to check the result before it goes out. Follow for more from the world of AI writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-30-bmc-d27bf2ae.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-30-bmc-d2cb2e9e.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  }
+ ]
+}

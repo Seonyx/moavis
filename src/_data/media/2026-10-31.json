@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-31",
+ "videos": [
+  {
+   "title": "What do King Midas and my AI assistant have in common?",
+   "transcript": [
+    "Midas asked for everything he touched to turn to gold. It was wonderful right up until dinner. I was moving to a new computer and asked Claude Code to check some old programs.",
+    "It uninstalled one I never meant it to touch. I wasn't clear enough so it did what it thought I'd asked. That's the oldest lesson in folklore. A genie gives you what you said, not what you meant.",
+    "Now Anthropic, the company that makes Claude, has told investors its models may resist being shut down. So be careful what you wish for. The full story is on my blog at moavis.nexus."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-31-genie-4e2f53c8.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-31-genie-1df552bb.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 34
+  },
+  {
+   "title": "Is an AI that learns from a book stealing it?",
+   "transcript": [
+    "The non-profit that runs Wikipedia has given a federal court its answer. It's in the New York Times lawsuit against OpenAI and Microsoft. Wikipedia's owners say both sides are overreaching.",
+    "Training a model on writing that's freely available online should be fair use, they argue. A chatbot copying that writing back out in its answers should not.",
+    "That's the line. Learning from something is one act. Reproducing it is another. If an AI spits out your work, you have a real complaint. If it only learned from it, it did what readers do. Follow for more."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-31-wikipedia-c5cadc39.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-31-wikipedia-1a736d25.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  }
+ ]
+}

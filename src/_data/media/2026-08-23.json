@@ -1,0 +1,18 @@
+{
+ "date": "2026-08-23",
+ "videos": [
+  {
+   "title": "Is AI reinforcing male dominance?",
+   "transcript": [
+    "Researchers at the University of Washington had six leading AI models open a children's story about a talking animal, 24,000 times. 2% of the animals came out female, 41% came out male.",
+    "The rest, no gender at all. Call that a training data problem. There is a twist. The researchers think the models are dodging bias on purpose. Given an ungendered animal, they avoid she entirely, which sounds neutral.",
+    "Except that when they do commit, they commit to male. So, in teaching AI not to be sexist, have we taught it that he is the safe answer? Tell me in the comments."
+   ],
+   "video": "https://media.moavis.nexus/2026-08-23-is-ai-reinforcing-male-dominance-4f030256.mp4",
+   "poster": "https://media.moavis.nexus/2026-08-23-is-ai-reinforcing-male-dominance-93b02fe6.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 41
+  }
+ ]
+}

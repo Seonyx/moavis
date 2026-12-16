@@ -1,0 +1,21 @@
+{
+ "date": "2026-10-29",
+ "videos": [
+  {
+   "title": "Santiago Schnell was Dartmouth’s provost. So what actually cost him his job?",
+   "transcript": [
+    "An AI detector flagged his writing first. But the faculty committee that investigated decided not to trust the detector.",
+    "Instead, they read his logs from the university’s Claude account. Then they checked what each publisher required him to disclose.",
+    "What they found was a gap. He used AI to substantially edit published work. His disclosures said a lot less.",
+    "That gap is what ended it.",
+    "So use the tools. Then say so. All of it.",
+    "Follow me for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-29-santiago-6a77dfa5.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-29-santiago-feef728e.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 34
+  }
+ ]
+}

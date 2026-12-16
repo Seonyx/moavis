@@ -1,0 +1,18 @@
+{
+ "date": "2026-10-06",
+ "videos": [
+  {
+   "title": "What does OpenAI's new watermark actually prove?",
+   "transcript": [
+    "OpenAI is putting a hidden signal into ChatGPT text in Europe, tucked inside its choice of words. European law says AI writing has to be identifiable. Here's the catch, and it comes from OpenAI itself.",
+    "The mark can't tell you who wrote something or whether it's true, but swap enough words and it fades, and only approved researchers get the tool that reads it.",
+    "So what does it prove? That a machine was in the room. Whether the writing is any good is still up to you. Follow for more on AI and writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-06-openai-6b5073cb.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-06-openai-9e8ed279.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 33
+  }
+ ]
+}

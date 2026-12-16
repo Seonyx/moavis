@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-17",
+ "videos": [
+  {
+   "title": "Why do so many people think AI is all hype?",
+   "transcript": [
+    "Usually because they barely tried it. They climbed a few feet up the mountain, got a dull answer, and went home to report that the view was nothing special.",
+    "Mathematicians are much further up. AI is now finding proofs for problems experts were stuck on for years. And some of them sound thrilled. The great mathematician Alexander Grothendieck had a picture for this.",
+    "You can climb down one mountain and slog up the next. Or you can let the sea rise between the peaks and sail across. Read the full post on my blog at moavis.nexus. Bring good shoes."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-17-mountain-bd0d71d9.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-17-mountain-2f98d654.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  },
+  {
+   "title": "Did the Michelin Guide let an AI write up its new Dallas restaurants?",
+   "transcript": [
+    "D Magazine thinks so. A detector flagged the text, and two Carnegie Mellon researchers traced the grammar to an older ChatGPT model. Michelin says no AI was involved.",
+    "Here's the thing. The inspectors still seem to have eaten the food. That judgment is what the Guide sells. What went wrong is that nobody read the words.",
+    "One entry says a taqueria's generous portions show its creativity. Using AI to draft isn't the scandal. Publishing it unread is. Follow for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-17-michelin-d90ec361.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-17-michelin-31514102.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 35
+  }
+ ]
+}

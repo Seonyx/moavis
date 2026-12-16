@@ -1,0 +1,19 @@
+{
+ "date": "2026-10-01",
+ "videos": [
+  {
+   "title": "Can an AI make your petition more persuasive?",
+   "transcript": [
+    "Change.org tried it. In 2023, it added a button that writes your petition for you. Researchers at Cornell University compared one and a half million petitions before and after.",
+    "With the AI, petitions got longer and more alike. Suddenly, the titles wanted to \"mandate\" and \"urge\". They did no better, gaining no more signatures and no more comments.",
+    "The likely reason is that people sign because a friend sends them the link and you're less likely to send something a human didn't write. The machine can draft, but someone still has to mean it.",
+    "Follow for more on what AI is doing to writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-01-org-f9372065.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-01-org-068d1ad3.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 37
+  }
+ ]
+}

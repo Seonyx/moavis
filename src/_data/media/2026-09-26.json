@@ -1,0 +1,31 @@
+{
+ "date": "2026-09-26",
+ "videos": [
+  {
+   "title": "How do you stop a flood of junk books when you can't read them all?",
+   "transcript": [
+    "Amazon's answer is a speed limit. Authors on Kindle Direct Publishing can now create two new titles per format each week. It used to be 10. Amazon hasn't blamed AI, but most people assume that's the target.",
+    "The rule doesn't ask who or what wrote your book. It doesn't judge quality. It only notices how fast you're going. I write novels with AI help, and each one takes months and a human edit, so this move costs me nothing.",
+    "If you were shoveling, though, it won't be so cheap. Follow me for more on AI and books."
+   ],
+   "video": "https://media.moavis.nexus/2026-09-26-amazon-351b8c72.mp4",
+   "poster": "https://media.moavis.nexus/2026-09-26-amazon-e3671af9.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 34
+  },
+  {
+   "title": "Is AI just a photocopier for other people's work?",
+   "transcript": [
+    "Mostly no. Models learn the patterns of language, but most of what they read leaves no copy behind. The exception is famous song lyrics. They appear online so often a model can nearly memorize them.",
+    "And in the lawsuits, word-for-word copies usually took real effort. Long chunks of the original in the prompt and tens of thousands of retries according to OpenAI.",
+    "When I borrow a line, I don't choose from a thousand options. I use the ones stuck in my head. Honestly, I'm the bigger parrot. The full argument is on my blog. Link is in the bio."
+   ],
+   "video": "https://media.moavis.nexus/2026-09-26-parrot-2136990f.mp4",
+   "poster": "https://media.moavis.nexus/2026-09-26-parrot-672d7a0e.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 36
+  }
+ ]
+}

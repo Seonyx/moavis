@@ -1,0 +1,18 @@
+{
+ "date": "2026-10-10",
+ "videos": [
+  {
+   "title": "What does a bank hack in South Korea have to do with the AI on your laptop?",
+   "transcript": [
+    "Hackers used a free AI tool, one anyone can download, to hit seven Korean financial firms. That hands regulators a frightening story. I've seen this movie before.",
+    "Online poker sites started demanding your passport. Then crypto exchanges did the same. Both times, the rules came from a global body nobody elected. My bet is AI comes next.",
+    "ID checks for the big models. Open source AI cast as the villain. So learn to run AI on your own machine while there's still time. The full argument is on my blog at moavis.nexus."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-10-korea-75b23109.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-10-korea-4d7d3940.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 37
+  }
+ ]
+}

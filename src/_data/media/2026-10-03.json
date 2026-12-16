@@ -1,0 +1,31 @@
+{
+ "date": "2026-10-03",
+ "videos": [
+  {
+   "title": "What does Google want from websites that use AI to write?",
+   "transcript": [
+    "Not a ban. A human reader. Google has updated its advice to site owners. It explains that AI tools don't look facts up. They predict the next likely word, so sometimes they make things up.",
+    "The fix it asks for is simple: a person checks everything before it goes live. The article, the page title, even the image descriptions. Anyone who has worked with an editor will recognize that.",
+    "It's called editing. It always was. Here's the part Google left out though, its own AI answers in search get no mention. Follow for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-03-google-afc6a697.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-03-google-94da5707.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 37
+  },
+  {
+   "title": "What happens when a professor hides the word Madagascar inside an essay question?",
+   "transcript": [
+    "At Alcorn State University, a midterm on the Industrial Revolution carried a secret line in white text. Students couldn't see it. A chatbot could. It told the AI to mention Madagascar.",
+    "32 of 35 students handed in essays that did, so at least 32 of them never read their own work. That's leaning back, letting the machine drive. Leaning forward means reading the draft, arguing with it and prompting again.",
+    "I wrote more about the difference on my weekly blog post at moavis.nexus."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-03-gps-aee3a300.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-03-gps-7a762e4f.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  }
+ ]
+}

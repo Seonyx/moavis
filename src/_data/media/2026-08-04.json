@@ -1,0 +1,18 @@
+{
+ "date": "2026-08-04",
+ "videos": [
+  {
+   "title": "Mexico's AI University Scandal",
+   "transcript": [
+    "Mexico's biggest university ran its entrance exam online, and AI watched every candidate through their own webcam. Then, the results came in. Top scores jumped from 3.5% to 16.",
+    "In medicine, from 9 to 30. The university threw out 3,000 papers. One researcher thinks the real number is closer to half. But here's the thing. The same system was cutting honest students off mid-exam.",
+    "Background noise, power cuts. One studied a year and never finished. 58,000 people now retake it. Classes start Monday."
+   ],
+   "video": "https://media.moavis.nexus/2026-08-04-mexico-s-ai-university-scandal-7d3b761a.mp4",
+   "poster": "https://media.moavis.nexus/2026-08-04-mexico-s-ai-university-scandal-312c0c8d.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 42
+  }
+ ]
+}

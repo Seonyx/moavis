@@ -1,0 +1,18 @@
+{
+ "date": "2026-08-11",
+ "videos": [
+  {
+   "title": "How do you know if a machine helped write something?",
+   "transcript": [
+    "Schools bought software to answer that. Yale, Johns Hopkins, Vanderbilt, and Georgetown have since switched theirs off, or locked them down. MIT says the tools don't work.",
+    "OpenAI shut down its own. Turnitin says a score should never be the only reason to punish a student. Then I read a report about all of this. At the bottom, one line.",
+    "AI helped write it. Humans checked it. That's how you know. Somebody tells you."
+   ],
+   "video": "https://media.moavis.nexus/2026-08-11-how-do-you-know-if-a-machine-helped-write-something-withs-5472345d.mp4",
+   "poster": "https://media.moavis.nexus/2026-08-11-how-do-you-know-if-a-machine-helped-write-something-withs-218ae3a9.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 27
+  }
+ ]
+}
