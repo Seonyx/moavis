@@ -15,7 +15,8 @@ Before every push:
 3. Never force-push.
 
 Files the archive job writes are not to be edited by hand: everything in `src/_data/picks/`
-(one `YYYY-MM-DD.json` per day). The job runs on Nobby, commits through the GitHub API with
+and `src/_data/media/` (one `YYYY-MM-DD.json` per day in each). The media files only hold details
+of Mo's daily videos; the videos and stills are in Cloudflare R2 (`media.moavis.nexus`), never in this repo. The job runs on Nobby, commits through the GitHub API with
 messages starting `picks:`, and touches nothing else. To correct a day, fix the source file on
 Nobby, or the job will overwrite the change. The archived summaries are exempt from the
 no-em-dash rule, which covers new writing in Mo's voice.
@@ -73,7 +74,8 @@ src/
     site.json            # site-wide metadata (name, url, GA id, feed url, OG image)
     categoryLabels.json  # slug -> display name map for blog categories
     picks/               # daily picks data, written by the archive job
-    pickDays.js          # loads picks/, newest day first
+    media/               # daily video details, written by the archive job
+    pickDays.js          # loads picks/ and media/, newest day first
     pickMonths.js        # the same days grouped by month
   _includes/
     layouts/             # base.njk, page.njk, post.njk

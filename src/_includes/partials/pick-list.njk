@@ -1,3 +1,7 @@
+{% include "partials/day-video.njk" %}
+
+{% if day.picks.length %}
+{% if day.video %}<h2 class="picks-subheading">The day's stories</h2>{% endif %}
 <p class="picks-note">News about AI, writing and publishing, gathered each morning for Mo's newsletter. Stories are chosen and summarised by AI; each headline links to the original article.</p>
 
 {% for pick in day.picks %}
@@ -7,3 +11,4 @@
     <p class="pick-summary">{{ pick.summaryHtml | safe }}{% if pick.headline_only %} <span class="pick-caveat">(Summary based on the headline only.)</span>{% endif %}</p>
 </article>
 {% endfor %}
+{% endif %}
