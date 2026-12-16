@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-15",
+ "picks": [
+  {
+   "headline": "Striking Findings From 2026",
+   "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+   "outlet": "Pew Research Center",
+   "published": "2026-12-15",
+   "summary": "Pew's year-end roundup finds that more than a third of webpages published since ChatGPT's late-2022 launch show signs of AI authorship, based on a machine-learning analysis of nearly half a million English-language pages conducted in July 2026."
+  },
+  {
+   "headline": "More than 1 in 3 webpages published after ChatGPT show signs of AI authorship",
+   "url": "https://www.pewresearch.org/chart/more-than-1-in-3-webpages-published-after-chatgpt-show-signs-of-ai-authorship/",
+   "outlet": "Pew Research Center",
+   "published": "2026-12-14",
+   "summary": "The standalone chart backing Pew's year-end finding, showing that more than a third of webpages published after ChatGPT's release carry detectable signs of AI authorship."
+  },
+  {
+   "headline": "Meta's Project Vellum: Up to 20 Million Books for AI",
+   "url": "https://www.eweek.com/news/meta-project-vellum-ai-training-books/",
+   "outlet": "eWeek",
+   "published": "2026-12-14",
+   "summary": "Internal records unsealed in copyright litigation show Meta explored buying and scanning up to 20 million physical books for AI training, with staff weighing $20 million to $80 million to acquire 1 million books in one to two weeks. Authors and publishers argue Meta bought print copies instead of licensing reproduction rights, while Meta defends fair use."
+  },
+  {
+   "headline": "World's richest man Elon Musk's SpaceX sued over claims Grok used pirated books",
+   "url": "https://www.billionaires.africa/2026/12/14/worlds-richest-man-elon-musks-spacex-sued-over-claims-grok-used-pirated-books/",
+   "outlet": "Billionaires.Africa",
+   "published": "2026-12-14",
+   "summary": "Skyhorse Publishing sued SpaceX's AI unit, alleging Grok was trained on pirated copies of its books from shadow libraries including Books3 and Library Genesis, and that SpaceX also bought print books, scanned them and extracted the text. The complaint brings direct and contributory infringement claims plus DMCA violations."
+  },
+  {
+   "headline": "Meta's 'Project Vellum' Scanned Printed Books for Muse AI",
+   "url": "https://aiweekly.co/alerts/metas-project-vellum-scanned-printed-books-for-muse-ai",
+   "outlet": "AI Weekly",
+   "published": "2026-12-14",
+   "summary": "Unsealed court filings describe Meta's \"Project Vellum,\" an industrial-scale effort to buy printed books in bulk, slice off their spines and OCR the pages to train its Muse AI models. Internal slides labeled shadow-library datasets such as LibGen \"Unsafe,\" while a \"Why book scanning?\" deck marked buying, de-spining and scanning as \"Fine\"; Meta eyed up to 20 million books, with one plan to buy about 1 million for $20–$80 million."
+  },
+  {
+   "headline": "Using a Temporary Budget Bill, U.S. Lawmakers Shift Control of the Copyright Office to the White House",
+   "url": "https://publishingperspectives.com/2026/12/using-a-temporary-budget-bill-u-s-lawmakers-shift-control-of-the-copyright-office-to-the-white-house/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-12-14",
+   "summary": "Lawmakers attached H.R. 6028 to a stopgap funding bill, shifting control of the U.S. Copyright Office from the Library of Congress to the White House and giving the President power to appoint and fire the Register of Copyrights. The move could settle litigation over the Trump administration's attempt to fire Register Shira Perlmutter, who had taken a position on AI training at odds with the administration."
+  },
+  {
+   "headline": "Unsealed court papers detail Meta's Project Vellum book scanning for AI",
+   "url": "https://mlq.ai/news/unsealed-court-docs-detail-metas-project-vellum-mass-book-scanning-operation-for-ai-training/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-14",
+   "summary": "Unsealed federal court records detail Meta's \"Project Vellum,\" launched after the June 2025 Bartz v. Anthropic ruling, in which the company pivoted from pirated shadow libraries to buying physical books in bulk, cutting off their spines and scanning the pages to train its models. Authors suing Meta argue the program merely sanitized data ingestion without compensating writers or securing licenses."
+  },
+  {
+   "headline": "Skyhorse Publishing Sues xAI Over Grok Book Training",
+   "url": "https://openclassactions.com/news/ai/skyhorse-publishing-xai-grok-copyright-lawsuit.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-14",
+   "summary": "Skyhorse Publishing chose to sue xAI's SpaceX Super Intelligence entities over Grok's training individually rather than as a class action, seeking statutory damages for its own works. The complaint alleges Grok was trained on pirated copies and that xAI bought print books and scanned them without a license, citing a Musk post about preserving rare books."
+  },
+  {
+   "headline": "Snowflake Sued Over Pirated Books in Arctic AI Training",
+   "url": "https://openclassactions.com/lawsuits/snowflake-arctic-ai-copyright-class-action-lawsuit.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-14",
+   "summary": "A class action filed December 10 alleges Snowflake's Arctic LLMs were trained in part on Books3, a collection of about 196,640 books from a pirate shadow library included in the RedPajama dataset. Six of the named plaintiff's books appear in Books3; as of mid-December there was no response from Snowflake."
+  },
+  {
+   "headline": "Publisher apologizes after falsely crediting historical figures as writers of books they didn't write",
+   "url": "https://www.koreajoongangdaily.com/lifestyle/publisher-apologizes-after-falsely-crediting-historical-figures-as-writers-of-books-they-didnt-write/13022419",
+   "outlet": "koreajoongangdaily",
+   "published": "2026-12-14",
+   "summary": "Korean publisher Motive apologized for falsely crediting King Sejong, Diogenes and other historical figures as authors of books they didn't write, and will halt sales, destroy copies and withdraw its criminal complaint against a critic. The publisher pledged to make clear in future releases whether AI was used."
+  },
+  {
+   "headline": "South Korea publishing group opens AI copyright marketplace",
+   "url": "https://www.mlex.com/mlex/amp/articles/2566457",
+   "outlet": "MLex",
+   "published": "2026-12-14",
+   "summary": "South Korea's largest publishing trade group has opened a trial platform for publishers and AI developers to negotiate licenses for books used in AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "South Korea publishing group opens AI copyright marketplace",
+   "url": "https://www.mlex.com/mlex/articles/2566457/south-korea-publishing-group-opens-ai-copyright-marketplace",
+   "outlet": "MLex",
+   "published": "2026-12-14",
+   "summary": "South Korea's largest publishing trade group has opened a trial platform for publishers and AI developers to negotiate licenses for books used in AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Detection in the Digital Age: How to Recognize AI-Generated Content and Protect Writing Authenticity",
+   "url": "https://joy-pup.com/en/interesting-en/ai-detection-in-the-digital-age-how-to-recognize-ai-generated-content-and-protect-writing-authenticity/",
+   "outlet": "Joy-Pup",
+   "published": "2026-12-14",
+   "summary": "An explainer on how readers, editors and businesses can distinguish human writing from AI-generated content. It describes how AI detectors examine sentence structure, word patterns and predictability, while cautioning that such tools should support rather than replace editorial judgment."
+  },
+  {
+   "headline": "AI-generated LinkedIn posts rise despite platform's crackdown on AI slop",
+   "url": "https://indiantelevision.com/iworld/ai-generated-linkedin-posts-rise-despite-platforms-crackdown-on-ai-slop/",
+   "outlet": "Indian Television Dot Com",
+   "published": "2026-12-15",
+   "summary": "LinkedIn's efforts to curb AI slop haven't reduced the volume of AI-generated posts: GPTZero data cited by Bloomberg shows fully AI-generated posts rose from about 30% in March to 42% in July 2026, and 41% in October. LinkedIn says views on AI-slop posts have fallen 40% since April, reflecting a strategy of limiting distribution rather than banning generative AI."
+  },
+  {
+   "headline": "ChatGPT and the Worked Example Effect: Measuring the Impact of AI on L2 Writing",
+   "url": "https://journals.openedition.org/asp/11621",
+   "outlet": "OpenEdition Journals",
+   "published": "2026-12-14",
+   "summary": "An academic study measuring the impact of ChatGPT on second-language (L2) writing, examining the \"worked example effect\" on learners.",
+   "headline_only": true
+  },
+  {
+   "headline": "'Unprecedented' book scam impossible without officials' knowledge: HC",
+   "url": "https://www.thehansindia.com/news/cities/chennai/unprecedented-book-scam-impossible-without-officials-knowledge-hc-1151718",
+   "outlet": "The Hans India",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court called the alleged AI-generated book scam at Coimbatore's Periyar Arivulagam Library \"unprecedented\" and questioned how it could have occurred without senior officials' knowledge. Roughly 1,800 books from Agal Vilakku Pathippagam allegedly had AI-generated text, fabricated or disputed author names, mismatched ISBNs and inflated prices."
+  },
+  {
+   "headline": "Library book scam: Madras HC questions senior officials' role",
+   "url": "https://t.co/hn40p0G05m",
+   "outlet": "Nation Press",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court voiced serious concern over the AI-generated book procurement scam, questioning whether senior officials were involved while hearing publisher Mohan's bail petition. The court directed police to file a detailed response and furnish the list of allegedly fake books and author details, adjourning the matter to December 17."
+  },
+  {
+   "headline": "AI-Generated Books, Fake Authors and Inflated Prices! Madras High Court Raises Questions Over Tamil Nadu Book Procurement Scam",
+   "url": "https://the420.in/ai-generated-books-fake-authors-and-inflated-prices-madras-high-court-raises-questions-over-tamil-nadu-book-procurement-scam/",
+   "outlet": "The 420.in",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court questioned how the alleged AI-generated book procurement scam at Coimbatore's Periyar Arivulagam Library could have occurred without government officials' knowledge, while hearing publisher Mohan's bail plea. Nearly 1,800 books from Agal Vilakku Pathippagam allegedly contained AI-generated text, fake or disputed author names, mismatched ISBNs and inflated prices."
+  },
+  {
+   "headline": "Madras HC Questions IAS & IPS Officers Over TN Govt Library Book Scam",
+   "url": "https://www.northblocksouthblock.com/madras-hc-questions-ias-ips-officers-over-tn-govt-library-book-scam/",
+   "outlet": "North Block South Block",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court described the library book scam as a \"big mockery\" and questioned the possible involvement of senior IAS and IPS officers while hearing publisher R. Mohan's bail appeal. The Additional Public Prosecutor alleged Mohan had been generating AI-based books for several years and sought time to file a detailed report."
+  },
+  {
+   "headline": "TN Libraries Scam | Madras High Court Asks State To Respond To Bail Plea of Mohan",
+   "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tn-library-scam-mohan-bail-plea-state-response-562527",
+   "outlet": "LiveLaw",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court asked the state to respond to publisher Mohan's bail plea in the Tamil Nadu library scam over allegedly AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "Madras HC probes alleged AI-generated books in library scam",
+   "url": "https://www.edexlive.com/news/madras-high-court-probes-alleged-supply-of-ai-generated-books-to-coimbatore-library-seeks-author-details",
+   "outlet": "EdexLive",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court expressed serious concern over irregularities in procuring books for the Periyar Arivulagam library, calling the fraud unprecedented anywhere in the world. Police alleged publisher Mohan played a significant role in producing and supplying AI-generated books, and the court sought author details, adjourning the matter to December 17."
+  },
+  {
+   "headline": "Book Scam Not Possible Without Officials' knowledge: Madras HC",
+   "url": "https://www.oneindia.com/chennai/book-scam-not-possible-without-officials-knowledge-madras-hc-8288949.html",
+   "outlet": "Oneindia",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court remarked that the \"unprecedented\" fraud in procuring books for the Periyar Arivulagam Library could not have occurred without officials' knowledge. Roughly 1,800 books linked to Agal Vilakku Pathippagam allegedly had AI-generated text, fabricated author names, mismatched ISBNs and inflated prices."
+  },
+  {
+   "headline": "'Big Mockery': Madras High Court Questions IAS, IPS Officers Over Tamil Nadu Library Book Scam",
+   "url": "https://indianmasterminds.com/news/judiciary/madras-high-court-tamil-nadu-library-book-scam-ias-ips-officers-258332/",
+   "outlet": "Indian Masterminds",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court described the alleged library book procurement scam as a \"big mockery\" and questioned the possible involvement of senior IAS and IPS officers while hearing publisher R. Mohan's bail appeal. The Additional Public Prosecutor said Mohan had been generating AI books for several years and sought time to file a detailed report."
+  },
+  {
+   "headline": "Fake book scam: Madras HC questions IAS, IPS officers' involvement",
+   "url": "https://www.dtnext.in/news/tamilnadu/fake-book-scam-madras-hc-questions-ias-ips-officers-involvement",
+   "outlet": "DT Next",
+   "published": "2026-12-14",
+   "summary": "The Madras High Court called the alleged corruption in procuring books for government libraries a \"big mockery\" and questioned the involvement of senior IAS and IPS officials. Publisher R. Mohan's bail was dismissed by the Special Court on December 5, and the Additional Public Prosecutor alleged he had been generating AI books for years."
+  },
+  {
+   "headline": "Some Publishers to Give Their Share of Anthropic Settlement to Authors",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102015-some-publishers-giving-their-share-of-anthropic-settlement-to-authors.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-12-14",
+   "summary": "As payments from the $1.5 billion Anthropic copyright settlement begin, a handful of publishers — including Columbia Global Reports, Wizards of the Coast, She Writes Press and reportedly Amazon Publishing — are forgoing their share so authors can collect the full award of roughly $3,000 per title. The decisions affect only a fraction of the 482,000 books covered by the July-approved settlement."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-08",
+ "picks": [
+  {
+   "headline": "OpenAI's ChatGPT Was Built on Concealed 'Mass Piracy', Authors Tell Court",
+   "url": "https://torrentfreak.com/openais-chatgpt-was-built-on-concealed-mass-piracy-authors-tell-court/",
+   "outlet": "TorrentFreak",
+   "published": "2026-09-07",
+   "summary": "Authors in the consolidated New York litigation against OpenAI and Microsoft moved for summary judgment this week, asking Judge Sidney Stein to rule that OpenAI trained on \"mass piracy\" — torrented LibGen copies it allegedly relabeled \"Books1\" and \"Books2\" to hide their origin, then deleted in 2022. The 194-title filing also cites a 2025 tweet from an OpenAI employee whose stated \"research mission\" was to have GPT write the last two *A Song of Ice and Fire* books, and asks for a finding that Microsoft is vicariously liable."
+  },
+  {
+   "headline": "India says AI cannot author a work, but it can still protect one",
+   "url": "https://www.storyboard18.com/digital/indias-ai-copyright-ruling-human-authorship-key-ws-l-109838.htm",
+   "outlet": "Storyboard18",
+   "published": "2026-09-07",
+   "summary": "India's Copyright Office has ruled, in Stephen Thaler's long-running DABUS test case, that an AI cannot be recognised as an author — but that a work produced with AI can still clear the originality bar and be protected where a human \"caused\" the work to be created. Practitioners describe the causation-based \"mastermind\" test as a workable template for India's advertising, gaming and digital-content economy."
+  },
+  {
+   "headline": "How Often Are Articles in Top Law Reviews Written In Part By AI?",
+   "url": "https://reason.com/volokh/2026/09/07/how-often-are-articles-in-top-law-reviews-written-in-part-by-ai/",
+   "outlet": "Reason (Volokh Conspiracy)",
+   "published": "2026-09-07",
+   "summary": "Stanford's Julian Nyarko ran Pangram AI-detection across 571 articles from the flagship law reviews of the T14, comparing 2020, 2025 and 2026. The share of articles with any AI signal jumped from 3.3% in 2025 to 15.2% in 2026, with one article estimated at 64.6% AI-written — and most of the signal sits in main text and abstracts rather than footnotes."
+  },
+  {
+   "headline": "AI, Authorship, And Risk Management",
+   "url": "https://www.mondaq.com/uk/copyright/1839426/ai-authorship-and-risk-management",
+   "outlet": "Mondaq (Brechin Tindal Oatts)",
+   "published": "2026-09-07",
+   "summary": "Following the collapse of a reported £1.5m Macmillan US (Minotaur) deal for a debut crime novel over AI-authenticity concerns, this piece walks through UK copyright's originality threshold and Section 9(3)'s computer-generated-works provision. It urges publishers to adopt AI policies and warranties, and authors to keep records of their AI \"conversations\" and draft iterations to prove originality — while warning about defamation risk in public accusations."
+  },
+  {
+   "headline": "Algorithm discount fuels human premium",
+   "url": "https://www.chinadaily.com.cn/a/202609/07/WS6a9e1a2de4b06d4aa055cb34.html",
+   "outlet": "China Daily",
+   "published": "2026-09-07",
+   "summary": "A Tencent Research Institute fellow argues that as AI synthesis becomes abundant and near-free, \"the human premium\" emerges — consumers pay more for a human trace, as the \"algorithm discount\" research and the Authors Guild's \"Human Authored\" certification suggest. The piece warns this could yield a K-shaped creative economy, with premiums at the top, collapsing middle prices, and trust — not labor — as the real scarce asset."
+  }
+ ]
+}

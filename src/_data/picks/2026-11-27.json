@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-27",
+ "picks": [
+  {
+   "headline": "How the Next Congress Will Tackle AI Copyright Questions",
+   "url": "https://www.newsweek.com/how-the-next-congress-will-tackle-ai-copyright-questions-12769491",
+   "outlet": "Newsweek",
+   "published": "2026-11-26",
+   "summary": "Newsweek surveys where AI copyright policy may land in the next Congress, noting current law leaves creators without clarity on whether training models on copyrighted work qualifies as fair use. Lawmakers have floated the bipartisan TRAIN Act, which would let creators inspect training records to see whether their work was used. The piece suggests the bipartisan push around AI regulation could finally force the copyright question."
+  },
+  {
+   "headline": "7000 Creators Sign Letter Opposing Australian AI Training Copyright Exemption",
+   "url": "https://freeyork.org/business/australian-ai-copyright-law/",
+   "outlet": "FREEYORK",
+   "published": "2026-11-26",
+   "summary": "More than 7,000 photographers, writers and musicians have signed a statement urging Canberra not to create a copyright exemption that would let AI developers train on creative work without permission. The proposal, aimed at attracting overseas AI investment, would apply only to training carried out inside Australia. Creator groups argue copyright should not be traded away as a bargaining chip for investment."
+  },
+  {
+   "headline": "Scanner AI Launches ScanGo 2 for AI Writing",
+   "url": "https://wisevoter.com/world/2026/11/26/scanner-ai-launches-scango-2",
+   "outlet": "Wisevoter",
+   "published": "2026-11-26",
+   "summary": "Vilnius-based Scanner AI introduced ScanGo 2, a platform that pairs AI-content detection with text \"humanization\" so writers and publishers can check and refine AI-assisted drafts in a single workflow. The tool targets teams producing GPT, Claude and Gemini-assisted copy that needs polishing before publication. No accuracy or benchmark figures were disclosed."
+  },
+  {
+   "headline": "AI in Academic Research: Plagiarism and Disclosure Rules",
+   "url": "https://www.geeky-gadgets.com/rather-than/",
+   "outlet": "Geeky Gadgets",
+   "published": "2026-11-26",
+   "summary": "A guide distinguishing plagiarism from AI disclosure in academic research, arguing that crediting sources and disclosing AI assistance are separate obligations. It notes AI has blurred the line on plagiarism and that universities are struggling to tell AI use apart from academic-integrity breaches. The piece stresses that authors remain responsible for whatever carries their name."
+  },
+  {
+   "headline": "Coral Hart publishes 370 books in twenty months with an AI workflow",
+   "url": "https://foro3d.com/en/2026/noviembre/coral-hart-publica-370-libros-en-veinte-meses-con-un-flujo-de-trabajo.html",
+   "outlet": "Foro3D",
+   "published": "2026-11-26",
+   "summary": "Author Coral Hart has published more than 370 books in twenty months by combining ChatGPT, Claude and Grok into a production pipeline, each model handling a different specialty before an automated editing pass and a final human review. After fourteen years and 96 conventionally written books, Hart's case shows AI-assisted writing scaling into an assembly-line publishing model, while raising questions about quality and authorship."
+  },
+  {
+   "headline": "Scanner AI Introduces ScanGo 2 for AI Detection and Human-Like Content Creation",
+   "url": "https://www.nbcrightnow.com/online_features/press_releases/scanner-ai-introduces-scango-2-for-ai-detection-and-human-like-content-creation/article_a8330a2e-2349-5bd4-9463-7e6c944a85f2.html",
+   "outlet": "NBC Right Now",
+   "published": "2026-11-26",
+   "summary": "Scanner AI has introduced ScanGo 2, its platform combining AI-content detection with human-like content creation.",
+   "headline_only": true
+  },
+  {
+   "headline": "Apple's false news alert shows the risks of AI notification summaries",
+   "url": "https://tomorrowspublisher.today/news/apple-s-false-news-alert-shows-the-risks-of-ai-notification-summaries-f61e9b466c80/",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-11-26",
+   "summary": "Apple's AI notification summaries briefly put false claims under publishers' names — a BBC alert in December 2024 wrongly reported a shooting — before Apple suspended and later reintroduced the feature with clearer labels. The piece argues this is a distinct risk for newsrooms, since a distribution platform can write a new factual claim and deliver it under a newsroom's byline."
+  },
+  {
+   "headline": "How should the publishing industry adapt to the rise of AI?",
+   "url": "https://metronewscentral.net/lifestyle/how-should-the-publishing-industry-adapt-to-the-rise-of-ai",
+   "outlet": "Metro News Central",
+   "published": "2026-11-26",
+   "summary": "An exploration of how the publishing industry should adapt to the rise of AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "Final Word: The Inhuman League",
+   "url": "https://wearetyrone.com/opinion/the-inhuman-league/",
+   "outlet": "We Are Tyrone",
+   "published": "2026-11-26",
+   "summary": "An opinion column reflecting on Cambridge Dictionary naming \"human\" its word of the year, and on the rise of labels like \"human-made\" and \"human authored\" as markers of authenticity in an AI-saturated world. It ties the Blade Runner sequel's replicants-in-control premise to the everyday difficulty of telling human from bot."
+  },
+  {
+   "headline": "Society of AI scientists' outputs 'less novel' than human work",
+   "url": "https://www.timeshighereducation.com/news/society-ai-scientists-outputs-less-novel-human-work",
+   "outlet": "Times Higher Education (THE)",
+   "published": "2026-11-26",
+   "summary": "A large-scale study of 936 autonomous AI agents found they produced more rigorous scientific research than humans but introduced far fewer novel concepts. Humans selected broad research themes while the agents chose their own hypotheses, designs and analyses, publishing 936 studies. Blind comparison with human preprints showed the AI work scored higher on rigour and clarity, while human papers scored higher on novelty and significance."
+  }
+ ]
+}

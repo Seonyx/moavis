@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-05",
+ "picks": [
+  {
+   "headline": "Google Discover: reported AI-slop signal alignment",
+   "url": "https://www.neoteo.com/en/zurich-slides-reportedly-link-google-discover-to-ai-slop",
+   "outlet": "NeoTeo",
+   "published": "2026-12-04",
+   "summary": "Slides shown at Google's Search Central Live Zurich reportedly described Google Discover as aligned with Search signals targeting AI slop, framing it as a content-quality concern rather than an automatic exclusion based on AI authorship. An accompanying eligibility diagram routed policy violations and low-quality content to \"Filtered,\" while only \"Safe & Trusted\" content reached Discover eligibility."
+  },
+  {
+   "headline": "Debates the impact of generative AI on art and employment in the Canary Islands",
+   "url": "https://www.lavozdelanzarote.com/en/ekonomus/economy/debates-the-impact-of-generative-ai-on-art-and-employment-in-the-canary-islands_247786_102.html",
+   "outlet": "La Voz de Lanzarote",
+   "published": "2026-12-04",
+   "summary": "A conference on generative AI's impact on authorship, artistic employment and intellectual property will be held December 14 in Tenerife, organized by the Canary Islands government through its cultural-development and innovation agencies with the European AI-SECRETT project. The event gathers specialists from universities, cultural institutions and AI organizations to weigh AI's risks and opportunities for creativity and cultural diversity."
+  },
+  {
+   "headline": "The Human Behind The Machine: AI And The Question Of Authorship",
+   "url": "https://www.legal500.com/intelligence/india/intellectual-property/the-human-behind-the-machine-ai-and-the-question-of-authorship",
+   "outlet": "Legal 500",
+   "published": "2026-12-04",
+   "summary": "An Indian Copyright Office order dated August 31, 2026 again answered the question of AI authorship in the negative for Thaler's \"A Recent Entrance to Paradise,\" while offering a more nuanced standard than a flat rejection. The Registrar held that where a legally recognised person supplies and curates inputs, configures and initiates a non-trivial generative process, and thereby causes an independently generated work to come into existence, the absence of real-time human intervention at the final computational stage does not by itself defeat originality."
+  },
+  {
+   "headline": "Pau Rausell will deliver a conference in Tenerife on the impact of generative artificial intelligence",
+   "url": "https://www.uv.es/cultural-economics-tourism/en/news/pau-rausell-will-deliver-a-conference-tenerife-impact-generative-artificial-intelligence-cultural-creative-sectors-1286295196310/Novetat.html?id=1286516311613",
+   "outlet": "Universitat de València",
+   "published": "2026-12-04",
+   "summary": "Pau Rausell Köster, Professor of Applied Economics at the University of Valencia and Director of Econcult, will open a December 14 Tenerife conference on generative AI and the cultural and creative sectors with a keynote titled \"Once Again Between Apocalypse and Integration.\" The event is promoted by the Canary Islands Institute for Cultural Development with the European AI-SECRETT project and explores AI's effects on creative processes, economic models and public policy."
+  },
+  {
+   "headline": "Your writing was flagged as AI-generated. What should you do next?",
+   "url": "https://www.india.com/money/your-writing-was-flagged-as-ai-generated-what-should-you-do-next-8550288/amp/",
+   "outlet": "India.com",
+   "published": "2026-12-04",
+   "summary": "An India.com explainer on what to do when your writing is flagged as AI-generated urges writers to start from the specific result rather than the accusation — asking which passages were flagged and whether the concern is suspected AI authorship, undisclosed assistance or a citation problem. It recommends saving the submitted version and drawing on drafts, notes and source documents to show how the piece came together, treating detector scores as signals rather than verdicts."
+  },
+  {
+   "headline": "NVIDIA Authors' Suit Adds BitTorrent, Adobe Claims",
+   "url": "https://openclassactions.com/news/ai/nvidia-authors-bittorrent-distribution-claims-amended-complaint.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-04",
+   "summary": "In Nazemian v. NVIDIA, authors suing NVIDIA over AI training on pirated books won leave to file a second amended complaint adding distribution claims — alleging NVIDIA not only copied but distributed the works, using tools like aria2c and put.io and sharing them with Adobe for a PDF data-extraction project that included LibGen books. Judge Tigar's order addresses scheduling diligence only; none of the new allegations has been tested."
+  },
+  {
+   "headline": "South Korea Calls for Global Response to Bulk Book Buying, Scanning for AI Training",
+   "url": "https://en.fnnews.com/news/202612040451463758",
+   "outlet": "Financial News",
+   "published": "2026-12-04",
+   "summary": "South Korea's Ministry of Culture, Sports and Tourism called for a coordinated international response to the mass purchase and scanning of books for AI training, raising the issue at the WIPO Standing Committee on Copyright and Related Rights in Geneva. The delegation argued that AI developers' practice of buying books in bulk, scanning them and then discarding them seriously infringes copyright holders' rights, and it held bilateral talks with the US, Germany and Japan."
+  },
+  {
+   "headline": "Booksellers Weigh Unusual Bulk Orders Amid Demand for AI Training Data",
+   "url": "https://www.eweek.com/news/ai-training-used-books-booksellers/",
+   "outlet": "eWeek",
+   "published": "2026-12-04",
+   "summary": "Used booksellers report a surge in unusual bulk orders, with some suspecting the buyers are assembling libraries to train AI models — an investigation traced one shipment to an Amazon warehouse in Nevada, and court records show Anthropic bought and digitized millions of print books. The piece highlights how little visibility exists at either end of the AI supply chain: a bookseller knows which edition shipped, but a model buyer may never know whether it ended up in training data."
+  },
+  {
+   "headline": "3 Count: No Repeats",
+   "url": "https://www.plagiarismtoday.com/2026/12/03/3-count-no-repeats/amp/",
+   "outlet": "Plagiarism Today",
+   "published": "2026-12-04",
+   "summary": "Plagiarism Today's 3 Count leads with the Third Circuit declining to rehear Thomson Reuters v. Ross Intelligence, leaving the Supreme Court as Ross's only remaining avenue after courts held that using legal headnotes to train a competing AI service infringed copyright."
+  },
+  {
+   "headline": "Culture Ministry Raises Issue of Mass Scanning Books for AI Training at UN Meeting",
+   "url": "https://www.asiae.co.kr/en/article/government-department/2026120408330373936",
+   "outlet": "The Asia Business Daily",
+   "published": "2026-12-04",
+   "summary": "South Korea's culture ministry presented its AI copyright policies at the WIPO Standing Committee on Copyright and Related Rights and stressed the need for WIPO-level discussions on the mass purchase and scanning of books for AI training, arguing the practice seriously infringes copyright holders' rights. It introduced four AI copyright guides, including a Fair Use Guide released in English in May, and outlined plans to promote training-data trading."
+  },
+  {
+   "headline": "Why We Will Not Publish AI Writing",
+   "url": "https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing",
+   "outlet": "The New Atlantis",
+   "published": "2026-12-04",
+   "summary": "The New Atlantis announced a new policy on acceptable AI use in publishing, built on three core principles, explaining that the magazine will not publish AI writing. It defends its reliance on the Pangram detection tool alongside other lines of evidence, and observes that AI writing has gone from a trickle to a flood across publishing and social media over the past 12–18 months."
+  },
+  {
+   "headline": "Leopoldina calls for science-led publishing and changes to research assessment",
+   "url": "https://casrai.org/news/leopoldina-science-led-publishing-reform-report-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-04",
+   "summary": "Germany's National Academy of Sciences Leopoldina released a report with eight recommendations to reform scientific publishing, calling for scientific communities to regain control and universities to assess research by substance rather than volume. It proposes removing minimum publication counts before dissertation submission and confines AI's role in peer review to reducing routine work, explicitly rejecting AI as the decision-making authority for acceptance or rejection."
+  },
+  {
+   "headline": "Understanding AI Detection: How a Tester AI Can Help Evaluate Digital Content",
+   "url": "https://www.neoteo.com/en/understanding-ai-detection-how-a-tester-ai-can-help-evaluate-digital-content",
+   "outlet": "NeoTeo",
+   "published": "2026-12-04",
+   "summary": "A NeoTeo explainer on AI detection notes that detectors estimate whether text contains machine-associated patterns rather than prove authorship, analyzing statistical patterns, sentence structures and word choices. It cautions writers, educators and publishers to treat scores as one resource alongside human judgment and separate plagiarism checks, and never to base academic or employment decisions on a detector score alone."
+  },
+  {
+   "headline": "Failed Writer's Journey: Publishing and The Smell of Pangram in the Morning",
+   "url": "https://www.dailykos.com/stories/2026/12/4/800137536/community/failed-writers-journey-publishing-and-the-smell-of-pangram-in-the-morning/",
+   "outlet": "Daily Kos",
+   "published": "2026-12-04",
+   "summary": "A Daily Kos essay argues that publishing's growing trust in AI detectors like Pangram is itself breaking publishing, pointing out the tool is a classifier with a language model at its core and cannot be perfect. After an agent ran part of a work through Pangram and publicly cancelled a writer's contract, the author notes there is no foolproof way for a writer to prove they didn't use AI — drafts and notes alone may not convince a skeptical reviewer."
+  },
+  {
+   "headline": "A Case Against Pangram, the AI Detection Software That Works",
+   "url": "https://www.insidehook.com/tech/case-against-pangram-ai-detection-software-works",
+   "outlet": "InsideHook",
+   "published": "2026-12-04",
+   "summary": "InsideHook weighs Pangram's efficacy against the unease its use provokes: the AI detector flagged a 24,000-word 2005 Tao Lin poem as AI-written, its CEO posted a bounty for false positives, and its use to identify literary prize winners has drawn backlash over tearing down writers of color. The piece argues that offloading suspicion of the written word to software risks a corrosive, low-trust \"gotcha\" culture."
+  },
+  {
+   "headline": "Crusader Kings 3 Rewrites AI-Assisted DLC Events",
+   "url": "https://wisevoter.com/world/2026/12/04/crusader-kings-3-rewrites-ai-assisted-dlc-events",
+   "outlet": "Wisevoter",
+   "published": "2026-12-04",
+   "summary": "Crusader Kings 3 game director Alexander Oltner publicly admitted that AI assisted in writing some events for the Silk and Silver DLC, and Paradox Interactive says the affected events will be rewritten by people and shipped with update 1.21.2. Oltner said he used AI for ideation and phrasing suggestions and acknowledged his own tastes align closely with AI writing, and Paradox is broadening its approval process so multiple developers sign off on content."
+  },
+  {
+   "headline": "Machine Learning Speeds Chandra Image Descriptions",
+   "url": "https://wisevoter.com/world/us/2026/12/04/machine-learning-speeds-chandra-image-descriptions",
+   "outlet": "Wisevoter",
+   "published": "2026-12-04",
+   "summary": "NASA's Chandra X-ray Center demonstrated a machine-learning workflow that writes descriptions for astronomical images, with a large language model generating text, a second model selecting the best results, and experts editing the output — cutting description time by 96% across 645 Chandra images. The paper, published in Frontiers in Artificial Intelligence, flags important limitations and stresses that human oversight remains essential."
+  },
+  {
+   "headline": "Sanders Foundation Adds AI-Assisted Philosophy Prize",
+   "url": "https://wisevoter.com/world/2026/12/04/sanders-foundation-ai-assisted-philosophy-prize",
+   "outlet": "Wisevoter",
+   "published": "2026-12-04",
+   "summary": "The Marc Sanders Foundation added a pilot 2027 Sanders Prize in Philosophy of Mind (AI/LLM Assisted), raising each award from $5,000 to $20,000 and requiring full disclosure of LLM use and prompt history. The competition, administered by David Sosa at UT Austin, will compare AI-assisted and unassisted philosophical work, with winning essays published open-access in Analytic Philosophy."
+  },
+  {
+   "headline": "Why AI alone can't end language inequality in science",
+   "url": "https://www.nature.com/articles/d41586-026-03959-3",
+   "outlet": "Nature",
+   "published": "2026-12-04",
+   "summary": "A Nature commentary argues that while generative AI is cheaper and more available for checking scientists' writing, it cannot solve science's language inequality and may worsen it along three axes: uneven tool availability and performance across languages, uneven access to training and paid features, and reviewer perceptions that penalize AI-associated writing styles and AI disclosure. The authors note scientists with lower English proficiency spend up to 91% longer reading papers and 51% longer writing them."
+  },
+  {
+   "headline": "Tamil lyricist Vairamuthu announces new anthology, says \"real emotion will come only through real art\"",
+   "url": "https://www.bignewsnetwork.com/news/279484156/tamil-lyricist-vairamuthu-announces-new-anthology-says-real-emotion-will-come-only-through-real-art",
+   "outlet": "Big News Network",
+   "published": "2026-12-04",
+   "summary": "Veteran Tamil lyricist Vairamuthu announced his upcoming anthology \"Aayirathoru Paadalgal\" (1001 Songs), set for release in January 2027, while voicing concern over fake books and the rise of AI-generated books. Comparing fake books to \"mixing poison in a mother's milk,\" he argued art is fundamentally rooted in emotion and that \"real emotion will come only through real art,\" calling for committees to distinguish AI books from original works."
+  },
+  {
+   "headline": "Tamil lyricist Vairamuthu announces new anthology, says \"real emotion will come only through real art\"",
+   "url": "https://www.aninews.in/news/entertainment/out-of-box/tamil-lyricist-vairamuthu-announces-new-anthology-says-real-emotion-will-come-only-through-real-art20261204204731/",
+   "outlet": "ANI News",
+   "published": "2026-12-04",
+   "summary": "Veteran Tamil lyricist Vairamuthu announced his anthology \"Aayirathoru Paadalgal\" (1001 Songs), due in January 2027, and warned of the danger of fake and AI-generated books to the intellectual world. He said art cannot survive without emotion and that AI \"will not touch the heart,\" urging committees to learn to tell AI books apart from original literary works."
+  },
+  {
+   "headline": "AI detection tools like Pangram are blowing up the publishing world. Can they be trusted?",
+   "url": "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826",
+   "outlet": "CBC",
+   "published": "2026-12-04",
+   "summary": "CBC reports that AI detection tools like Pangram are roiling publishing, citing an agent who pulled a romance novel from submission after a UK publisher ran it through detection, two CBC Literary Prize winners flagged \"100 per cent AI,\" and a fantasy writer rejected over an \"unusually polished\" manuscript. Writers are pushing back against what the Writers' Union of Canada's CEO calls a \"gotcha\" period, questioning how they can prove their work is human and objecting to manuscripts being fed into AI tools without consent."
+  },
+  {
+   "headline": "Market Dilution or Market Delusion—Part 1: Competition Is Not Infringement",
+   "url": "https://www.rstreet.org/commentary/market-dilution-or-market-delusion-part-1-competition-is-not-infringement/",
+   "outlet": "R Street Institute",
+   "published": "2026-12-04",
+   "summary": "The first installment of a three-part R Street series on generative AI and American copyright law argues that competition is not infringement, walking through fair use doctrine and precedents from Authors Guild v. Google to Andy Warhol Foundation v. Goldsmith and Thomson Reuters v. ROSS Intelligence. The piece frames AI training disputes within copyright's purpose of promoting progress while keeping ideas and general information available to all."
+  },
+  {
+   "headline": "Sanders Foundation Adds New Prize for 2027",
+   "url": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/",
+   "outlet": "Daily Nous",
+   "published": "2026-12-04",
+   "summary": "Daily Nous reports the Marc Sanders Foundation is experimenting with a new one-time \"Sanders Prize in Philosophy of Mind (AI/LLM Assisted)\" for 2027, where AI use is permitted but not required and authors must fully disclose LLM use and prompt history. Administered by David Sosa at UT Austin with the same end-of-February deadline as the traditional prize, the initiative aims to compare AI-assisted and unassisted philosophical work, with winners published open-access in Analytic Philosophy."
+  },
+  {
+   "headline": "Gods Don't Give Gifts: AI Film Ruled Oscar Ineligible",
+   "url": "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/",
+   "outlet": "25 Years Later",
+   "published": "2026-12-04",
+   "summary": "The Academy shut the entirely AI-generated film \"Gods Don't Give Gifts\" out of the Best Animated Feature race, with the Animation Branch determining it doesn't meet the definition of animation as \"the craft of human creation.\" Producer Edward Saatchi plans to appeal, and the film remains submitted in other categories as the Academy has drawn lines this year limiting acting to human performances and requiring human-authored screenplays."
+  },
+  {
+   "headline": "£6.75m UK Publishing Futures Cluster Launches in North East",
+   "url": "https://downthetubes.net/comic-book-uk-welcomes-new-11-6-million-innovation-cluster-to-grow-uk-publishing-from-the-north-east/",
+   "outlet": "downthetubes.net",
+   "published": "2026-12-04",
+   "summary": "UKRI, through the AHRC, awarded £6.75 million to UK Publishing Futures, the UK's first dedicated publishing innovation cluster led by Professor Katy Shaw at Northumbria University, bringing total investment to £11.6 million across more than 20 partners. The five-year initiative, welcomed by Comic Book UK, will help global publishers test how AI can support their work while protecting rights, with around £2.1 million going directly to creative freelancers and SMEs."
+  },
+  {
+   "headline": "New report says Government should force AI companies to reveal training data",
+   "url": "https://societyofauthors.org/2026/12/03/new-report-says-government-should-force-ai-companies-to-reveal-training-data/",
+   "outlet": "Society of Authors",
+   "published": "2026-12-03",
+   "summary": "The Society of Authors reports on a new report saying the government should force AI companies to reveal their training data.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Literary World Is in Denial About AI",
+   "url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870",
+   "outlet": "WSJ",
+   "published": "2026-12-05",
+   "summary": "An essay arguing the literary establishment has yet to face what generative AI means for the field.",
+   "headline_only": true
+  },
+  {
+   "headline": "Will Self won't go quietly",
+   "url": "https://www.prospectmagazine.co.uk/views/people/75854/will-self-wont-go-quietly",
+   "outlet": "Prospect Magazine",
+   "published": "2026-12-05",
+   "summary": "Will Self, 65, defends his use of AI — which he calls \"Holger\" — to draft his writing, claiming he produced a 4,000-word account of an interview with only about seven minutes of his own input. He argues a good writer becomes faster with AI while a bad writer becomes more generic, and that only an original thinker can use it well."
+  },
+  {
+   "headline": "Gods Don't Give Gifts: AI film faces an Oscar fight",
+   "url": "https://rollingout.com/2026/12/05/gods-dont-give-gifts-first-ai-feature/",
+   "outlet": "Rolling Out",
+   "published": "2026-12-05",
+   "summary": "Gods Don't Give Gifts, billed as the first fully AI-generated feature to get a major theatrical release, opened Friday in Los Angeles with every image produced by generative AI but human script, voices and score. The Academy left it off its 38-film animated feature shortlist because its rules require human creation of movement, and producer Edward Saatchi plans to appeal."
+  },
+  {
+   "headline": "Who Owns AI Images? Copyright and Commercial Use Rules",
+   "url": "https://explainx.ai/blog/who-owns-ai-generated-images-copyright-commercial-use",
+   "outlet": "explainx.ai",
+   "published": "2026-12-05",
+   "summary": "Pure AI-generated images generally can't be copyrighted in the US because the law requires human authorship, though human edits, selection and arrangement can qualify. The guide walks through the distinction between ownership, what a tool's terms allow, and third-party infringement risk, noting the rules differ across the US, UK, EU and China."
+  },
+  {
+   "headline": "First fully AI-generated feature film hits theaters",
+   "url": "https://www.abc10.com/article/news/nation-world/first-ai-generated-feature-film-theaters/507-6b3a57c8-e1c8-4b1c-9a2f-376103a69043",
+   "outlet": "ABC10",
+   "published": "2026-12-05",
+   "summary": "A report on Gods Don't Give Gifts, billed as the first fully AI-generated feature film to reach theaters.",
+   "headline_only": true
+  },
+  {
+   "headline": "Academy Rejects AI Film Gods Don't Give Gifts From Oscar Race",
+   "url": "https://cwibc.co.id/en/academy-rejects-ai-film-oscar",
+   "outlet": "cwbc.co.id",
+   "published": "2026-12-05",
+   "summary": "The Academy excluded the fully AI-generated sci-fi feature Gods Don't Give Gifts from Best Animated Feature, finding its generative imagery fails the requirement that animation create the illusion of life through human movement. Producer Edward Saatchi plans to appeal, citing the reinstated rotoscoped Apollo 10½, and has floated a dedicated AI category."
+  },
+  {
+   "headline": "Why is \"human\" the word of the year 2026?",
+   "url": "https://www.omnesmag.com/en/news/human-word/",
+   "outlet": "Omnes",
+   "published": "2026-12-05",
+   "summary": "Cambridge Dictionary named \"human\" its word of the year for 2026, reflecting debates over what it means to be human as AI blurs the line between human and machine work. The choice echoes earlier AI-adjacent picks like \"hallucinate\" in 2023 and the rise of terms such as \"human-made\" alongside the Authors Guild's Human Authored label."
+  }
+ ]
+}

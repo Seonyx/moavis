@@ -1,0 +1,125 @@
+{
+ "date": "2026-11-07",
+ "picks": [
+  {
+   "headline": "Who Cares Whether Academics Use AI to Write? We Do.",
+   "url": "https://www.chronicle.com/article/who-cares-whether-academics-use-ai-to-write-we-do",
+   "outlet": "The Chronicle of Higher Education",
+   "published": "2026-11-06",
+   "summary": "A Chronicle of Higher Education essay argues that whether academics use AI to write their work is a question that genuinely matters, not one to dismiss.",
+   "headline_only": true
+  },
+  {
+   "headline": "Théâtre D'opéra Spatial: Reconsidering The Allen Case And The “Prompts Alone” Interpretation",
+   "url": "https://www.jdsupra.com/legalnews/theatre-d-opera-spatial-reconsidering-2115991/",
+   "outlet": "JD Supra",
+   "published": "2026-11-06",
+   "summary": "Seyfarth Shaw recaps Allen v. Perlmutter, examining the Copyright Office's \"prompts alone\" position — that no number or specificity of Midjourney prompts gives Jason Allen authorship over the AI output — and previews possible outcomes as the court weighs the summary judgment motions."
+  },
+  {
+   "headline": "Beyond Detection: The Challenge of Governing AI Slop",
+   "url": "https://www.orfonline.org/expert-speak/beyond-detection-the-challenge-of-governing-ai-slop",
+   "outlet": "Observer Research Foundation",
+   "published": "2026-11-06",
+   "summary": "The Observer Research Foundation looks at how platforms are moving past merely detecting AI text toward governing \"AI slop\" — low-value synthetic content produced at scale. It cites LinkedIn's \"Seems Like AI Slop\" reporting tool and YouTube's and Google's content policies as examples of rules targeting scaled, low-value material regardless of whether AI was involved."
+  },
+  {
+   "headline": "The 'unpoliceability' of AI journal policies",
+   "url": "https://srheblog.com/2026/11/06/the-unpoliceability-of-ai-journal-policies/",
+   "outlet": "SRHE Blog",
+   "published": "2026-11-06",
+   "summary": "An SRHE blog post argues many journal policies on AI use are trying to \"police the unpoliceable,\" citing evidence that over 140,000 non-existent references have infiltrated the scholarly record and that many authors neglect to disclose AI assistance. It proposes editor criteria and preparation standards meant to strengthen human judgment over AI adoption."
+  },
+  {
+   "headline": "AI learns from the products of thinking, not thought itself. That's a problem for machines—and for us",
+   "url": "https://techxplore.com/news/2026-11-ai-products-thought-problem-machines.html",
+   "outlet": "Tech Xplore",
+   "published": "2026-11-06",
+   "summary": "A new arXiv paper argues AI models are trained on the \"traces\" of thinking — finished paintings, published books, cleaned-up recordings — rather than the messy process behind them, which hobbles both the machines and the humans who lean on them. The authors point to eroding human skill in aviation, medicine, and classrooms as the human analogue of the problem."
+  },
+  {
+   "headline": "Prix Goncourt 2026 Winner Philippe Jaenada Admits Using AI To Write His Award-Winning Novel",
+   "url": "https://www.timesnownews.com/lifestyle/books/prix-goncourt-2026-winner-philippe-jaenada-admits-using-ai-to-write-his-award-winning-novel-article-156472783",
+   "outlet": "Times Now",
+   "published": "2026-11-06",
+   "summary": "Days after winning the 2026 Prix Goncourt for *L'Inconnue du quai de Javel*, Philippe Jaenada confirmed he used ChatGPT three times — including one AI-generated sentence he hid in the narrative as a guessing game for readers, sharing the answer only with jurors. The disclosure lands against the backdrop of the Académie Goncourt's earlier removal of Thélyson Orélien's novel over allegations of extensive AI generation, reigniting debate over where authorship's line falls."
+  },
+  {
+   "headline": "Smooli vs SmallSEOTools: Which Platform Is Better for AI Tools?",
+   "url": "https://northpennnow.com/news-from-our-partners/smooli-vs-smallseotools-which-platform-is-better-for-ai-tools/",
+   "outlet": "North Penn Now",
+   "published": "2026-11-06",
+   "summary": "A comparison of Smooli AI, an all-in-one AI productivity hub bundling writing assistance, SEO utilities, and file conversion, against SmallSEOTools, an established platform known for its plagiarism checker, grammar tools, and SEO analysis. The piece weighs each platform's tool categories, accessibility, and pricing for different kinds of users."
+  },
+  {
+   "headline": "AI detection trap: When machines put human creativity on trial",
+   "url": "https://www.newindianexpress.com/explainers/2026/Nov/06/ai-detection-trap-when-machines-put-human-creativity-on-trial",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-06",
+   "summary": "The New Indian Express traces the fallout from the Mia Ballard \"Shy Girl\" controversy, where an AI-detection tool's near-zero false-positive claims helped unravel a Hachette book deal, and contrasts it with France's new Prix Pascal de Littérature IA, which invites AI co-written works with disclosure. The piece examines how the literary world is now grappling with distinguishing human from machine-generated writing."
+  },
+  {
+   "headline": "Fake books and inflated prices: Decoding the Periyar Arivulagam procurement row",
+   "url": "https://www.theweek.in/news/india/2026/11/07/periyar-arivulagam-library-controversy-perumal-murugan.amp.html",
+   "outlet": "The Week",
+   "published": "2026-11-06",
+   "summary": "The Week decodes the procurement row at Coimbatore's newly inaugurated Periyar Arivulagam, where Tamil author Perumal Murugan flagged thousands of books from little-known publishers carrying inflated prices, fictitious authors, and content that appeared to include AI-generated material. Examples include a ₹1,445 book misdescribing the classical Naladiyar text as a single poet's work and a Keezhadi title using a Google-sourced Nandi statue photograph as if it were an archaeological find."
+  },
+  {
+   "headline": "'Fake Authors, Fake Publishers, Books By AI': Tamil Nadu's Mega Library Row",
+   "url": "https://www.ndtv.com/india-news/ai-generated-books-fake-publishers-tamil-nadus-vijay-government-hit-by-mega-library-scam-at-periyar-arivulagam-blames-dmk-12294400",
+   "outlet": "NDTV",
+   "published": "2026-11-06",
+   "summary": "NDTV reports that Perumal Murugan's investigation found books from publishers with fake addresses — such as Agal Vilakku and Phoenix — stocked on the shelves of Periyar Arivulagam, including titles that misattribute the Sangam-era Madurai Kanchi to a king and describe Naladiyar as a single poet. The row has become a political slugfest between Chief Minister Vijay's TVK and the opposition DMK."
+  },
+  {
+   "headline": "Controversy erupts over alleged book procurement corruption in Tamil Nadu's Periyar Library",
+   "url": "https://www.indiatoday.in/india/video/controversy-over-book-procurement-corruption-in-tamil-nadus-periyar-library-ytvd-3033923-2026-11-06",
+   "outlet": "India Today",
+   "published": "2026-11-06",
+   "summary": "India Today reports that author Perumal Murugan flagged inflated prices — Tamil books usually priced at ₹200–300 being bought for over ₹1,500 — along with poor quality, factual inaccuracies, and AI-generated books from two publishing houses at the Periyar library. Chief Minister Vijay condemned the irregularities and promised a thorough inquiry."
+  },
+  {
+   "headline": "'1800 fake AI books, inflated prices': Periyar library pits CM Vijay against DMK",
+   "url": "https://timesofindia.indiatimes.com/india/1800-fake-ai-books-inflated-prices-periyar-library-pits-cm-vijay-against-dmk/articleshow/135606488.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-06",
+   "summary": "The Times of India reports that nearly 1,800 fake, AI-generated books were allegedly bought at inflated prices for Coimbatore's Periyar Knowledge World, with fabricated author and publisher details. Chief Minister Vijay accused the DMK of turning the institution into a \"centre of corruption\", while Congress state president Manickam Tagore demanded a comprehensive probe."
+  },
+  {
+   "headline": "'Fake authors, AI-generated books ': Tamil writer Perumal Murugan alleges corruption at Periyar Library",
+   "url": "https://www.theweek.in/news/india/2026/11/06/fake-authors-ai-generated-books-tamil-writer-perumal-murugan-alleges-scam-worth-crores-at-periyar-library-minister-orders-probe.amp.html",
+   "outlet": "The Week",
+   "published": "2026-11-06",
+   "summary": "The Week reports on Perumal Murugan's allegations of multi-crore corruption in book procurement at the Coimbatore Periyar Library, citing fake authors, fake ISBN numbers, inflated prices, and some books created using AI. He claims 1,800 books from unverified publisher Agalvilakku Pathippagam were sold to the library, with ₹300 books priced at ₹1,500, prompting an official government investigation."
+  },
+  {
+   "headline": "Proudly Human Promises to Certify AI-Free Books",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101710-proudly-human-promises-to-certify-books-were-written-by-people-not-ai.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-11-06",
+   "summary": "Publishers Weekly profiles Proudly Human, an Australian certification service founded by former chief scientist Alan Finkel that verifies books were written by people, not AI. Authors attest their AI use was \"de minimis\", manuscripts run through four commercial detectors with outlier scores dropped, and passing titles — under roughly 10% AI-generated — earn a unique QR-code verification for $60 per title."
+  },
+  {
+   "headline": "One of AI's most annoying writing habits has a 2,000-year-old history",
+   "url": "https://www.psypost.org/one-of-ais-most-annoying-writing-habits-has-a-2000-year-old-history/",
+   "outlet": "PsyPost",
+   "published": "2026-11-06",
+   "summary": "A new arXiv preprint examines how large language models overuse epanorthosis — the rhetorical device of making a statement and immediately revising it, as in \"We do not sell products. We build experiences.\" The paper finds early signs that models overuse the emphatic \"upgrade\" form in some genres and tests ways to dial the habit back toward human rates."
+  },
+  {
+   "headline": "Controversial literary award given to AI",
+   "url": "https://www.vietnam.vn/en/giai-thuong-van-hoc-danh-cho-ai-gay-tranh-cai",
+   "outlet": "vietnam.vn",
+   "published": "2026-11-06",
+   "summary": "Vietnam.vn reports on France's new Pascal Prize for Artificial Intelligence Literature, launched by three tech entrepreneurs to honour works created with AI assistance. The prize requires unpublished French-language submissions alongside disclosure of the AI models and methods used, and has stirred debate in the French publishing world — with Goncourt Academy president Philippe Claudel declining to extend the Goncourt to AI while thinker Jacques Attali agreed to chair the jury."
+  },
+  {
+   "headline": "From fictitious Chief Minister to Naladiyar as 'poet': Tamil writer Perumal Murugan flags literary scam in Periyar Arivulagam",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/from-fictitious-chief-minister-to-naladiyar-as-poet-tamil-writer-perumal-murugan-flags-literary-scam-in-periyar-arivulagam/article71673360.ece",
+   "outlet": "The Hindu",
+   "published": "2026-11-06",
+   "summary": "Tamil writer Perumal Murugan has flagged what he calls serious irregularities in book purchases at the Periyar Arivulagam library, citing a book that names a fictitious first Chief Minister of Tamil Nadu. School Education Minister Rajmohan announced an immediate inquiry and promised action against those involved, while also pointing to a Keeladi book containing photographs lifted from Google."
+  }
+ ]
+}

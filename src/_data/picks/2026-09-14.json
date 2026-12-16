@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-14",
+ "picks": [
+  {
+   "headline": "AI penmanship",
+   "url": "https://www.dawn.com/news/2029543/ai-penmanship",
+   "outlet": "Dawn",
+   "published": "2026-09-14",
+   "summary": "Dawn reports on new Pew Research Center data finding that more than one in three webpages published since ChatGPT's release in late 2022 shows signs of AI authorship. Across all sampled English-language pages the figure drops to about one in ten, with AI signals most common on .com domains (~10%) and rare on .edu and .gov sites."
+  },
+  {
+   "headline": "Mulebuy raid reports; \"ultra dupes\"; behind-the-scenes at Tweet.app; and more",
+   "url": "https://www.worldtrademarkreview.com/article/mulebuy-raid-reports-ultra-dupes-behind-the-scenes-tweetapp-and-more",
+   "outlet": "World Trademark Review",
+   "published": "2026-09-13",
+   "summary": "World Trademark Review's weekly IP recap flags two AI items: experts warning that hidden AI prompt injections in court filings create new litigation risk, with litigants already sanctioned in the US and Brazil, and musicians such as Jason Isbell arguing Suno copied their personas and voiceprints rather than their songs."
+  },
+  {
+   "headline": "AI Can Write a Perfectly Reasonable Scientific Sentence, and That's the Problem",
+   "url": "https://hackernoon.com/ai-can-write-a-perfectly-reasonable-scientific-sentence-and-thats-the-problem",
+   "outlet": "HackerNoon",
+   "published": "2026-09-13",
+   "summary": "Jim Lau shows how an AI continuation of a chemistry manuscript quietly inserted an unsupported mechanistic claim — that Ce³⁺ \"introduces intermediate energy states\" — into an otherwise fluent, plausible sentence. Supplying the model with relevant literature gave the same-sounding claim a real evidentiary basis, and the piece argues the danger is the hard-to-spot assumption rather than the spectacular hallucination."
+  },
+  {
+   "headline": "Top AI-Powered SEO Tools to Explode Your Website Traffic in 2026",
+   "url": "https://kayonews.co.id/top-ai-powered-seo-tools-to-explode-your-website-traffic-in-2026/",
+   "outlet": "Kayonews",
+   "published": "2026-09-13",
+   "summary": "A roundup of AI-powered SEO tools (Semrush, Ahrefs, Surfer, Clearscope, Frase, MarketMuse, ChatGPT) argues 2026 SEO increasingly means winning visibility inside AI-generated answers, not just Google rankings. Its core warning: AI makes publishing cheap, but flooding the web with generic AI copy earns little, since useful data and genuine expertise still drive traffic."
+  },
+  {
+   "headline": "Lunote AI Humanizer Review: A Practical Rewrite Tool for Clearer, More Natural Drafts",
+   "url": "https://programminginsider.com/lunote-ai-humanizer-review-a-practical-rewrite-tool-for-clearer-more-natural-drafts/",
+   "outlet": "Programming Insider",
+   "published": "2026-09-13",
+   "summary": "A sponsored review finds the Lunote AI Humanizer restructures clunky sentences rather than merely swapping synonyms, while preserving fixed facts like dates, budget caps, and security restrictions in the visible portion of its test. The free tier hid the final 194 characters, so the error-rate condition and voice test went unverified, and the verdict is that it works best as an editor-assisted revision stage, not an automatic publish button."
+  }
+ ]
+}

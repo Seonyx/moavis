@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-24",
+ "picks": [
+  {
+   "headline": "AI-Written Religious Books Now Make Up 63% of Amazon's Spiritual Shelf",
+   "url": "https://en.cryptonomist.ch/2026/08/24/ai-written-religious-books-amazon/",
+   "outlet": "The Cryptonomist",
+   "published": "2026-08-23",
+   "summary": "Originality.ai sampled 2,034 religious books across 14 categories on Amazon and found 63% likely AI-written, with witchcraft titles topping the list at 78% and Hinduism and Taoism close behind. Researchers also flagged 53% of fact-checkable claims in witchcraft books as potentially false, while Amazon relies on an honour system for AI disclosure and has separately confirmed it buys and scans physical books for AI training data."
+  },
+  {
+   "headline": "Authors Furious as Publishers Cancel Book Deals Over Unproven AI Claims",
+   "url": "https://www.ibtimes.co.uk/publishers-pull-books-ai-authorship-controversy-1815741",
+   "outlet": "IBTimes UK",
+   "published": "2026-08-23",
+   "summary": "Publishers on both sides of the Atlantic are pulling books over AI-writing allegations even without hard proof, relying on detection software with a documented history of false positives. At least three major deals have collapsed — including Jerry Falade's seven-figure crime debut and Mia Ballard's \"Shy Girl\" — while the Authors Guild's new \"Human Authored\" certification rests on self-reporting with no independent verification."
+  },
+  {
+   "headline": "How One Judge's Split Ruling on Anthropic Became AI's Copyright Rulebook",
+   "url": "https://startupfortune.com/how-one-judges-split-ruling-on-anthropic-became-ais-copyright-rulebook/",
+   "outlet": "Startup Fortune",
+   "published": "2026-08-23",
+   "summary": "Judge William Alsup's ruling in Bartz v. Anthropic held that training on books can be fair use when works are lawfully obtained, but that building a library from pirate sites like Library Genesis is still infringement. The distinction cleared the way for Anthropic's $1.5 billion settlement and is now the template for a fresh class action accusing Google of using copyrighted books and journal articles to train Gemini without permission."
+  },
+  {
+   "headline": "Is this America's Jason Arday? The Black novelist, Jerry Falade, in an AI scandal",
+   "url": "https://www.the-independent.com/arts-entertainment/jerry-falade-ai-books-race-jason-arday-plagiarism-b3036902.html",
+   "outlet": "The Independent",
+   "published": "2026-08-23",
+   "summary": "Jerry Falade, a Nigerian PhD student, saw his $2m debut deal collapse after AI-detection software raised suspicions he used AI to write his novel — allegations he denies, arguing they reflect a pattern of disproportionate scrutiny on Black writers. The piece notes that three Black authors had major deals cancelled or disrupted this year amid AI suspicions, drawing parallels to the treatment of Jason Arday."
+  }
+ ]
+}

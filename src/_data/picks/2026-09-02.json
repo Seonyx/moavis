@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-02",
+ "picks": [
+  {
+   "headline": "We Can't Let AI Writing Take Over the Internet",
+   "url": "https://www.derekthompson.org/p/the-internet-is-drowning-in-ai-slop",
+   "outlet": "Derek Thompson",
+   "published": "2026-09-01",
+   "summary": "Derek Thompson frames the flood of AI-generated text as a modern-day molasses flood, then interviews Pangram founder Max Spero. He cites Pew's estimate that roughly 40% of English-language webpages now show significant AI editing or authorship, and Semafor's finding that one in six recent WSJ, NYT, and Washington Post guest op-eds used AI — one in ten fully written by bots. Spero explains Pangram is a classifier rather than an LLM, concedes detectors make mistakes, and worries about the coming \"Pangram-shaming\" witch hunts."
+  },
+  {
+   "headline": "AI Helps Write Nearly 50% of Press Releases",
+   "url": "https://www.pangram.com/blog/ai-press-releases",
+   "outlet": "Pangram",
+   "published": "2026-09-01",
+   "summary": "Pangram scanned 178,672 English press releases on PR Newswire and found 34% contained AI-generated text over the past year, with the weekly share doubling from 22% to a peak of 48% by June 2026. A quarter of flagged releases were fully AI-generated, and advertising led at 41% fully AI. None of the wires require AI disclosure — PR Newswire itself sells an AI writing tool while declining to tag AI releases."
+  },
+  {
+   "headline": "AI can create original work but can't be its author: India's copyright ruling explained",
+   "url": "https://indianexpress.com/article/cities/delhi/ai-cannot-be-author-copyright-office-rejects-dabus-artwork-stephen-thaler-10858241/",
+   "outlet": "Indian Express",
+   "published": "2026-09-01",
+   "summary": "India's Copyright Office rejected Stephen Thaler's bid to name DABUS as sole author of the AI-generated artwork \"A Recent Entrance to Paradise,\" holding that an \"author\" must be a human being. But it accepted the work itself is \"original\" and copyrightable — autonomy in execution is not conception. Thaler's advocate argued India's stance is now clearer than other jurisdictions, with knock-on effects for media, music, and publishing."
+  },
+  {
+   "headline": "Suno Licensing Deals Raise New Issue in AI Copyright Fight With Universal, Sony",
+   "url": "https://www.lawcommentary.com/articles/suno-ai-music-copyright-lawsuit-licensing-deals",
+   "outlet": "Law Commentary",
+   "published": "2026-09-01",
+   "summary": "Universal and Sony are citing Suno's licensing deals with Warner Music Group and BMG to argue a viable market exists for licensing music to train AI — undercutting Suno's fair-use defense. Suno counters that the later deals don't reflect the market when its models were trained. A magistrate judge kept the confidential Warner settlement out of discovery, leaving the fair-use question unresolved ahead of April 2027 motions."
+  },
+  {
+   "headline": "Bucknell University research uses typing patterns to spot AI-assisted work",
+   "url": "https://fox56.com/news/local/bucknell-university-research-uses-typing-patterns-to-spot-ai-assisted-work",
+   "outlet": "Fox 56",
+   "published": "2026-09-02",
+   "summary": "Bucknell computer science professor Rajesh Kumar is studying whether keystroke dynamics — typing speed, pauses, and edits — can distinguish human from AI-assisted writing, finding patterns ChatGPT \"cannot imitate.\" Even attempts to deceive by slowing down or speeding up create a detectable anomaly. Kumar stresses the tool should guide learning, not punish students."
+  }
+ ]
+}

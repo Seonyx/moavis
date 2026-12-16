@@ -1,0 +1,104 @@
+{
+ "date": "2026-10-17",
+ "picks": [
+  {
+   "headline": "D Magazine accuses Michelin of writing Dallas entries in its Texas Guide with AI",
+   "url": "https://www.sacurrent.com/food-drink/flavor/d-magazine-accuses-michelin-of-writing-dallas-entries-in-its-texas-guide-with-ai/",
+   "outlet": "San Antonio Current",
+   "published": "2026-10-16",
+   "summary": "D Magazine alleges Michelin used AI to write the Dallas entries in its updated Texas Guide, after running the text through AI detector Pangram — which flagged it as largely machine-generated — and consulting Carnegie Mellon academics who identified telltale AI phrasing. Michelin denies the claim, insisting its inspector notes are written collaboratively by its inspection team, without AI."
+  },
+  {
+   "headline": "Michelin Used AI to Write Its Guide to Dallas Restaurants - D Magazine",
+   "url": "https://www.dmagazine.com/food-drink/2026/10/michelin-guide-dallas-ai-reviews/",
+   "outlet": "D Magazine",
+   "published": "2026-10-16",
+   "summary": "D Magazine's investigation reports that most or all of Michelin's five new Dallas restaurant entries were written by a large language model, citing Pangram detection flagging 80% of sentences and academic analysis suggesting the model was likely GPT-4o. Michelin denies using AI in either the writing or editing of its guide."
+  },
+  {
+   "headline": "Who Cares Who Wrote It? - Verfassungsblog",
+   "url": "https://verfassungsblog.de/who-cares-who-wrote-it/",
+   "outlet": "Verfassungsblog",
+   "published": "2026-10-16",
+   "summary": "An essay questioning the legal academy's bright-line rule that AI may polish language but not ideate or write, arguing that detection is becoming nearly impossible and that assumptions about authorship, originality and value need rethinking. The author suggests critically interrogating — rather than abandoning — the boundary as AI systems grow more sophisticated."
+  },
+  {
+   "headline": "Sorry, Not Sorry: When AI Can Write Your Apology and When It Can't - The Times of India",
+   "url": "https://timesofindia.indiatimes.com/technology/aiq/sorry-not-sorry-when-ai-can-write-your-apology-and-when-it-cant/articleshow/134991781.cms",
+   "outlet": "The Times of India",
+   "published": "2026-10-16",
+   "summary": "Research suggests AI-assisted apologies are perceived as less sincere and reduce the recipient's willingness to forgive, even when the words are identical to a human's, due to a \"machine heuristic\" that associates AI with competence rather than warmth. The piece argues an apology is an act of accountability where AI should polish, not do the thinking."
+  },
+  {
+   "headline": "Who's the author when AI does the work? Philosophers say the law hasn't caught up",
+   "url": "https://www.9and10news.com/2026/10/15/whos-the-author-when-ai-does-the-work-philosophers-say-the-law-hasnt-caught-up/",
+   "outlet": "9and10News.com",
+   "published": "2026-10-15",
+   "summary": "Philosophers weigh in on the unresolved question of authorship when a machine does part of the creative work, with Darren Hick — who caught his first ChatGPT plagiarist in December 2022 — calling copyright a \"Wild West\" and Anthony Cross proposing \"participant\" as a better term than tool or collaborator. The piece frames these as questions the law has yet to answer."
+  },
+  {
+   "headline": "Korean Publishers Demand Consent and Pay for AI Training on Books",
+   "url": "https://en.sedaily.com/culture/2026/10/16/korean-publishers-demand-ai-firms-pay-for-books-used-in",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-16",
+   "summary": "The Korean Publishers Society has launched a \"No Books, No AI\" national appeal demanding that AI companies obtain permission, disclose training sources, and pay fair compensation for books used to train models, after reports that Anthropic bought and illegally downloaded works by Korean authors. Aligned with the Frankfurt Declaration, the appeal has drawn 158 organizations and 321 individual creators as signatories."
+  },
+  {
+   "headline": "90% of Music Industry Blasts Albanese's AI Plan [2026] - Tech Insider",
+   "url": "https://tech-insider.org/au/albanese-ai-copyright-music-industry-backlash-2026/",
+   "outlet": "Tech Insider",
+   "published": "2026-10-16",
+   "summary": "The International Confederation of Music Publishers, representing about 90% of the world's commercial music, has accused Australia's Albanese government of drafting an AI copyright policy that would \"legitimise larceny,\" objecting in particular to an opt-out model that would force creators to police AI training themselves. The dispute covers how copyrighted books, music, art and journalism may be used to train AI, with Albanese insisting no company should use Australian creative works without the artist's control over price and value."
+  },
+  {
+   "headline": "AI Detectors: How to Identify AI-Generated Content and Improve Writing Quality - UKTN",
+   "url": "https://www.uktech.news/other_news/ai-detectors-how-to-identify-ai-generated-content-and-improve-writing-quality",
+   "outlet": "UKTN",
+   "published": "2026-10-16",
+   "summary": "A guide to AI detection tools, explaining how they analyze linguistic patterns and predictability to estimate whether text is machine-generated, while cautioning that no detector is definitive and results should be treated as indicators alongside other assessment methods. It covers use cases for educators, publishers and businesses, stressing that content quality and human review should remain the priority."
+  },
+  {
+   "headline": "PhD students who write dissertation with AI less likely to stay in academia - Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03253-2",
+   "outlet": "Nature",
+   "published": "2026-10-16",
+   "summary": "An NBER working paper analyzing more than 226,000 US STEM dissertations finds nearly 30% of 2026 abstracts contained AI-generated text, up from 1.7% in 2023, with the highest rates in maths and computer science. The study also finds graduates who used AI to help write their dissertations are more likely to leave academia for industry, raising questions about the depth of training future scientists receive."
+  },
+  {
+   "headline": "SSPai tightens AI rules as it rewrites the playbook for featured writing - Tomorrow's Publisher",
+   "url": "https://tomorrowspublisher.today/news/sspai-tightens-ai-rules-as-it-rewrites-the-playbook-for-featured-writing-df1a0630e5ac/index.html",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-10-16",
+   "summary": "Chinese tech platform SSPai has overhauled its creation manual, introducing formal review criteria and tightening limits on machine-generated work, with wholly AI-produced posts generally returned and accounts posting low-quality AI content subject to disabling. It stops short of banning AI outright, permitting disclosed use for polishing language and smoothing transitions."
+  },
+  {
+   "headline": "Authors Guild Issues AI Guidelines for Publishers",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101557-authors-guild-issues-ai-guidelines-for-publishers.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-16",
+   "summary": "The Authors Guild has issued guidelines for publishers on AI detectors and undisclosed AI use, urging transparency about when and why detectors are used, caution around third-party services, and a bar on relying solely on detectors to accuse writers or cancel contracts. It also opposes requiring authors to prove they wrote their books, while supporting writers who voluntarily use tracking tools."
+  },
+  {
+   "headline": "SoA's position on generative AI 'remains unchanged' after backlash to Ethical AI Charter",
+   "url": "https://www.thebookseller.com/news/soas-position-on-generative-ai-remains-unchanged-after-backlash-to-ethical-ai-charter",
+   "outlet": "The Bookseller",
+   "published": "2026-10-16",
+   "summary": "The Society of Authors says its position on generative AI remains unchanged following the backlash to its Ethical AI Charter.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI is flooding creative markets, but is it pushing humans out? - AOL.com",
+   "url": "https://www.aol.com/articles/ai-flooding-creative-markets-pushing-233446000.html",
+   "outlet": "AOL.com",
+   "published": "2026-10-17",
+   "summary": "Three copyright scholars — Pamela Samuelson, Abhishek Nagaraj and Christopher Jon Sprigman — argue that \"market dilution\" has no clear definition and that courts shouldn't accept such claims without proof tied to a specific AI system and market. The essay weighs whether cheap AI-generated books could flood the market and weaken incentives for human authors, a question central to more than 100 US copyright lawsuits."
+  },
+  {
+   "headline": "Is Pangram accurate?",
+   "url": "https://www.pangram.com/blog/is-pangram-accurate",
+   "outlet": "Pangram",
+   "published": "2026-10-16",
+   "summary": "The AI-detection vendor Pangram explains how it measures accuracy, reporting an observed false-positive rate of roughly 0.0041% and a false-negative rate of 0.34% on nearly 520,000 AI-generated documents. It says it deliberately tunes toward false negatives rather than false positives, since a false positive \"can cause real harm.\""
+  }
+ ]
+}

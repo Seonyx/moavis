@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-05",
+ "picks": [
+  {
+   "headline": "Anthropic Copyright Settlement: Publishers Are Making Incorrect Claims on Authors' Payouts",
+   "url": "https://writerbeware.blog/2026/09/04/anthropic-copyright-settlement-publishers-are-making-incorrect-claims-on-authors-payouts/",
+   "outlet": "Writer Beware",
+   "published": "2026-09-04",
+   "summary": "Victoria Strauss reports that authors in the Anthropic copyright class action are discovering publishers filing wrongful claims on their settlement allocations — including 50–100% claims on rights-reverted works where the publisher should get nothing, and 100% claims on in-print books that ought to be split 50/50. Several literary agencies are also claiming 15–25% of allocations despite not being rightsholders. Strauss suspects poor recordkeeping or a systemic glitch more than malice, but the pattern looks widespread across major houses."
+  },
+  {
+   "headline": "Microsoft Tells Court Copilot Rarely Reproduces Books in AI Copyright MDL",
+   "url": "https://www.unite.ai/microsoft-tells-court-copilot-rarely-reproduces-books-in-ai-copyright-mdl/",
+   "outlet": "Unite.AI",
+   "published": "2026-09-04",
+   "summary": "Microsoft moved for summary judgment in the consolidated authors-and-publishers litigation, arguing that an expert review of 8.2 million Copilot conversations found only 24 responses with 30+ words matching the plaintiffs' works — a rate of .00029%. The filing leans on the fair use doctrine, contending LLM training is \"profoundly transformative,\" and points to the authors' own sales data as evidence of no market harm."
+  },
+  {
+   "headline": "Trump administration backs OpenAI in New York Times' copyright case",
+   "url": "https://firstamendment.mtsu.edu/post/trump-administration-backs-openai-in-new-york-times-copyright-case-over-training-of-chatbots/",
+   "outlet": "Free Speech Center (MTSU) / AP",
+   "published": "2026-09-04",
+   "summary": "The Justice Department filed papers supporting OpenAI's fair use argument in its fight with The New York Times, arguing the \"public benefits\" of training large language models on web content \"far outweigh any competitive harm.\" The Times shot back that the administration is siding with \"a handful of trillion-dollar AI companies at the expense of the countless American creators whose work they stole.\""
+  },
+  {
+   "headline": "The AI Writing \"Witch Hunt\" Is a Huge Waste of Everyone's Time",
+   "url": "https://hackernoon.com/the-ai-writing-witch-hunt-is-a-huge-waste-of-everyones-time",
+   "outlet": "HackerNoon",
+   "published": "2026-09-05",
+   "summary": "Boris Zverev argues the crusade against AI-generated text mistakes the tool for the problem, contending it protects \"human mediocrity\" rather than intellectual depth. His sharper point is about honesty: the real offense isn't AI writing, it's people passing off machine output as their own. He wants the fight redirected from the algorithm to the plagiarists hiding behind it."
+  },
+  {
+   "headline": "AI Copyright Claims in Europe: Key Considerations",
+   "url": "https://www.stibbe.com/publications-and-insights/ai-copyright-claims-in-europe-key-considerations",
+   "outlet": "Stibbe",
+   "published": "2026-09-04",
+   "summary": "Stibbe's analysis argues that US fair use has no counterpart in EU law, where copyright exceptions are exhaustively listed and narrowly interpreted, and the DSM Directive's text-and-data-mining exceptions can be opted out of via robots.txt. It also flags the EU AI Act's training-content summary obligation as potential evidence for rights holders, and the prospect of Dutch WAMCA collective actions making the Netherlands a forum for EU-wide claims."
+  }
+ ]
+}

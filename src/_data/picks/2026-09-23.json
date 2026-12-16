@@ -1,0 +1,61 @@
+{
+ "date": "2026-09-23",
+ "picks": [
+  {
+   "headline": "Is AI quietly killing the forums and wikis your IT team relies on?",
+   "url": "https://www.spiceworks.com/ai/is-ai-quietly-killing-the-forums-and-wikis-your-it-team-relies-on/",
+   "outlet": "Spiceworks",
+   "published": "2026-09-22",
+   "summary": "A Spiceworks feature argues that chatbots are quietly strangling the volunteer communities — Wikipedia, vendor docs, forum threads, and wikis — that AI answers draw from. Every instant answer that skips the source removes a chance to turn a reader into a contributor, and Wikimedia's own data shows human readership declining as machines consume its content. The piece frames it as AI \"cannibalizing its own supply chain,\" citing a Pew finding that 10% of sampled webpages already show significant signs of AI authorship."
+  },
+  {
+   "headline": "AI, Deepfakes & Copyright In India: The 2026 Legal Position",
+   "url": "https://www.mondaq.com/india/copyright/1845600/ai-deepfakes-copyright-in-india-the-2026-legal-position",
+   "outlet": "Mondaq",
+   "published": "2026-09-22",
+   "summary": "A Mondaq analysis from law firm Maheshwari & Co. maps India's 2026 legal position on AI-generated works and deepfakes. It notes the Copyright Office accepted that a DABUS-created artwork was original but refused to treat the AI system itself as an \"author\" under Section 2(d)(vi), keeping human involvement central. The piece also covers the updated IT Rules on synthetically generated content and Delhi High Court personality-rights rulings such as Yuvraj Singh v. Ashok Kumar."
+  },
+  {
+   "headline": "OpenAI and Anthropic press Australia to soften AI copyright ban",
+   "url": "https://www.thedailystar.net/news/technology/news/openai-and-anthropic-press-australia-soften-ai-copyright-ban-4279771",
+   "outlet": "The Daily Star",
+   "published": "2026-09-22",
+   "summary": "Reuters reporting, carried by The Daily Star, says OpenAI and Anthropic lodged submissions with an Australian parliamentary inquiry urging a softened stance on the country's refusal to let AI train on local creative content. Anthropic proposed a conditional approval pathway tied to investment or backing Australian creators, while OpenAI framed a broader balance between model training and rights holders. Authors and publishers continue to oppose any exemption without consent or payment."
+  },
+  {
+   "headline": "AI novels: an epidemic?",
+   "url": "https://carolinianuncg.com/2026/09/22/ai-novels-an-epidemic/",
+   "outlet": "The Carolinian",
+   "published": "2026-09-22",
+   "summary": "A Carolinian column revisits the \"Shy Girl\" affair, in which Hachette pulled Mia Ballard's debut horror novel after readers concluded it was substantially AI-written, and traces the fallout through the July 2026 pulling of Call Me, I'll Hide the Body by Minotaur/Macmillan. It questions how amateur readers spotted \"AI slop\" that mainstream publishers' gatekeepers missed, and cites Pangram's finding that nearly half of longform LinkedIn posts are AI-generated."
+  },
+  {
+   "headline": "AI Humanizer Benchmark 2026: 12 Tools Tested on Price and Word Limits",
+   "url": "https://www.financialcontent.com/article/worldnewswire-2026-9-22-ai-humanizer-benchmark-2026-12-tools-tested-on-price-and-word-limits",
+   "outlet": "financialcontent.com",
+   "published": "2026-09-22",
+   "summary": "A third-party \"AI Humanizer Benchmark 2026\" compares 12 tools — including Undetectable AI, QuillBot, StealthWriter, and BypassGPT — on pricing, monthly word limits, and per-request caps. The write-up argues word limits matter as much as subscription price for heavy users, and positions \"Humanize Ai Pro\" as its top pick for free unlimited use. It is promotional third-party content rather than independent journalism."
+  },
+  {
+   "headline": "OpenAI Is Firing Contractors for Using AI to Train Its AI",
+   "url": "https://www.gadgetreview.com/openai-is-firing-contractors-for-using-ai-to-train-its-ai",
+   "outlet": "Gadget Review",
+   "published": "2026-09-22",
+   "summary": "Gadget Review reports that OpenAI contractors on \"Project Lily\" — who score real ChatGPT conversations at over $50 an hour via firms like Mercor — are immediately removed for using AI on the job. The no-LLM rule traces to the \"Curse of Recursion\" failure mode, where models trained repeatedly on AI output degrade over time. A Mercor spokesperson confirmed contracts prohibit LLM use and are enforced, while at least one rater admits to sometimes deliberately selecting the worst responses."
+  },
+  {
+   "headline": "AI boosts college essay scores but weakens student comprehension, experiment finds",
+   "url": "https://www.koreajoongangdaily.com/korea/students-get-ai-boost-in-writing-blow-to-recall/12884915",
+   "outlet": "Korea JoongAng Daily",
+   "published": "2026-09-22",
+   "summary": "Korea JoongAng Daily reports an experiment finding that AI use boosted college students' essay scores while weakening their comprehension and recall of the material. The trade-off — better grades now, thinner retention later — adds to the growing evidence that AI-assisted writing can undercut learning."
+  },
+  {
+   "headline": "The Mount and Authors Guild Foundation to host forum on truth, fiction and AI",
+   "url": "https://www.berkshireeagle.com/arts_and_culture/books/whose-truth-forum-the-mount-authors-guild-foundation/article_518124c5-780a-4024-a814-ff4608de3c59.html",
+   "outlet": "Berkshire Eagle",
+   "published": "2026-09-22",
+   "summary": "The Authors Guild Foundation and The Mount (Edith Wharton Cultural Center) will co-sponsor \"Whose Truth? Writers and Readers Forum,\" a panel on truth, fiction, and AI. Panelists include authors Jia Tolentino, David W. Blight, Maris Kreizman, Jen Gish, David Conrad-Perez, and Michelle Young. The Berkshire Eagle's coverage is subscriber-only, so the full event details sit behind the paywall."
+  }
+ ]
+}

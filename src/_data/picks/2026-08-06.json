@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-06",
+ "picks": [
+  {
+   "headline": "Maximalist Copyright Bullcrap",
+   "url": "https://www.kiwiblog.co.nz/2026/08/maximalist_copyright_bullcrap.html",
+   "outlet": "Kiwiblog",
+   "published": "2026-08-05",
+   "summary": "New Zealand's creative industries alliance WeCreate, representing 30,000 creatives, has warned a parliamentary select committee that a proposed satire and parody exception to copyright law could open the door for AI companies to exploit local artists' work—arguing the bill \"completely ignores AI, the main way copyright infringements happen these days.\" Kiwiblog's David Farrar pushes back hard, calling the objection a red herring: the bill creates narrow exceptions for parody and satire, not a free pass for AI training. The tension is familiar—creatives want maximalist protections, reformers want breathing room for commentary and critique—but NZ's small market makes the stakes feel particularly sharp."
+  },
+  {
+   "headline": "Black Author Vows to Fight Back After He Loses $2 Million Publishing Deal Due to AI Accusations",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/black-author-vows-fight-back-031752440.html",
+   "outlet": "Yahoo Entertainment",
+   "published": "2026-08-05",
+   "summary": "Jerry Falade, the author at the centre of the collapsed $2 million Minotaur/Macmillan deal for *Call Me, I'll Hide the Body*, has gone public with his defence—acknowledging he used an open-source AI tool for research on forensics and crime-scene details but insisting the manuscript itself is his own work. He points to professors who read early drafts as far back as 2021, long before ChatGPT, and notes that three Black authors received major publishing deals this year, and all three later had deals cancelled or disrupted following AI suspicions. \"There seems to be a troubling assumption that when a Black writer produces work that attracts significant attention, the work could not possibly be their own,\" Falade told The Guardian. He has retained an attorney and says his next book will make the bidding war over this one look like \"child's play.\""
+  },
+  {
+   "headline": "3 Tips for Keeping a Unique Voice in AI-Assisted Writing",
+   "url": "https://www.prdaily.com/3-tips-for-keeping-a-unique-voice-in-ai-assisted-writing/",
+   "outlet": "PR Daily",
+   "published": "2026-08-05",
+   "summary": "\"If we all are using AI, we're all sounding like each other,\" warns Karen Freberg, professor of strategic communications at the University of Louisville. Her solution: communications teams need to go beyond broad brand descriptors like \"friendly\" or \"conversational\" and build a \"voice bank\"—a catalogue of signature phrases, avoided words, and characteristic sentence structures that give AI tools enough specificity to preserve an organisation's actual voice. She points to Liquid Death as an exemplar: the water brand's irreverent, un-wellness language is so specific that generic AI defaults would immediately sound wrong. The piece lands in a moment when the homogenising effect of AI prose is becoming impossible to ignore."
+  },
+  {
+   "headline": "AI-Generated Stories Rated Better Quality Than Human-Written Ones, Study Finds",
+   "url": "https://www.theguardian.com/technology/2026/aug/05/ai-generated-stories-rated-better-quality-than-human-written-ones-study-finds",
+   "outlet": "The Guardian",
+   "published": "2026-08-05",
+   "summary": "A new study published in *Judgment and Decision Making* found that 1,682 adults rated AI-generated short stories as more absorbing and higher-quality than human-written ones on the same themes—though participants still gave higher ratings to stories they were *told* were written by people, regardless of who actually wrote them. Researchers at Villanova University found participants were unable to distinguish AI from human stories at better-than-chance levels (40–52% accuracy). Dr. Deena Skolnick Weisberg suggests the preference for AI prose may come down to readability: \"AI writing tends to be clearer, more direct and easier to process.\" Luke Kennard, professor of creative writing at the University of Birmingham, pushed back sharply: \"Given that it's been trained on thousands of years of human work, it would be embarrassing if it wasn't. I suppose the question we should be asking is: is it worth it? And the answer is absolutely, categorically, it is not.\""
+  },
+  {
+   "headline": "Do Androids Dream of Best-Sellers?",
+   "url": "https://www.hollywoodreporter.com/business/digital/do-androids-best-sellers-1236664263/",
+   "outlet": "The Hollywood Reporter",
+   "published": "2026-08-05",
+   "summary": "THR maps the three publishing/AI scandals that have rocked 2026: Mia Ballard's *Shy Girl* (yanked by Hachette after a detector flagged 78% AI-generated text), H.M. Wolfe's *Daggermouth* (60% flagged, published anyway by Simon & Schuster after denials), and now Jerry Falade's *Call Me, I'll Hide the Body* (97% AI score, deal collapsed, film rights auction frozen). The piece asks the uncomfortable question: if a book is good enough to spark a 14-publisher bidding war, does it matter how it was written? It then delivers the kicker: the author fed his own 100% human-written column into a random online AI detector and it flagged 96% as AI-generated. Add the Stanford study finding non-native English writers are falsely flagged over 60% of the time, and the detectors begin to look less like guardrails and more like a new form of gatekeeping."
+  }
+ ]
+}

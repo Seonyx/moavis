@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-01",
+ "picks": [
+  {
+   "headline": "The Gruffalo vs Artificial Intelligence: Could AI-Generated Illustrations Amount to Copyright Infringement",
+   "url": "https://lawdit.co.uk/readingroom/the-gruffalo-vs-artificial-intelligence-could-ai-generated-illustrations-amount-to-copyright-infringement",
+   "outlet": "Lawdit Solicitors",
+   "published": "2026-10-31",
+   "summary": "Reports that Axel Scheffler, illustrator of The Gruffalo, is considering legal action over AI-generated images recreating his characters have reignited debate over when AI output crosses into copyright infringement. The piece walks through how UK copyright law protects illustrations and the questions artists now face."
+  },
+  {
+   "headline": "Wysera Launches an AI Agent That Writes Marketing Content in a Company's Own Voice",
+   "url": "https://www.usatoday.com/press-release/story/54227/wysera-launches-an-ai-agent-that-writes-marketing-content-in-a-companys-own-voice/",
+   "outlet": "USA Today",
+   "published": "2026-10-31",
+   "summary": "Wysera has launched an AI agent that writes marketing content in a company's own voice.",
+   "headline_only": true
+  },
+  {
+   "headline": "Your writing was flagged as AI. What does that actually mean?",
+   "url": "https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram",
+   "outlet": "NPR",
+   "published": "2026-10-31",
+   "summary": "Ghostwriter Sally McGraw was told multiple AI detectors had flagged her human-written sample as machine-generated, an experience she believes cost her a book-proposal job. NPR reports that editors are turning to imperfect detectors to manage a flood of AI submissions, and that different tools can reach dramatically different verdicts on the same text."
+  },
+  {
+   "headline": "Writers are now deliberately making mistakes because, apparently, good prose looks like AI",
+   "url": "https://www.digitaltrends.com/computing/writers-are-now-deliberately-making-mistakes-because-apparently-good-prose-looks-like-ai/",
+   "outlet": "Digital Trends",
+   "published": "2026-10-31",
+   "summary": "Writers are reportedly introducing deliberate imperfections — typos, fewer em dashes, fewer parallel structures — because polished prose increasingly reads as AI-generated. The piece cites novelist Mia Ballard, whose book Shy Girl was withdrawn after a 78.3% AI-written score from Pangram, and warns the self-censorship may flatten prose rooted in other languages and cultures."
+  },
+  {
+   "headline": "Climate skeptics used AI to review their work. It told them they were biased.",
+   "url": "https://thebulletin.org/2026/10/climate-skeptics-used-ai-to-review-their-work-it-told-them-they-were-biased/",
+   "outlet": "Bulletin of the Atomic Scientists",
+   "published": "2026-10-31",
+   "summary": "Documents released after a judge ruled the Energy Department violated federal law reveal how a Trump-era \"Climate Working Group\" used LLMs as editor, peer reviewer, and critic while drafting its report. The scientists say they used AI to tweak language and anticipate objections but did not delegate the writing itself — an unfiltered look at how AI-assisted writing is actually used in scientific publishing."
+  },
+  {
+   "headline": "New Guide, \"Can You Publish An AI-Written Book?\", Draws A Line At Authorship",
+   "url": "https://www.financialcontent.com/article/marketersmedia-2026-10-31-new-guide-can-you-publish-an-ai-written-book-draws-a-line-at-authorship",
+   "outlet": "Financial Content",
+   "published": "2026-10-31",
+   "summary": "A new guide from Authority Acquisition lays out the line between \"AI-generated\" and \"AI-assisted\" books under Amazon KDP's September 2026 guidelines and the US Copyright Office's registration rules. The distinction determines disclosure obligations and copyright eligibility, echoing Authors Guild contract recommendations and scholarly publishing's stance that AI cannot be listed as an author."
+  }
+ ]
+}

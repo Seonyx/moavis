@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-06",
+ "picks": [
+  {
+   "headline": "The Unified Mind in the Age of Artificial Intelligence: Originality, Spiritual Discernment, and Transdisciplinary Flourishing",
+   "url": "https://newspeakonline.com/the-unified-mind-in-the-age-of-artificial-intelligence-originality-spiritual-discernment-and-transdisciplinary-flourishing/",
+   "outlet": "Newspeakonline",
+   "published": "2026-12-06",
+   "summary": "A scholar's two-part reflection on working with AI in research and writing. It frames AI as a \"structural instrument\" rather than a shortcut, exploring the \"Prompt as DNA\" — embedding lived experience and rigor into instructions — and argues that sustained, intentional AI use can sharpen metacognition while keeping the human mind firmly in control of originality and intellectual integrity."
+  },
+  {
+   "headline": "Criticism includes terms such as 'hideous', 'AI slop', 'lazy', 'unspeakably bad' and 'bloody awful'",
+   "url": "https://www.facebook.com/theliverpoolecho/photos/criticism-includes-terms-such-as-hideous-ai-slop-lazy-unspeakably-bad-and-bloody/1518978016995136/",
+   "outlet": "Liverpool Echo",
+   "published": "2026-12-05",
+   "summary": "A piece of AI-generated content drew sharp public criticism, with commenters describing it using terms like \"hideous,\" \"AI slop,\" \"lazy,\" and \"bloody awful.\"",
+   "headline_only": true
+  },
+  {
+   "headline": "Wiley AI: Gateway and Author AI Disclosure Rules",
+   "url": "https://casrai.org/guides/wiley-ai",
+   "outlet": "CASRAI",
+   "published": "2026-12-05",
+   "summary": "A guide disentangling two distinct Wiley initiatives: the Wiley AI Gateway, an MCP-based platform connecting scholarly publisher content to AI assistants, and Wiley's author guidelines, which require authors to disclose AI use at submission while exempting spelling and grammar tools and declining to reject manuscripts solely for AI assistance."
+  },
+  {
+   "headline": "The Prix Pascal opens the debate on AI authorship in literature",
+   "url": "https://foro3d.com/en/2026/diciembre/el-prix-pascal-abre-el-debate-sobre-la-autoria-de-la-ia-en-la-literatu.html",
+   "outlet": "Foro3D",
+   "published": "2026-12-05",
+   "summary": "The creation of the Prix Pascal, a literary award recognizing AI-generated works, has reopened the debate over machine authorship. Critics argue language models merely recombine patterns from their training corpus, producing fluent but derivative prose that lacks humor and original ideas, while defenders see room for technical experimentation."
+  },
+  {
+   "headline": "How to Find Repetitive Chapters in Your Book Using AI: The \"Same Advice, Different Clothes\" Edit",
+   "url": "https://www.youtube.com/watch?v=GXImLmQQkaY",
+   "outlet": "YouTube",
+   "published": "2026-12-05",
+   "summary": "A video tutorial demonstrating how authors can use AI to locate repetitive chapters — passages that deliver the \"same advice in different clothes\" — as part of the revision process.",
+   "headline_only": true
+  },
+  {
+   "headline": "Crusader Kings 3 director admits to using AI for writing new DLC",
+   "url": "https://tribune.com.pk/story/2644079/crusader-kings-3-director-admits-to-using-ai-for-writing-new-dlc",
+   "outlet": "The Express Tribune",
+   "published": "2026-12-05",
+   "summary": "Crusader Kings 3 game director Alexander Oltner admitted using AI to write events for the Silk & Silver DLC after players flagged the dialogue's quality. Paradox promised to rewrite the affected content, and Oltner acknowledged that his own taste for \"snappy, witty\" AI-sounding prose — combined with his final sign-off bypassing normal review — let substandard writing ship."
+  },
+  {
+   "headline": "AI may quickly generate ideas, but working with people leads to more creative ones",
+   "url": "https://scroll.in/article/1096732/ai-may-quickly-generate-ideas-but-working-with-people-leads-to-more-creative-ones",
+   "outlet": "Scroll.in",
+   "published": "2026-12-05",
+   "summary": "Cognitive scientists who study creativity ran an alternate-uses experiment assigning 208 participants to collaborate with either ChatGPT or another person. They found AI generates far more ideas far faster, but its output tends toward the verbose and redundant, while working with a human partner yielded more original results."
+  },
+  {
+   "headline": "Top 6 Best AI Detectors For Academic Writing",
+   "url": "https://leadership.ng/top-6-best-ai-detectors-for-academic-writing/",
+   "outlet": "LEADERSHIP Newspapers",
+   "published": "2026-12-05",
+   "summary": "A hands-on test of six AI detectors against the same set of human-written and AI-assisted academic essays found Clever AI Detector strongest overall, catching roughly 97% of AI-involved texts without false-flagging human work. Copyleaks and Originality.ai excelled in specific categories, though Originality.ai missed nearly half of deliberately \"humanized\" AI essays."
+  },
+  {
+   "headline": "GigaChat Gogol Sequel Draws Mixed Reactions",
+   "url": "https://www.remio.ai/post/gigachat-gogol-sequel-draws-mixed-reactions",
+   "outlet": "Remio AI",
+   "published": "2026-12-05",
+   "summary": "Sber's GigaChat has produced \"Dead Souls: Revival,\" an imagined continuation of Gogol's unfinished novel, built with linguists, engineers, and historians. The project has reopened debate over who can speak for an unfinished author — an entertaining continuation is not the same as authentic authorial intent, and literary resemblance alone can't settle the question."
+  },
+  {
+   "headline": "CBC faces questions over prize-winning submissions alleged to be likely AI-written",
+   "url": "https://nationalpost.com/news/canada/cbc-faces-questions-over-prize-winning-submissions-alleged-to-be-likely-ai-written/",
+   "outlet": "National Post",
+   "published": "2026-12-05",
+   "summary": "The CBC is facing allegations that a prize-winning story and a poem were likely written with AI, after analysis by a US researcher and an AI-detector website flagged the submissions."
+  },
+  {
+   "headline": "Anthropic's $1.5 billion book settlement starts paying authors",
+   "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-05",
+   "summary": "Authors have begun receiving payments from Anthropic's $1.5 billion settlement over pirated books used to train its Claude models, months after a federal judge approved the deal in July. The first round covers undisputed claims, and critic Isaac Butler drew 16,000-plus likes posting his $550.89 check with the complaint that the payout fell short of making him whole."
+  },
+  {
+   "headline": "CBC faces questions over prize-winning submissions alleged to be likely AI-written",
+   "url": "https://ca.news.yahoo.com/cbc-faces-questions-over-prize-130000964.html",
+   "outlet": "Yahoo News Canada",
+   "published": "2026-12-05",
+   "summary": "The CBC is defending its contest process after AI detectors flagged its 2026 short-story and poetry prize winners as likely AI-generated. Both writers deny the allegations — each says the work grew out of grieving a parent — and the episode exposes a widening gap between the scale of AI use and the literary world's ability to detect it."
+  }
+ ]
+}

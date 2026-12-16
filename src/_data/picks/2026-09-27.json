@@ -1,0 +1,82 @@
+{
+ "date": "2026-09-27",
+ "picks": [
+  {
+   "headline": "Goncourt removes Orelien from shortlist after AI authorship claims",
+   "url": "https://www.newsbytesapp.com/news/entertainment/goncourt-removes-orelien-from-shortlist-after-ai-authorship-claims/tldr",
+   "outlet": "NewsBytes",
+   "published": "2026-09-26",
+   "summary": "The Goncourt Academy pulled Thelyson Orelien's novel *It Was Either That Or Die* from its shortlist after AI-detection tools flagged possible machine involvement. Orelien denies using AI, and his French publisher says the manuscript was drafted between 2017 and 2019, before commercial generative AI existed. The episode has reignited debate over whether AI belongs in creative writing and how human authorship can be verified."
+  },
+  {
+   "headline": "Executives carry 6x the copyright exposure of non-managers, CCC finds",
+   "url": "https://ppc.land/executives-carry-6x-the-copyright-exposure-of-non-managers-ccc-finds/",
+   "outlet": "PPC Land",
+   "published": "2026-09-26",
+   "summary": "A CCC and Outsell survey of 570 knowledge workers found executives generate 111 potential unlicensed sharing instances per week — roughly six times the rate of individual contributors — even though they are the group most aware of copyright policy. Employees feed externally published content into AI tools about 11 times a week, and outputs built on that material reach an average of 96 people each time. The report argues copyright compliance must become part of AI governance as content moves into machines at a scale no compliance team can track by hand."
+  },
+  {
+   "headline": "Spotting AI writing: How reliable are the detectors?",
+   "url": "https://techxplore.com/news/2026-09-ai-reliable-detectors.html",
+   "outlet": "Tech Xplore (AFP)",
+   "published": "2026-09-26",
+   "summary": "An AFP explainer uses the Thelyson Orelien controversy to examine how AI-writing detectors actually work. The tools hunt for \"linguistic tics\" such as triadic phrasing and em-dashes, but researchers warn they face a \"moving target problem\" as models evolve and risk false positives, since a writer's genuine stylistic quirks can read as machine-generated. Pangram's own CEO says detection should be a starting point for investigation, not a final verdict."
+  },
+  {
+   "headline": "Will Australia become AI's copyright-busting safe haven?",
+   "url": "https://insidestory.org.au/will-australia-become-ais-copyright-busting-safe-haven/",
+   "outlet": "Inside Story",
+   "published": "2026-09-26",
+   "summary": "Australia's parliamentary AI inquiry is weighing whether to change copyright law to lure Anthropic and OpenAI into training future models onshore. Because copyright is territorial, critics warn a proposed opt-out fund system would let the labs copy creative works from around the world without negotiating licences, effectively turning Australia into a global \"safe haven for copying\" that undermines rights-holders everywhere and strains the Berne Convention."
+  },
+  {
+   "headline": "AI Lawsuit Q2 2026: Complete Settlement and Filing Guide",
+   "url": "https://lawfold.com/ai-lawsuit-q2-2026/",
+   "outlet": "LawFold",
+   "published": "2026-09-26",
+   "summary": "A roundup guide to AI litigation in Q2 2026, tallying over 40 active federal cases spanning copyright, privacy, and employment law, with OpenAI facing the most filings. It lists claimed settlement ranges from roughly $50 for privacy claims to $25,000 for employment-bias cases, and flags filing windows between July and November 2026. The piece frames the quarter as a turning point, with a Ninth Circuit ruling on Stability AI expected to set the standard for AI image-generator cases."
+  },
+  {
+   "headline": "Spotting AI writing: how reliable are the detectors?",
+   "url": "https://iol.co.za/ios/world/2026-09-26-spotting-ai-writing-how-reliable-are-the-detectors/",
+   "outlet": "IOL (AFP)",
+   "published": "2026-09-26",
+   "summary": "IOL's syndication of the AFP explainer on AI-writing detectors, using the Thelyson Orelien controversy as its hook. It reports that detectors hunt for \"linguistic tics\" such as triadic phrasing and em-dashes, but warns their accuracy claims are unverifiable and that a writer's genuine stylistic habits can be misread as machine-generated."
+  },
+  {
+   "headline": "Can AI detectors really spot AI writing? The technology faces a moving target",
+   "url": "https://iol.co.za/business/economy/2026-09-26-can-ai-detectors-really-spot-ai-writing-the-technology-faces-a-moving-target/",
+   "outlet": "IOL (AFP)",
+   "published": "2026-09-26",
+   "summary": "A second IOL syndication of the same AFP piece, reframed around the \"moving target problem\" — the fact that detectors must chase constantly evolving AI models. It reiterates that detection tools publish accuracy percentages that are impossible to verify and do not account for false-positive risk."
+  },
+  {
+   "headline": "Spotting AI writing: how reliable are the detectors?",
+   "url": "https://www.cp24.com/news/entertainment/2026/09/25/spotting-ai-writing-how-reliable-are-the-detectors/",
+   "outlet": "CP24 (AFP)",
+   "published": "2026-09-25",
+   "summary": "CP24's syndicated version of the AFP report on AI-writing detectors, tied to the Orelien row. It notes AFP's own test of the book produced results ranging from \"very likely\" human to \"100 per cent\" AI, and quotes Pangram's CEO urging that detection be treated as a starting point for investigation rather than a final verdict."
+  },
+  {
+   "headline": "Provost of Dartmouth Busted Using AI for His Own Writing in Newspapers and Academic Journals",
+   "url": "https://futurism.com/artificial-intelligence/provost-dartmouth-busted-ai-newspapers-academic-journals",
+   "outlet": "Futurism",
+   "published": "2026-09-26",
+   "summary": "Dartmouth provost Santiago Schnell is facing calls for his removal after his own student newspaper found that nine of his post-ChatGPT published works scored a median of 96% AI-written on the detector Pangram, while everything he published before 2022 read as 100% human. Schnell admitted to using chatbots for \"language refinement\" and copyediting but claimed authorship over his manuscripts — a defense undercut when his statement to The Dartmouth itself came back AI-written. The piece, notably, was first flagged by a Semafor investigation into AI-generated guest op-eds in major US newspapers."
+  },
+  {
+   "headline": "Qatar National Library Hosts \"Write to Inspire\" Program on Future of AI in Publishing",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-9/26/qatar-national-library-hosts-write-to-inspire-program-on-future-of-ai-in-publishing",
+   "outlet": "Qatar News Agency (QNA)",
+   "published": "2026-09-26",
+   "summary": "Qatar National Library wrapped the third edition of its \"Write to Inspire: Books and Authors\" program under the theme \"Books and Authors in the Age of AI,\" convening authors, publishers, and researchers on AI's impact on publishing. A joint paper on Gulf novelists' attitudes toward AI in novel writing was presented, and a debate centered on whether all AI-generated content should carry a standardized, globally recognized label. Organizers framed the goal as bridging traditional publishing with AI tools \"without ever losing the authentic human creativity\" at the heart of a good book."
+  },
+  {
+   "headline": "The 'Shy Girl' AI Book Fiasco Shows That Publishers Are Prioritizing Trends Over Quality",
+   "url": "https://www.yahoo.com/entertainment/articles/shy-girl-ai-book-fiasco-130000711.html",
+   "outlet": "Yahoo Entertainment",
+   "published": "2026-09-26",
+   "summary": "An essay on the \"Shy Girl\" controversy, in which Mia Ballard's \"femgore revenge\" horror novel — self-published in 2025 and later picked up by Hachette — became the first traditionally published book at the center of an AI scandal after the New York Times provided evidence the text was AI-generated. Hachette pulled the title and cancelled its US release, while Ballard denied using AI herself and blamed a collaborator. The piece argues that publishers chasing BookTok trends let marketability crowd out editorial scrutiny, quoting publisher Brooke Warner, who called AI-generated fiction plagiarism and urged younger and older editors to balance crowd-pleasing with standards."
+  }
+ ]
+}

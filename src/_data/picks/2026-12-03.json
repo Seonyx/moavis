@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-03",
+ "picks": [
+  {
+   "headline": "'Unusually High' ICE Activity in Sonoma, Anthropic Pays Up for Stolen Books, and Great America Closing for Good",
+   "url": "https://www.kqed.org/news/12112179/unusually-high-ice-activity-in-sonoma-anthropic-pays-up-for-stolen-books-and-great-america-closing-for-good",
+   "outlet": "KQED",
+   "published": "2026-12-03",
+   "summary": "KQED's monthly Bay Area roundup discusses Anthropic's payout to authors whose books were used to train AI following a copyright infringement lawsuit, with Senior Editor Rachael Myrow joining to break down the settlement."
+  },
+  {
+   "headline": "More Literary Prize Winners Carry Suspected AI Use. Do Experts Prefer AI Writing?",
+   "url": "https://janefriedman.com/more-literary-prize-winners-carry-suspected-ai-use-do-experts-prefer-ai-writing/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-02",
+   "summary": "Contests and awards that draw thousands of submissions largely have no measures in place to prevent AI-generated work from winning, Friedman reports, raising the question of whether judges now prefer AI writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "IBAFEST 2026: No One Can Tell African Stories as Authentically as Africans — Tade Ipadeola",
+   "url": "https://nigeriannewsdirect.com/ibafest-2026-no-one-can-tell-african-stories-as-authentically-as-africans-tade-ipadeola/",
+   "outlet": "Nigerian NewsDirect",
+   "published": "2026-12-02",
+   "summary": "The Ibadan Book and Arts Festival closed its second edition with writers weighing in on AI's limits in storytelling — Professor Hyginus Ekwuazi declared \"AI can take you far, but no further,\" while screenwriter Stephen Okonkwo said AI can generate outlines but cannot humanise a story or develop its argument."
+  },
+  {
+   "headline": "TCAI Resource: Studies on the Impact of AI Use on Student Learning, Writing, and Cognition",
+   "url": "https://www.transparencycoalition.ai/news/tcai-resource-studies-of-ai-use-and-student-learning-cognition-and-success",
+   "outlet": "Transparency Coalition",
+   "published": "2026-12-02",
+   "summary": "The Transparency Coalition AI has gathered reputable studies on how AI affects student learning, writing, and cognition, including MIT Media Lab EEG research showing that students who wrote essays with ChatGPT showed weaker neural activity and scored worse than those writing unaided."
+  },
+  {
+   "headline": "Clever AI Humanizer Review: What Can It Actually Do for Your Writing?",
+   "url": "https://techbuzzireland.com/2026/12/02/clever-ai-humanizer-review-what-can-it-actually-do-for-your-writing/",
+   "outlet": "TechBuzz Ireland",
+   "published": "2026-12-02",
+   "summary": "TechBuzz Ireland reviews Clever AI Humanizer, an editing platform offering rewriting, paraphrasing, grammar checking, and AI-detection tools, arguing that a humanizer should improve the writing rather than disguise poor content."
+  },
+  {
+   "headline": "Pitt HPS's AI Policy",
+   "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/",
+   "outlet": "Daily Nous",
+   "published": "2026-12-02",
+   "summary": "The University of Pittsburgh's Department of History and Philosophy of Science has drafted an AI policy for graduate student writing, holding students wholly responsible for submitted work and requiring disclosure of any AI that generates or modifies substantive content, with \"this was caused by AI\" treated as an aggravating factor rather than an excuse."
+  },
+  {
+   "headline": "Grammar, Word Choice or Structure? Where Students' Views of AI Show the Clearest Link",
+   "url": "https://www.devdiscourse.com/article/education/4014554-grammar-word-choice-or-structure-where-students-views-of-ai-show-the-clearest-link",
+   "outlet": "Devdiscourse",
+   "published": "2026-12-02",
+   "summary": "A survey of students at King Faisal University found that only essay organization — not grammar or word choice — showed a consistent link with how useful students found AI writing tools, with those who saw more value in the tools rating their own ability to arrange ideas slightly higher."
+  },
+  {
+   "headline": "Authors Guild Adds Legal, Development Leaders",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101898-authors-guild-adds-legal-development-leaders.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-12-02",
+   "summary": "The Authors Guild is expanding its leadership team, hiring Ian Rosenberg as general counsel to oversee litigation and advocacy — including its efforts to protect authors' copyright interests amid the growth of AI — alongside new development and programming staff."
+  },
+  {
+   "headline": "Most People Flagged By Pangram Are Using AI To Write",
+   "url": "https://gidmk.substack.com/p/most-people-flagged-by-pangram-are",
+   "outlet": "Gideon M-K: Health Nerd",
+   "published": "2026-12-02",
+   "summary": "A statistical examination of the AI-writing controversy argues that most people flagged by the Pangram detector are genuinely using AI to generate text and lying about it.",
+   "headline_only": true
+  },
+  {
+   "headline": "Industry Fury After Union and AI Firm Given Secret Briefing on Draft Australian AI Copyright Laws",
+   "url": "https://www.theaustralian.com.au/nation/politics/industry-fury-after-union-and-ai-firm-given-secret-briefing-on-draft-australian-ai-copyright-laws/news-story/fee5036e163d9f368d313336be2fd847",
+   "outlet": "The Australian",
+   "published": "2026-12-02",
+   "summary": "Industry groups are reportedly furious after a union and an AI firm were given a secret briefing on draft Australian AI copyright laws.",
+   "headline_only": true
+  }
+ ]
+}

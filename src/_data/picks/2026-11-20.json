@@ -1,0 +1,120 @@
+{
+ "date": "2026-11-20",
+ "picks": [
+  {
+   "headline": "AI Authorship Raises New Risk for Financial Firms",
+   "url": "https://www.wealthmanagement.com/artificial-intelligence/ai-blurs-the-line-between-authorship-and-editing",
+   "outlet": "Wealth Management",
+   "published": "2026-11-19",
+   "summary": "As generative AI becomes embedded in how financial firms produce marketing and thought leadership, regulators and copyright holders are likely to demand proof of who actually wrote what. Watermarking and provenance tools are becoming standard, so firms may soon face obligations to document the role AI played in every piece of content rather than relying on a single \"AI-generated\" label."
+  },
+  {
+   "headline": "10 phrases that show AI wrote your CV – and how to make yourself sound more human!",
+   "url": "https://www.techdigest.tv/2026/11/10-phrases-that-show-ai-wrote-your-cv-and-how-to-make-yourself-sound-more-human.html",
+   "outlet": "Tech Digest",
+   "published": "2026-11-19",
+   "summary": "Careerminds UK's analysis of 42,525 CVs found that over half now contain at least one phrase strongly linked to AI writing, with \"foster\" the single most common tell. Two-thirds of UK hiring managers say screening for AI-generated applications has actively slowed their recruitment timelines."
+  },
+  {
+   "headline": "Best AI Content Detection Tools Every Publisher Should Know About",
+   "url": "https://www.analyticsinsight.net/amp/story/artificial-intelligence/best-ai-content-detection-tools-every-publisher-should-know-about",
+   "outlet": "Analytics Insight",
+   "published": "2026-11-19",
+   "summary": "A rundown of detection tools — Originality.ai, Copyleaks, GPTZero and Winston AI — matched to different parts of the publishing workflow, from high-volume screening to multilingual checks and passage-level flagging. The piece stresses that detection scores are probabilities, not proof of AI authorship, and that the real editorial risk is publishing polished content nobody actually verified."
+  },
+  {
+   "headline": "AI copyright: Creatives, Coalition unite against Labor's carve-out plan",
+   "url": "https://www.theaustralian.com.au/nation/politics/creative-industries-and-coalition-reject-labor-plan-for-ai-copyright-permit-regime/news-story/832c1c3e84463fe831cf57e462d6ea66",
+   "outlet": "The Australian",
+   "published": "2026-11-19",
+   "summary": "Creative industries and the federal Coalition have joined forces to reject Labor's proposed AI copyright carve-out regime, which critics argue would let AI firms exploit copyrighted work without adequate payment.",
+   "headline_only": true
+  },
+  {
+   "headline": "Helping AI text detectors keep up with changing conditions",
+   "url": "https://techxplore.com/news/2026-11-ai-text-detectors-conditions.html",
+   "outlet": "Tech Xplore",
+   "published": "2026-11-19",
+   "summary": "MIT and Cornell researchers demonstrated a technique called test-time adaptation that lets AI text detectors adjust on the fly, lifting accuracy on disguised AI text from 27% to 93%. They say the method could help educators, editors, publishers and hiring managers flag LLM writing passed off as human."
+  },
+  {
+   "headline": "Stanford researchers estimate AI use in 38% of Santa Clara non-debt complaints",
+   "url": "https://superpowerdaily.com/posts/stanford-researchers-estimate-ai-use-in-38-of-santa-clara-non-debt-complaints",
+   "outlet": "Superpower Daily",
+   "published": "2026-11-19",
+   "summary": "A Stanford-affiliated study estimates signs of AI-assisted writing appeared in 36–38% of non-debt complaints in two California counties in 2026, up sharply among self-represented filers. The researchers warn that detector settings alone made one estimate range from 10% to 98%, so detectors should not be treated as evidence in individual cases."
+  },
+  {
+   "headline": "AI Is Drafting More Bay Area Lawsuits, Especially for People Without Lawyers",
+   "url": "https://www.kqed.org/news/12110636/ai-is-drafting-more-bay-area-lawsuits-especially-for-people-without-lawyers",
+   "outlet": "KQED",
+   "published": "2026-11-19",
+   "summary": "More than a third of civil lawsuits filed this year in Santa Clara and San Francisco counties — other than debt collection cases — show signs of AI-assisted writing, according to a new Stanford report, with the steepest rise among people representing themselves. Researchers say AI may lower barriers to legal access but also risks flooding already-strained courts with fictitious citations and arguments."
+  },
+  {
+   "headline": "Did AI write this? How AI impacts Israel's tech industry",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-914612",
+   "outlet": "The Jerusalem Post",
+   "published": "2026-11-19",
+   "summary": "Israel's tech industry has widely adopted AI writing tools for code, documentation, marketing and HR, while local start-ups such as Lightkey and AI21 Labs build new writing and text-processing technologies. Most Israeli tech workers see AI as an opportunity, though concerns linger over accuracy, privacy and job security."
+  },
+  {
+   "headline": "Study Estimates AI Assistance Appears in 12% of Philosophy Published in 2026",
+   "url": "https://news.ssbcrack.com/study-estimates-ai-assistance-appears-in-12-of-philosophy-published-in-2026/",
+   "outlet": "SSBCrack News",
+   "published": "2026-11-19",
+   "summary": "A data-driven analysis of nearly 12,000 philosophy papers, using the MELD detector calibrated against pre-ChatGPT work, estimates about 12% of philosophy published in 2026 involved some form of AI assistance, with higher rates in preprint archives. The estimate is sensitive to detection thresholds, and the detector cannot reliably distinguish full generation from editing, translation or quoted AI output."
+  },
+  {
+   "headline": "Madras HC Examines Coimbatore Library Book Procurement Case",
+   "url": "https://urbanacres.in/madras-hc-examines-coimbatore-library-book-procurement-case-uaa35f7888b3536a77/",
+   "outlet": "Urban Acres",
+   "published": "2026-11-19",
+   "summary": "The Madras High Court deferred a petition seeking a DVAC probe into the alleged procurement of AI-generated books for Coimbatore's Periyar Arivulagam library, pending a division bench decision. The DVAC has registered an FIR and arrested the owner of Agal Vilakku Publishers, suspected of being the primary accused in the case."
+  },
+  {
+   "headline": "Former DMK MLA moves HC seeking DVAC probe in library book procurement scam",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/former-dmk-mla-moves-hc-seeking-dvac-probe-in-library-book-procurement-scam/articleshow/135997048.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-19",
+   "summary": "A former DMK MLA has moved the Madras High Court seeking a DVAC probe into the alleged library book procurement scam involving AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "Madras High Court To Await Division Bench's Decision Before Hearing DMK Leader's Plea",
+   "url": "https://www.livelaw.in/amp/high-court/madras-high-court/madras-high-court-dmk-paranthaman-fir-book-procurement-scam-await-division-bench-decision-559150",
+   "outlet": "Live Law",
+   "published": "2026-11-19",
+   "summary": "A single bench of the Madras High Court said it will await the division bench's decision before ruling on a plea by DMK leader I Paranthaman seeking an FIR in the AI-generated book procurement scam. The court noted the DVAC has already registered an FIR and arrested the owner of Agal Vilakku Publishers, suspected of supplying the fabricated books."
+  },
+  {
+   "headline": "\"Human\" is the Cambridge Dictionary's word of the year for 2026",
+   "url": "https://grandeconsumo.com/en/human-word-year-2026-cambridge-artificial-intelligence/",
+   "outlet": "Grande Consumo",
+   "published": "2026-11-19",
+   "summary": "The Cambridge Dictionary chose \"human\" as its 2026 word of the year, reflecting how AI has reshaped language with terms like \"human-written\" and \"human-made\" used to mark work not produced by machines. The choice lands amid debate over AI training on creative work, with initiatives such as the Authors Guild's \"Human Authored\" pushing for transparency about authorship."
+  },
+  {
+   "headline": "What's the Cambridge Word of The Year 2026? Guess?",
+   "url": "https://m.rediff.com/amp/news/commentary/2026/nov/19/whats-the-cambridge-word-of-the-year-2026-guess/e88e4aa321e9b39fd3c2dd975bd8c32f",
+   "outlet": "Rediff.com",
+   "published": "2026-11-19",
+   "summary": "The Cambridge Dictionary's 2026 Word of the Year — \"human\" — captures a year shaped by AI and a renewed appreciation for human-made work.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Cambridge Dictionary Word of the Year 2026: Why human?",
+   "url": "https://www.bizcommunity.com/article/the-cambridge-dictionary-word-of-the-year-2026-why-human-295767a",
+   "outlet": "Bizcommunity",
+   "published": "2026-11-19",
+   "summary": "Cambridge Dictionary chief editor Colin McIntosh explains why \"human\" was chosen as 2026's word of the year, as compounds like \"human-written\" and \"human-generated\" mark work made by people rather than AI. The choice reflects a shift in which businesses now highlight when content is human-made, with the writer or artist's involvement becoming part of the value."
+  },
+  {
+   "headline": "Is Pangram Racist? The Data Says Probably Not",
+   "url": "https://www.persuasion.community/p/is-pangram-racist-the-data-says-probably",
+   "outlet": "Persuasion",
+   "published": "2026-11-20",
+   "summary": "A computer science professor who used Pangram to expose AI-generated novels argues the \"Pangram is racist\" claim doesn't hold up in the data, running a small survey and testing classic Black authors, who read as fully human. The debate follows AI accusations against authors of color including Thélyson Orélien and Jerry Falade."
+  }
+ ]
+}

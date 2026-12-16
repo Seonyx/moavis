@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-03",
+ "picks": [
+  {
+   "headline": "Nearly Half of Adults Would Hide AI Use in Their Work, Even Though Most Say Others Should Not",
+   "url": "https://thenextweb.com/news/use-ai-survey-ai-disclosure-hypocrisy-workplace",
+   "outlet": "TNW (The Next Web)",
+   "published": "2026-08-02",
+   "summary": "A Use.AI survey of 7,200 adults across the US, Europe, UK, and Latin America found that 46% would not disclose AI-assisted work submitted under their own name, while 54% believe others should disclose equivalent AI use—a contradiction that researchers have been tracking for months. The survey also found 69% of respondents felt entitled to claim authorship if they supplied the instructions and approved the final output, rising to 74% after revision. The findings land just as the EU AI Act's transparency rules took effect on August 2, requiring labels on AI-generated content that could pass as authentic, hinting at a regulatory push that may eventually reach workplace norms."
+  },
+  {
+   "headline": "AI Companies Accused of Buying and Destroying Books for Training Data",
+   "url": "https://www.mediaweek.com.au/ai-companies-destroying-books-train-chatbots",
+   "outlet": "Mediaweek Australia",
+   "published": "2026-08-02",
+   "summary": "A viral video of books being machine-sliced has reignited outrage over AI companies' practice of destructive scanning—purchasing physical books in bulk, cutting off their spines, feeding the pages through industrial scanners, and recycling the remains. ISBNdb, a book database company that pitched itself as a supplier of \"pre-LLM era\" print books guaranteed free of AI slop contamination, has since scrubbed that marketing page and posted a notice claiming it \"has never purchased, scanned, or destroyed a book—for AI training or anything else.\" The backlash lands in a year when the American Library Association recorded its highest-ever book-ban count (5,668 in 2025), and Australia—where PM Albanese recently promised creators \"must retain ownership and control of their work\"—is grappling with a national reading crisis affecting a third of its schoolchildren."
+  },
+  {
+   "headline": "New UK Petition Calls for Greater Transparency on AI Training Data",
+   "url": "https://downthetubes.net/new-uk-petition-calls-for-greater-transparency-on-ai-training-data/",
+   "outlet": "downthetubes.net",
+   "published": "2026-08-02",
+   "summary": "The Society of Authors has joined the Creators' Rights Alliance—representing over 500,000 UK creators across 21 organisations—in a parliamentary petition demanding AI developers be legally required to disclose which copyrighted works were used to train generative AI models, in enough detail for creators to identify their work, enforce rights, and negotiate licences. The petition is timed alongside a House of Lords committee report recommending the government rule out any commercial Text and Data Mining exception to UK copyright law, and a new European Commission feasibility study exploring an EU-level registry for TDM opt-outs using content-recognition technology."
+  },
+  {
+   "headline": "Students Using AI to Cheat: Should Written Exams Be Reinstated or Should the Grading System Change?",
+   "url": "https://www.vietnam.vn/en/sinh-vien-dung-ai-gian-lan-quay-lai-thi-viet-hay-doi-cach-danh-gia",
+   "outlet": "Vietnam.vn",
+   "published": "2026-08-02",
+   "summary": "Vietnamese universities are grappling with AI-facilitated academic dishonesty as tools like ChatGPT, Gemini, and Claude make the boundary between \"learning assistance\" and cheating increasingly hard to police—detection tools still only offer probabilities, not certainty. The Ministry of Education and the Ministry of Public Security have both issued warnings, but education experts argue the real answer isn't a retreat to paper exams: it's redesigning assessment around oral defences, project-based work, group case studies, and requiring students to disclose AI use the way they cite sources. The challenge, they argue, is building assessment that measures what AI can't replace—independent thinking, critical reasoning, and creativity—rather than trying to ban the technology outright."
+  },
+  {
+   "headline": "Magazines and Journals Adapt to Surge in AI-Generated Papers",
+   "url": "https://www.bostonglobe.com/2026/08/02/business/literary-academic-journals-artificial-intelligence/",
+   "outlet": "The Boston Globe",
+   "published": "2026-08-02",
+   "summary": "Literary magazines, academic journals, and medical publications across Boston are struggling with a flood of suspected AI-generated submissions—MIT Press journals report a \"significant uptick,\" with some authors submitting up to five papers a day at $10–$32 per submission in platform fees. AGNI editor Bill Pierce argues that \"embodied human experience will always remain a human strength,\" while NEJM editor-in-chief Dr. Eric Rubin takes a more pragmatic line, accepting AI-assisted writing for research papers (especially from non-native English speakers) but drawing the line at opinion pieces: \"We don't really care about what ChatGPT's opinion is.\" The NEJM recently retracted a case study for AI-manipulated imagery, and Rubin's team is now experimenting with AI detectors—though he won't disclose which ones, fearing authors would game them before submitting."
+  }
+ ]
+}

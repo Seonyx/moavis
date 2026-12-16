@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-20",
+ "picks": [
+  {
+   "headline": "The Mark of the Machine",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-mark-of-the-machine",
+   "outlet": "The New Yorker",
+   "published": "2026-08-19",
+   "summary": "An essay on Anthropic's new Claude watermark, which embeds an invisible statistical signature at the word level. The piece frames the move as E.U. AI Act compliance with deeper motives around training-data hygiene and asserting \"provenance\" over output, while ordinary users experience it as a digital scarlet letter. It closes on the argument that stigmatizing undisclosed AI use still protects the dignity of human authorship."
+  },
+  {
+   "headline": "AI Invades Religion Books on Amazon",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/religion/article/101070-study-finds-63-of-religion-books-on-amazon-likely-ai-written.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-08-19",
+   "summary": "A new Originality.ai study found 63% of English-language religious paperbacks on Amazon were likely AI-written, scanning 2,034 books across 14 faith categories. Witchcraft (78%), Hinduism (76%), and Taoism (74%) ranked highest, with the authors speculating non-native English speakers are using AI to enter the English market. Likely-AI books averaged cheaper and shorter than human-authored ones."
+  },
+  {
+   "headline": "Judicial Immunity Shields Judges From Lawsuits Even When AI Is Alleged To Have Decided A Case",
+   "url": "https://londoninsider.co.uk/judicial-immunity-shields-judges-from-lawsuits-even-when-ai-is-alleged-to-have-decided-a-case/",
+   "outlet": "London Insider",
+   "published": "2026-08-19",
+   "summary": "A Nevada federal judge dismissed a suit against a family court judge accused of delegating her ruling to AI, holding that judicial immunity applies even if a judge relied \"wholly on artificial intelligence.\" The plaintiff's evidence hinged on the judge misreading a phrase aloud. Law professor Eugene Volokh noted the remedy lies in appeals or discipline, not civil liability."
+  },
+  {
+   "headline": "Greek readers remain cautious about fully AI-written books",
+   "url": "https://chytomo.com/en/greek-readers-remain-cautious-about-fully-ai-written-books/",
+   "outlet": "Chytomo",
+   "published": "2026-08-19",
+   "summary": "A study of Greek reading habits found only 31% of readers would consider buying a fully AI-written book, though that rises to 60% when framed as human-AI collaboration. Readers already use AI to explain words, clarify text, and generate summaries. They nonetheless value a human author as a guarantee of a work's intellectual value."
+  },
+  {
+   "headline": "Does Claude's watermark solve the AI transparency problem?",
+   "url": "https://www.techtarget.com/it-infrastructure/opinion/Does-Claudes-watermark-solve-the-AI-transparency-problem",
+   "outlet": "TechTarget",
+   "published": "2026-08-19",
+   "summary": "An explainer on Claude's word-pattern watermark and how it compares to Google's SynthID, sharing weaknesses like needing longer text and breaking under heavy editing. Critics argue it flags everything Claude touches — even lightly-edited human writing — rather than only fully generated text. Privacy and copyright concerns, plus Anthropic's sole possession of the detection key, round out the pushback."
+  }
+ ]
+}

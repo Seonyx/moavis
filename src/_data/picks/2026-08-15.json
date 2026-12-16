@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-15",
+ "picks": [
+  {
+   "headline": "AI-generated books are flooding Amazon and tanking sales for human authors",
+   "url": "https://the-decoder.com/ai-generated-books-are-flooding-amazon-and-tanking-sales-for-human-authors/",
+   "outlet": "The Decoder",
+   "published": "2026-08-15",
+   "summary": "A new arXiv study classified books by full-text AI detection and found that AI-heavy titles make up 20% of the Amazon catalog but only ~12% of sales and revenue. The more damning result: revenue per book fell for titles with *no* detected AI text in seven of eight genres, pointing to \"dilution\" of the whole market rather than slop merely padding the bottom. The authors argue this is exactly the empirical evidence missing from the Kadrey v. Meta copyright case."
+  },
+  {
+   "headline": "Readers Give Higher Ratings to AI Stories and More News for Library Workers",
+   "url": "https://bookriot.com/library-news-updates-august-2026/",
+   "outlet": "Book Riot",
+   "published": "2026-08-14",
+   "summary": "Book Riot's library-news roundup flags a study finding that readers give higher ratings to AI-generated stories, and notes AI creeping into fanfiction communities like Heated Rivalry fandom. It's part of a broader week of publishing anxiety about machine-written prose."
+  },
+  {
+   "headline": "What's Behind The AI Kerfuffle In Publishing?",
+   "url": "https://www.esquireindia.co.in/culture/books-and-music/whats-behind-the-ai-kerfuffle-in-publishing",
+   "outlet": "Esquire India",
+   "published": "2026-08-14",
+   "summary": "Indian publishers, agents, and editors — from Bloomsbury and Penguin India to Writer's Side — weigh in on the fallout from *Shy Girl*, the Commonwealth Prize controversy, and Jerry Falade's withdrawn debut. Detectors are run as indicators but nobody trusts them; agents predict new indemnity clauses in contracts. The piece also notes the EU AI Act's watermarking rules, with Anthropic already watermarking Claude text globally."
+  },
+  {
+   "headline": "2026 Commonwealth Short Story Prize winner Jamir Nazir faces questions over AI authorship",
+   "url": "https://www.optionstheedge.com/topic/culture/2026-commonwealth-short-story-prize-winner-jamir-nazir-faces-questions-over-ai",
+   "outlet": "Options the Edge",
+   "published": "2026-08-14",
+   "summary": "Caribbean winner Jamir Nazir's \"The Serpent in the Grove\" was flagged by detectors for its conspicuous polish; Nazir cites speech-to-text (he has neuropathy) and insists he used AI only for \"research.\" An Atlantic interview deepened the doubts — asked about his stated influence Derek Walcott, he couldn't name a single poem, calling them \"stories.\" The Commonwealth Foundation stood by its decision, and Nazir took the overall prize in June."
+  },
+  {
+   "headline": "The question is not whether AI writes, but whether humans still think",
+   "url": "https://genevasolutions.news/articles/the-question-is-not-whether-ai-writes-but-whether-humans-still-think",
+   "outlet": "Geneva Solutions",
+   "published": "2026-08-14",
+   "summary": "DiploFoundation's Jovan Kurbalija argues the whole detection debate asks the wrong question. He submitted his own 1996 articles to an AI detector that flagged most as machine-written, and his abridged op-ed scored \"100% AI\" while the longer original scored 10% — the absurdity is his point. The real danger, he writes, isn't polished prose but delegating judgment; better to use AI as a sparring partner and value the process over the product."
+  }
+ ]
+}

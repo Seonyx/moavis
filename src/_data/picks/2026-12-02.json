@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-02",
+ "picks": [
+  {
+   "headline": "AI's Colonial Reckoning",
+   "url": "https://publicseminar.org/2026/12/ai-colonial-reckoning/",
+   "outlet": "Public Seminar",
+   "published": "2026-12-01",
+   "summary": "Communications scholars argue that \"data colonialism\" is the most accurate frame for Big Tech's AI power, noting that almost everything created by artists, designers, filmmakers, musicians, and writers is now treated as fair game for training large language models. They push back against historian Quinn Slobodian, who counters that \"colonialism\" is only a loose metaphor and that the AI industry is simply \"plain old capitalism.\""
+  },
+  {
+   "headline": "Copy First, Train Later: Why AI Copyright Fights Begin Before the Model",
+   "url": "https://www.jdsupra.com/legalnews/copy-first-train-later-why-ai-copyright-9922191/",
+   "outlet": "JD Supra",
+   "published": "2026-12-01",
+   "summary": "AI copyright battles are really about the copying that happens before training — finding, downloading, storing, and converting works into training data — and those upstream steps are not legally invisible. The piece walks through Bartz v. Anthropic, where a court separated fair-use analysis by use, treating pirated digital books retained \"forever\" differently from transformative copies used to train specific LLMs."
+  },
+  {
+   "headline": "Booker Prize winners are wrong on copyright: AI training is not pirating",
+   "url": "https://www.afr.com/technology/booker-prize-winners-are-wrong-on-copyright-ai-training-is-not-pirating-20261201-p61im9",
+   "outlet": "Australian Financial Review",
+   "published": "2026-12-01",
+   "summary": "Three Australian Booker Prize winners — Thomas Keneally, Peter Carey and Richard Flanagan — described AI companies as \"vandals\" and \"the richest thieves in history\" over models trained on their work. The AFR column argues they have it wrong, contending that AI training is not pirating."
+  },
+  {
+   "headline": "Google adds Search Console AI click reports",
+   "url": "https://casrai.org/news/google-search-console-ai-clicks-query-groups-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-01",
+   "summary": "Google added clicks and click-through rates from its generative AI search features to Search Console on December 1, alongside new query-group and cross-property reporting covering Search, Discover, and platform accounts such as YouTube, Instagram, TikTok and X. For university publishers and research communications teams, it offers a clearer view of whether appearing in AI answers actually brings readers to their sites."
+  },
+  {
+   "headline": "Originality.ai Releases 2026 AI Slopaganda Statistics Across Nine Sectors",
+   "url": "https://www.freep.com/press-release/story/278782/originality-ai-releases-2026-ai-slopaganda-statistics-across-nine-sectors/",
+   "outlet": "The Detroit Free Press",
+   "published": "2026-12-01",
+   "summary": "Originality.ai has published its 2026 statistics on AI \"slopaganda\" across nine sectors.",
+   "headline_only": true
+  },
+  {
+   "headline": "Best AI for writing company content: how to pick",
+   "url": "https://paragraph.com/articles/best-ai-for-writing",
+   "outlet": "Paragraph",
+   "published": "2026-12-01",
+   "summary": "A shortlist of AI writing tools for small teams — ChatGPT, Claude, Jasper, Copy.ai, Grammarly, plus Paragraph for publishing — with guidance on matching the tool to the bottleneck. The advice: plain chat tools handle occasional copy, Jasper suits on-brand volume, Copy.ai codifies repeatable workflows, and a publishing agent fits when drafts exist but never ship."
+  },
+  {
+   "headline": "Why AI Can Never Replace a Human Editor",
+   "url": "https://janefriedman.com/why-ai-can-never-replace-a-human-editor/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-01",
+   "summary": "Guest author and editor Nathan Bransford argues that editing a manuscript or query letter is something AI cannot do well, because LLMs are \"one big averaging-out-of-everything machine\" trained on the near-totality of human writing. AI, he contends, is backward-looking, nudges writers toward conformity, and sands the edges off a voice — the very things a seasoned human editor is paid to preserve."
+  },
+  {
+   "headline": "From Computer Generated Love Letters to Modern AI Poetry",
+   "url": "https://soaplandtv.co.uk/article/from-computer-generated-love-letters-to-modern-ai-poetry",
+   "outlet": "SoaplandTV",
+   "published": "2026-12-01",
+   "summary": "London's \"Oracle Machines\" exhibition traces computer-generated literature from Christopher Strachey's 1952 love-letter program and Joseph Weizenbaum's 1960s ELIZA through to contemporary AI-assisted poetry. Presented by the Computer Arts Society at BCS Moorgate, it runs until December 8, 2026."
+  },
+  {
+   "headline": "Did the New York Times Just Accidentally Publish an AI-Generated Article?",
+   "url": "https://futurism.com/artificial-intelligence/new-york-times-ai-generated-article",
+   "outlet": "Futurism",
+   "published": "2026-12-01",
+   "summary": "New York Times contributor Jonathan Alpert is denying allegations that he used AI to write or edit a November 25 opinion essay, after the AI detector Pangram flagged more than 70 percent of the piece — and over 90 percent of several of his other 2026 pieces — as likely AI-generated. Alpert says the analyses are wrong, that the essay went through several rounds of editorial revision, and that some of the criticism is politically motivated."
+  },
+  {
+   "headline": "Students' Perceived Usefulness of AI-Assisted Writing Tools and Self-Reported Academic Writing Capability",
+   "url": "https://www.mdpi.com/2075-4698/16/12/433",
+   "outlet": "MDPI",
+   "published": "2026-12-01",
+   "summary": "A cross-sectional study of 305 students at a Saudi public university found that perceived usefulness of AI-assisted writing tools was positively associated with self-reported textual organization quality, but showed no significant association with linguistic accuracy or vocabulary richness. The authors caution that this suggests a modest organization-related perceptual association rather than objective writing improvement or causal learning gains."
+  },
+  {
+   "headline": "AI-generated books or research papers might get as easy to spot as they are to produce",
+   "url": "https://www.linkedin.com/posts/the-economist_ai-generated-books-or-research-papers-might-activity-7533621052568965120-LJOx",
+   "outlet": "The Economist",
+   "published": "2026-12-01",
+   "summary": "The Economist points to techniques that could make AI-generated books and research papers as easy to spot as they are to produce, with an illustration by Giacomo Gambineri."
+  },
+  {
+   "headline": "Amazon Curbs AI-Generated Book Payouts Through Stablecoin Fintechs",
+   "url": "https://www.gurufocus.com/news/9232533/amazon-amzn-curbs-aigenerated-book-payouts-through-stablecoin-fintechs",
+   "outlet": "GuruFocus",
+   "published": "2026-12-01",
+   "summary": "Amazon is tightening controls on a wave of low-quality, AI-generated books by cutting off a payment route used by processors that relied on stablecoin infrastructure from Bridge, mainly serving creators in Africa. The company has also added weekly upload limits and disclosure requirements for AI-assisted writing, amid a report that monthly new book releases on Amazon roughly tripled after ChatGPT launched."
+  },
+  {
+   "headline": "AI Makers Embed Hidden Watermarks in Chatbot Text",
+   "url": "https://wisevoter.com/world/2026/12/01/ai-companies-adopt-watermarks-chatbot-text",
+   "outlet": "Wisevoter",
+   "published": "2026-12-01",
+   "summary": "Anthropic, OpenAI and Google are adopting statistical watermarking that embeds a secret-keyed pattern in LLM output — Claude since August, OpenAI's textGrain since October, and Google's Gemini/SynthID — so that AI-generated text can be flagged. Detection reportedly needs about 20 words with a false-positive rate near 1 in 10,000 for tweet-length text, and the push is driven by the EU AI Act's detectability requirements."
+  },
+  {
+   "headline": "Amazon's AI Book Crackdown Hits Stripe-Powered Startups",
+   "url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups",
+   "outlet": "The Information",
+   "published": "2026-12-01",
+   "summary": "Amazon's crackdown on AI-generated books has hit payment startups powered by Stripe.",
+   "headline_only": true
+  },
+  {
+   "headline": "SLOP + PROPAGANDA = KAKA-AI 'YAN! Slopaganda is Oxford's 2026 Word of the Year",
+   "url": "https://www.facebook.com/abscbnNEWS/photos/slop-propaganda-kaka-ai-yan-slopaganda-is-oxfords-2026-word-of-the-year-a-colloq/1790569826451599/",
+   "outlet": "ABS-CBN News",
+   "published": "2026-12-01",
+   "summary": "\"Slopaganda,\" a portmanteau of \"slop\" and \"propaganda,\" has been named Oxford's 2026 Word of the Year.",
+   "headline_only": true
+  },
+  {
+   "headline": "KBS, MBC and SBS-Naver AI news training copyright lawsuit ruling set for Feb. 4",
+   "url": "https://www.digitaltoday.co.kr/en/view/133351/terrestrial-broadcasters-naver-ai-news-training-copyright-lawsuit-ruling-feb-2027",
+   "outlet": "DigitalToday",
+   "published": "2026-12-01",
+   "summary": "Hearings concluded in a Seoul lawsuit by broadcasters KBS, MBC and SBS against Naver over alleged unauthorised use of their news content to train its in-house LLM, with the first ruling due February 4, 2027. The broadcasters seek damages of 41.0 billion to 47.7 billion won per company, while Naver argues the use was lawful under the news partnership terms in effect at the time."
+  }
+ ]
+}

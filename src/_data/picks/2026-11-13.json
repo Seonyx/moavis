@@ -1,0 +1,151 @@
+{
+ "date": "2026-11-13",
+ "picks": [
+  {
+   "headline": "Who Cares Whether Academics Use AI to Write? We Do. - The Chronicle Review",
+   "url": "https://chronicleofhighereducation.substack.com/p/who-cares-whether-academics-use-ai",
+   "outlet": "chronicleofhighereducation.substack.com",
+   "published": "2026-11-12",
+   "summary": "The Chronicle Review rounds up the debate sparked by political scientist Allison Stanger's essay arguing academic writing should be judged on truth and logic rather than its human or AI origin. Three responses push back, insisting that authorship and the creative process still matter even in analytical prose, and Stanger replies."
+  },
+  {
+   "headline": "Review Finds Strict Ban on AI Authorship Across Medical Publishing Guidelines",
+   "url": "https://bioengineer.org/review-finds-strict-ban-on-ai-authorship-across-medical-publishing-guidelines/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-11-12",
+   "summary": "A scoping review in BMC Medical Ethics finds broad consensus across medical publishing guidelines that AI tools must never be credited as authors and that human researchers must verify all AI-generated content. The study also flags contested disclosure standards, weak misuse detection, and equity concerns for non-native English speakers."
+  },
+  {
+   "headline": "Working with my assistant Xiao Tao, this is how I maintain my cognitive autonomy",
+   "url": "https://www.vietnam.vn/en/lam-viec-voi-tro-ly-tieu-dao-day-la-cach-toi-giu-tu-chu-nhan-thuc",
+   "outlet": "vietnam.vn",
+   "published": "2026-11-12",
+   "summary": "Dao Trung Thanh, author of \"AI Ethics: Principles and Practice,\" proposes rules for responsible AI–human collaboration in writing and editing, distinguishing causal, creative, and legal authorship and warning against confusing cognitive offloading with surrendering judgment. He shares his own workflow with his ChatGPT assistant \"Tiểu Đào,\" where drafting is fast but verifying sources and arguments takes far longer."
+  },
+  {
+   "headline": "Collective Management: Bridging Copyright History and the AI Future",
+   "url": "https://www.americanbar.org/groups/intellectual_property_law/resources/landslide/2026-fall/collective-management-bridging-copyright-history-ai-future/",
+   "outlet": "americanbar.org",
+   "published": "2026-11-12",
+   "summary": "The American Bar Association examines how collective copyright management could apply to AI-generated works and what it means for the future of AI and copyright.",
+   "headline_only": true
+  },
+  {
+   "headline": "Caine Prize Clears Zimbabwean Writer Of AI Allegations, Introduces New Rules",
+   "url": "https://www.timesnownews.com/lifestyle/books/caine-prize-clears-zimbabwean-writer-of-ai-allegations-introduces-new-rules-article-156499828",
+   "outlet": "Times Now",
+   "published": "2026-11-12",
+   "summary": "The Caine Prize for African Writing has cleared Zimbabwean author Simbarashe Steyn Kundizeza of allegations that his winning story \"The Blue Fighter\" was AI-generated, after a forensic investigation found no evidence of generative AI use. The prize also announced new 2027 safeguards, including mandatory AI-use declarations from publishers and disclosure requirements for shortlisted authors."
+  },
+  {
+   "headline": "India Today Political Debate On Tamil Nadu Book Scandal | Periyar Library Row",
+   "url": "https://www.youtube.com/watch?v=6-yMoH9BsJI",
+   "outlet": "YouTube",
+   "published": "2026-11-12",
+   "summary": "An India Today political debate examines the Tamil Nadu Periyar library book procurement scandal over AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "How AI is reshaping the fight over banned books",
+   "url": "https://www.aol.com/articles/ai-reshaping-fight-over-banned-130529000.html",
+   "outlet": "AOL.com",
+   "published": "2026-11-12",
+   "summary": "PEN America and authors warn that school districts are increasingly using AI to scan library collections and flag books for removal, with one Florida district's AI review pulling more than 1,800 titles and Texas and Florida accounting for over 11,400 of nearly 12,000 bans last school year. Critics argue AI can hallucinate or take passages out of context, worsening the book-ban trend."
+  },
+  {
+   "headline": "Tamil Nadu Libraries Act Swiftly to Remove 'Tainted' Books Amid Procurement Scandal",
+   "url": "https://thechenabtimes.com/2026/11/12/tamil-nadu-libraries-act-swiftly-to-remove-tainted-books-amid-procurement-scandal/",
+   "outlet": "The Chenab Times",
+   "published": "2026-11-12",
+   "summary": "Libraries across Tamil Nadu are removing books procured from Agal Vilakku Publication and Phoenix following the Madras High Court's directive, with Connemara Library pulling 523 books and Periyar Arivulagam taking about 1,800 out of public access. DVAC has opened an inquiry into the alleged purchase of AI-generated, overpriced books with fabricated author names."
+  },
+  {
+   "headline": "Tamil Nadu Library Faces Probe Over Alleged Purchase Of AI-Generated Books",
+   "url": "https://www.newsmobile.in/fraud-and-scam/tamil-nadu-library-faces-probe-over-alleged-purchase-of-ai-generated-books/",
+   "outlet": "newsmobile.in",
+   "published": "2026-11-12",
+   "summary": "The Tamil Nadu library faces a probe over its alleged purchase of AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "New Indian mega library rocked by scandal over 'AI-generated books'",
+   "url": "https://thefinancialexpress.com.bd/asia/new-indian-mega-library-rocked-by-scandal-over-ai-generated-books",
+   "outlet": "thefinancialexpress.com.bd",
+   "published": "2026-11-12",
+   "summary": "The Madras High Court has ordered an investigation into allegations that the Periyar Arivulagam library in Coimbatore bought hundreds of books suspected of being AI-generated. Novelist Perumal Murugan flagged nearly 1,800 books from publisher Agal Vilakku Pathippagam with unfamiliar author names, high prices and questionable ISBNs, including one that misattributes a classical Tamil text."
+  },
+  {
+   "headline": "India's new mega library embroiled in 'AI-generated books' scandal",
+   "url": "https://www.tbsnews.net/world/south-asia/indias-new-mega-library-embroiled-ai-generated-books-scandal-1600696",
+   "outlet": "The Business Standard",
+   "published": "2026-11-12",
+   "summary": "The Madras High Court has directed the state anti-corruption agency to investigate purchases and freeze bank accounts linked to a publisher accused of supplying the AI-suspected books to the Periyar Arivulagam library. More than 160 writers, researchers and publishers signed a joint statement demanding an independent inquiry and an audit of public library collections across Tamil Nadu."
+  },
+  {
+   "headline": "Tamil Nadu library scam raises questions over AI-generated books",
+   "url": "https://yourstory.com/ai-story/tamil-nadu-library-scam-ai-generated-books",
+   "outlet": "YourStory.com",
+   "published": "2026-11-12",
+   "summary": "YourStory examines the Tamil Nadu library procurement scam, where Minister A Rajmohan says investigators are probing alleged AI-generated books produced under fake author names and proxy publishing labels. Around 3,000 suspected books in Coimbatore have been boxed and sealed, with another 523 flagged at Chennai's Connemara Library."
+  },
+  {
+   "headline": "Tamil Nadu library faces investigation over allegations of AI-generated books",
+   "url": "https://mezha.net/eng/news/mezha-b3fc08add11f80df9c20f513_tamil_nadu_library/",
+   "outlet": "mezha.net",
+   "published": "2026-11-12",
+   "summary": "The Periyar Arivulagam library in Tamil Nadu is under investigation after novelist Perumal Murugan alleged up to 1,800 books in its collection may have been partly or wholly AI-generated, all bought from a single publisher at unusually high prices. More than 160 writers and publishers have called for an independent inquiry, and the state government has ordered an internal audit of library collections."
+  },
+  {
+   "headline": "AI books to blame after a new public library in India faces investigation",
+   "url": "https://www.techradar.com/ai-platforms-assistants/indias-first-ai-scam-ai-generated-books-to-blame-after-a-brand-new-public-library-in-india-faces-anti-corruption-investigation-just-days-after-opening",
+   "outlet": "TechRadar",
+   "published": "2026-11-12",
+   "summary": "TechRadar reports the brand-new Periyar Arivulagam library faces an anti-corruption investigation just days after opening, over allegations that as many as 1,800 books were partly or wholly AI-generated and bought from a single publisher at inflated prices. Minister A Rajmohan called it potentially \"India's first AI scam.\""
+  },
+  {
+   "headline": "Madras High Court Asks Why PM Modi's 'Mann Ki Baat' Was Not Procured For Public Libraries",
+   "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-book-procurement-scam-mann-ki-baat-not-procured-question-558187",
+   "outlet": "LiveLaw",
+   "published": "2026-11-12",
+   "summary": "The Madras High Court questions why PM Modi's 'Mann Ki Baat' was not procured for public libraries amid the book procurement scam.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-generated books, fake authors: Row erupts over Tamil Nadu library purchases",
+   "url": "https://www.indiatoday.in/amp/programme/super-6/video/ai-generated-books-fake-authors-row-erupts-over-tamil-nadu-library-purchases-3037707-2026-11-12",
+   "outlet": "India Today",
+   "published": "2026-11-12",
+   "summary": "An India Today panel examines the Tamil Nadu library controversy, with panellists claiming thousands of books were acquired at high prices despite being attributed to non-existent authors, prompting accusations of systemic corruption involving political figures."
+  },
+  {
+   "headline": "Madras High Court Questions Why Modi's Mann Ki Baat Was Not Purchased For Tamil Nadu Public Libraries",
+   "url": "https://www.freepressjournal.in/india/madras-high-court-questions-why-modis-mann-ki-baat-was-not-purchased-for-tamil-nadu-public-libraries",
+   "outlet": "Free Press Journal",
+   "published": "2026-11-12",
+   "summary": "The Madras High Court questioned why the Tamil translation of PM Modi's Mann Ki Baat was not purchased for public libraries despite an expert committee's recommendation, while books from a publisher caught up in the scam were selected. DVAC sought four days to register a structured FIR instead of an omnibus one."
+  },
+  {
+   "headline": "Panellists debate allegations over AI generated books procured by Tamil Nadu government",
+   "url": "https://www.indiatoday.in/india/video/debate-on-ai-generated-books-procurement-in-tamil-nadu-government-libraries-ytvd-3037629-2026-11-12",
+   "outlet": "India Today",
+   "published": "2026-11-12",
+   "summary": "Panellists debate the purchase of AI-generated books in Tamil Nadu's government libraries, raising concerns over thousands of books with non-existent authors acquired at high cost and accusations of systemic corruption linked to political figures."
+  },
+  {
+   "headline": "Periyar Arivulagam Library AI-Generated Books Scam Row Escalates | Who Is To Blame?",
+   "url": "https://www.youtube.com/watch?v=Pg5WsleO-n4",
+   "outlet": "YouTube",
+   "published": "2026-11-12",
+   "summary": "A YouTube panel discusses who is to blame as the Periyar Arivulagam library AI-generated books scam row escalates.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Is Destroying Trust Between Writers and Readers",
+   "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+   "outlet": "The Atlantic",
+   "published": "2026-11-13",
+   "summary": "The Atlantic examines how AI literary scams are eroding trust between writers and readers.",
+   "headline_only": true
+  }
+ ]
+}

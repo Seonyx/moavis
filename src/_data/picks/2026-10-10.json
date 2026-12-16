@@ -1,0 +1,84 @@
+{
+ "date": "2026-10-10",
+ "picks": [
+  {
+   "headline": "Someone made an AI slop book about me. I'm not alone",
+   "url": "https://www.abc.net.au/news/2026-10-10/cam-wilson-ai-book-copyright-laws/107220714",
+   "outlet": "ABC News",
+   "published": "2026-10-09",
+   "summary": "ABC technology reporter Cam Wilson found an AI-generated \"slop\" book impersonating him on Amazon — \"Conspiracy Nation Exercises\" by a non-existent author, clearly modelled on his real book. He found an infestation of near-identical books targeting other authors, including debut novelist Natalie Kyriacou. Amazon took the listing down after he complained, though the exact rule broken was never clarified."
+  },
+  {
+   "headline": "'Human-authored' book labels gain ground amid AI scandals",
+   "url": "https://uk.finance.yahoo.com/news/human-authored-book-labels-gain-145532230.html",
+   "outlet": "Yahoo Finance",
+   "published": "2026-10-09",
+   "summary": "Labelling schemes certifying books as human-written are gaining momentum after a string of AI-use scandals, with initiatives from Britain's Books By People, France's Librinova and Germany showcased at the Frankfurt book fair. The US Authors Guild has also introduced a self-certified \"human authored\" mark covering around 6,500 titles. The schemes respond to growing author anxiety about being suspected of undisclosed AI use."
+  },
+  {
+   "headline": "Book Publishers Are Quietly Using More AI. Staff Are Revolting",
+   "url": "https://www.wired.com/story/book-publishers-are-quietly-using-more-ai-staff-are-revolting/",
+   "outlet": "WIRED",
+   "published": "2026-10-09",
+   "summary": "WIRED reports that at least three of the Big Five US publishers — HarperCollins, Simon & Schuster, and Hachette — have quietly adopted AI tools such as Claude, ChatGPT and Jasper for agent emails, publicity copy, cover art and marketing, without public disclosure or author consent. More than two dozen anonymous staffers describe being \"voluntold\" to become \"AI Champions,\" with concerns over legal, ethical and environmental impacts dismissed as \"the cost of doing business.\""
+  },
+  {
+   "headline": "AI can never replace true journalism",
+   "url": "https://www.editorandpublisher.com/stories/ai-can-never-replace-true-journalism,263921",
+   "outlet": "Editor and Publisher",
+   "published": "2026-10-09",
+   "summary": "News Media Canada president Paul Deegan's call for government protection of the news industry has reignited debate on AI in journalism. The piece argues that while ethical reporting is journalism's core, its deeper value lies in spreading ideas and enabling conversation — an \"unshakable component of human connection\" that AI cannot reproduce."
+  },
+  {
+   "headline": "Failed Writer's Journey: Imitative AI and Gatekeeping",
+   "url": "https://www.dailykos.com/stories/2026/10/9/800109624/community/failed-writers-journey-imitative-ai-and-gatekeeping/",
+   "outlet": "Daily Kos",
+   "published": "2026-10-09",
+   "summary": "A self-described \"failed writer\" argues you cannot copyright imitative AI output, and that while most publishers still refuse AI work, the flood of AI slop is overwhelming editors and pushing them toward established names. The result, they warn, is that new, minority and unusual voices become even less likely to break through — \"imitative AI will have made something in our world just a little bit worse.\""
+  },
+  {
+   "headline": "8 Top AI eBook Makers for Writing and Designing eBooks in 2026",
+   "url": "https://southfloridareporter.com/8-top-ai-ebook-makers-for-writing-and-designing-ebooks-in-2026/",
+   "outlet": "South Florida Reporter",
+   "published": "2026-10-09",
+   "summary": "A practical roundup of AI eBook tools — including Piktochart, Designrr and Flipsnack — makes the case that generating text is no longer the hard part of eBook production. The real bottleneck, it argues, is organizing scattered material, establishing visual hierarchy, creating graphics and formatting pages into a finished, distributable publication."
+  },
+  {
+   "headline": "Carnegie Learning Acquires Ethiqly to Expand AI-Powered Writing Instruction",
+   "url": "https://www.citybiz.co/article/916983/carnegie-learning-acquires-ethiqly-to-expand-ai-powered-writing-instruction/",
+   "outlet": "citybiz",
+   "published": "2026-10-09",
+   "summary": "Carnegie Learning has acquired Ethiqly, an AI-powered writing platform that guides students through brainstorming, drafting and revision while giving teachers visibility into how ideas develop. CEO Barry Malkin said the deal reflects a belief that AI should strengthen students' ability to think and communicate rather than do the thinking for them."
+  },
+  {
+   "headline": "If AI Writes Better Code Than You, What Then Makes You a Programmer?",
+   "url": "https://hackernoon.com/if-ai-writes-better-code-than-you-what-then-makes-you-a-programmer",
+   "outlet": "HackerNoon",
+   "published": "2026-10-09",
+   "summary": "A wide-ranging essay argues the line between \"AI-generated\" and \"human-written\" is collapsing, pointing to DHH's \"retirement\" from hand-writing code and Stanley Druckenmiller's AI-assisted Wall Street Journal op-ed. The author contends the more useful distinction is between AI as the source of thinking and AI as a tool for expressing human thinking — and asks where exactly editing becomes generation."
+  },
+  {
+   "headline": "' Human-authored ' Book Labels Gain Ground Amid AI Scandals",
+   "url": "https://www.barrons.com/news/human-authored-book-labels-gain-ground-amid-ai-scandals-fbe8f2a0",
+   "outlet": "Barron's",
+   "published": "2026-10-09",
+   "summary": "Barron's carries the same AFP report on \"human-authored\" book labelling schemes gaining ground amid AI-use scandals, showcased at the Frankfurt book fair.",
+   "headline_only": true
+  },
+  {
+   "headline": "Ghostwriters haunted by AI as commissions fall and machine-written manuscripts rise",
+   "url": "https://www.thebookseller.com/news/ghostwriters-haunted-by-ai-as-commissions-fall-and-machine-written-manuscripts-rise",
+   "outlet": "The Bookseller",
+   "published": "2026-10-09",
+   "summary": "Ghostwriters report that AI is squeezing the profession, with commissions falling and machine-written manuscripts on the rise.",
+   "headline_only": true
+  },
+  {
+   "headline": "Nigerian novel 'The God Weaver' hits Amazon top 10",
+   "url": "https://www.vanguardngr.com/2026/10/nigerian-novel-the-god-weaver-hits-amazon-top-10/",
+   "outlet": "Vanguard News",
+   "published": "2026-10-10",
+   "summary": "Duke Terry Gbande's novel *The God Weaver*, adapted from a screenplay by filmmaker Tejiri Awanovwe, has climbed to 10th on Amazon's African Myths and Legends Best Sellers list weeks after its Abuja launch. Gbande, an AI prompt engineer, said he used AI as a tool in writing the book, and the launch featured a panel debating AI's place in creative writing — with speakers agreeing the author, not the machine, remains responsible for a story's emotional depth and meaning."
+  }
+ ]
+}

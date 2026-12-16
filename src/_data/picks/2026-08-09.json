@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-09",
+ "picks": [
+  {
+   "headline": "Anthropic taken to court for illegal use of published books to train AI",
+   "url": "https://www.postcrescent.com/story/money/2026/08/08/authors-sue-anthropic-for-using-work-without-permission-to-train-ai/91178998007/",
+   "outlet": "Post-Crescent / Appleton",
+   "published": "2026-08-08",
+   "summary": "Anthropic has agreed to pay $1.5 billion to settle a class-action lawsuit brought by authors who alleged the company used pirated copies of their works to train its Claude chatbot — roughly $3,000 per author for about 500,000 books. Judge William Alsup had ruled in June that using legally acquired books for AI training qualified as fair use, but that the more than 7 million digitized books Anthropic \"knew had been pirated\" from sources like Library Genesis did not. Authors Guild CEO Mary Rasenberger called it \"a vital step in acknowledging that AI companies cannot simply steal authors' creative work,\" while experts believe the settlement is a watershed moment in AI copyright battles."
+  },
+  {
+   "headline": "ChatGPT Now Refuses to Copy Famous Authors' Writing Styles",
+   "url": "https://www.explosion.com/207074/chatgpt-now-refuses-to-copy-famous-authors-writing-styles/",
+   "outlet": "Explosion",
+   "published": "2026-08-08",
+   "summary": "OpenAI has quietly updated ChatGPT to refuse direct imitation of named authors' writing styles — living or dead — instead suggesting prose \"inspired by\" broader traits of their work. The change, discovered by users rather than announced, applies to authors from Hemingway and Austen to Cormac McCarthy and George R.R. Martin. While copyright law doesn't typically protect writing style, the timing aligns with multiple ongoing lawsuits including a high-profile Authors Guild case. Users have already found workarounds by describing stylistic elements rather than naming authors directly."
+  },
+  {
+   "headline": "AI accusations against authors of colour spark debate over bias in publishing",
+   "url": "https://www.firstpost.com/lifestyle/ai-accusations-against-authors-of-colour-spark-debate-over-bias-in-publishing-14036860.html",
+   "outlet": "Firstpost",
+   "published": "2026-08-08",
+   "summary": "A string of AI-related controversies involving authors of colour — including Mia Ballard's novel *Shy Girl* pulled by Hachette, Jamir Nazir's Commonwealth Prize-winning story, and Jerry Falade's withdrawn crime novel — has raised questions about whether writers from underrepresented backgrounds face disproportionate scrutiny. Critics point out that AI-detection tools can misread distinctive voices and linguistic traditions from non-Western or colonial literary contexts as machine-generated. The Society of Authors has cautioned against drawing conclusions about a wider pattern, but the cases have prompted calls for more transparent investigation processes before contracts or prizes are revoked."
+  },
+  {
+   "headline": "Featured CEO Says AI Has Made Media Pitching Noisier, Less Effective",
+   "url": "https://www.citybuzz.co/2026/08/08/featured-ceo-says-ai-has-made-media-pitching-noisier-less-effective/",
+   "outlet": "CityBuzz",
+   "published": "2026-08-08",
+   "summary": "Brett Farmiloe, founder and CEO of Featured (which owns HARO and Connectively), says AI has flooded the media pitching ecosystem with low-quality outreach, making it \"more noisy and less effective.\" His platforms now run AI detection and quality scoring on every pitch, allowing journalists to filter out 100% AI-generated submissions with a single click. Farmiloe emphasized that winning pitches in 2026 aren't about volume or speed but about being \"helpful, authentic, relevant, and on time\" — and noted that marketers are increasingly measuring success by AI visibility scores rather than traditional search rankings."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "date": "2026-10-05",
+ "picks": [
+  {
+   "headline": "In the Age of AI, Why Human Stories Still Matter: Arshi Jamil and the Future of Literature",
+   "url": "https://menafn.com/1111757811/In-the-Age-of-AI-Why-Human-Stories-Still-Matter-Arshi-Jamil-and-the-Future-of-Literature",
+   "outlet": "MENAFN",
+   "published": "2026-10-04",
+   "summary": "Author Arshi Jamil considers what makes stories genuinely human as generative AI becomes an everyday writing tool. AI can draft and polish prose in seconds, but literature still hinges on a distinctive, lived voice — and the piece notes copyright law is being forced to reconsider what authorship means when humans and machines both contribute."
+  },
+  {
+   "headline": "Novel by writer accused of using AI tops sales | 1news.az",
+   "url": "https://1news.az/en/news/20261004225508211-Novel-by-writer-accused-of-using-AI-tops-sales",
+   "outlet": "1news.az",
+   "published": "2026-10-04",
+   "summary": "Canadian-Haitian writer Thelson Orelien's debut novel \"It Was That or Death\" has seen sales surge in France and Switzerland after an anonymous account accused him of writing it with AI. Physical sales rose from 12,506 to 18,254 copies in a week, putting the Goncourt-nominated book atop the French novel charts, while publisher Grasset called the accusations \"deeply offensive.\""
+  },
+  {
+   "headline": "Fighting AI Slop in Science Papers",
+   "url": "https://www.unite.ai/fighting-ai-slop-in-science-papers/",
+   "outlet": "Unite.AI",
+   "published": "2026-10-04",
+   "summary": "arXiv announced a new rate-limiting policy capping submitters at two papers a month after submissions to its cs.AI category rose more than sixfold since early 2024, with moderators flagging a rise in thin, \"salami,\" and dense AI-written papers. The piece also highlights new research from Seoul National University and the University of Minnesota on benchmarking and mitigating AI-generated \"scientific slop.\""
+  },
+  {
+   "headline": "Half of surveyed UK novelists fear AI could replace their work entirely",
+   "url": "https://www.thebrighterside.news/post/half-of-surveyed-uk-novelists-fear-ai-could-replace-their-work-entirely/",
+   "outlet": "The Brighter Side of News",
+   "published": "2026-10-04",
+   "summary": "A University of Cambridge report found that 51% of surveyed UK novelists believe AI will likely replace their fiction work entirely, while 39% said generative AI has already hurt their income and 85% expect future earnings to decline. The study, based on 332 responses, also surfaced fears of AI-generated books competing for readers and fake titles listed under authors' names."
+  },
+  {
+   "headline": "Pangram raises $9M as Graphite maps 13,000 AI detection phrases | Dealroom.co",
+   "url": "https://app.dealroom.co/news/feed/pangram-raises-9m-as-graphite-maps-13-000-ai-detection-phrases",
+   "outlet": "Dealroom.co",
+   "published": "2026-10-04",
+   "summary": "Pangram has raised $9 million as its Graphite tool maps some 13,000 AI detection phrases.",
+   "headline_only": true
+  },
+  {
+   "headline": "Polished Prose Suspected as AI-Generated",
+   "url": "https://www.chosun.com/english/industry-en/2026/10/04/II22IB7IWFEVVCB6VC3ATS6A4A/",
+   "outlet": "The Chosun Daily",
+   "published": "2026-10-04",
+   "summary": "A piece examining how polished prose is now suspected of being AI-generated.",
+   "headline_only": true
+  },
+  {
+   "headline": "Forum: AI copyright debate should distinguish training from authorship | The Straits Times",
+   "url": "https://www.straitstimes.com/opinion/forum/forum-ai-copyright-debate-should-distinguish-training-from-authorship",
+   "outlet": "The Straits Times",
+   "published": "2026-10-05",
+   "summary": "A Straits Times forum response argues the AI copyright debate should distinguish training on copyrighted works from the threshold for authorship in AI-assisted outputs. The author rejects a proposed 75% human-originality test, proposing instead a test of \"meaningful human creative control\" to determine when human contribution justifies copyright."
+  },
+  {
+   "headline": "CBA signs landmark AI copyright deal with Copyright Agency | The Australian",
+   "url": "https://www.theaustralian.com.au/business/media/commonwealth-bank-reaches-a-landmark-ai-deal-with-copyright-agency-to-pay-for-content/news-story/dfb224570f6f1f739cc690491ea6b8eb",
+   "outlet": "The Australian",
+   "published": "2026-10-04",
+   "summary": "Commonwealth Bank has reportedly signed a landmark AI copyright deal with the Copyright Agency to pay for content.",
+   "headline_only": true
+  },
+  {
+   "headline": "Anthropic Settles AI Copyright Case For $1.5 Billion | N18G Quarticciolo (4F9rMvUpkG)",
+   "url": "https://media.unisba.ac.id/e181b375/8261e900Ay8LAFUbMScHFQE?share=linkedin&nb=1",
+   "outlet": "media.unisba.ac.id",
+   "published": "2026-10-04",
+   "summary": "Anthropic has settled an AI copyright case for $1.5 billion.",
+   "headline_only": true
+  },
+  {
+   "headline": "Ahrefs finds 7% of AI-using marketers publish mostly unedited AI content - PPC Land",
+   "url": "https://ppc.land/ahrefs-finds-7-of-ai-using-marketers-publish-mostly-unedited-ai-content/",
+   "outlet": "PPC Land",
+   "published": "2026-10-04",
+   "summary": "Ahrefs' second annual State of AI in Content Marketing survey found that 7% of AI-using marketers now publish mostly unedited AI content, up from 4% a year earlier, while 89% manually vet what the tools produce. The survey of about 300 marketers also found 93% use AI, with 24% rating AI writing above human writing, up from 14%."
+  },
+  {
+   "headline": "Content Authenticity: The New Editorial Workflow Challenge - Editorialge",
+   "url": "https://editorialge.com/content-authenticity-editorial-workflow/",
+   "outlet": "Editorialge",
+   "published": "2026-10-04",
+   "summary": "Editorialge argues that content authenticity is shifting from a final quality check to part of the editorial workflow itself, since AI-assisted drafts can arrive quickly but still need fact-checking and judgment. The piece cautions against treating AI detectors as a verdict, noting Stanford research that they can misclassify human writing, especially non-native English."
+  },
+  {
+   "headline": "AI Is Creating \"Doom Loops\" All Over the Economy - Futurism",
+   "url": "https://futurism.com/artificial-intelligence/ai-is-creating-doom-loops-all-over-the-economy",
+   "outlet": "Futurism",
+   "published": "2026-10-04",
+   "summary": "Recently unredacted documents in the New York Times' lawsuit against Microsoft and OpenAI reveal executives knew AI could trigger \"doom loops,\" where AI monetizes human creatives' work while undermining the economic systems that fund it. Internal Microsoft documents admitted the strategy could \"hurt the performance of our models and the entire web,\" as journalists and creative industries lose income and readers."
+  }
+ ]
+}

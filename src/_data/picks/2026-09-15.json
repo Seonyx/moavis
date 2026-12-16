@@ -1,0 +1,61 @@
+{
+ "date": "2026-09-15",
+ "picks": [
+  {
+   "headline": "Why I nearly decked Nick Clegg at the Chiswick Book Festival",
+   "url": "https://chiswickcalendar.co.uk/why-i-nearly-decked-nick-clegg-at-the-chiswick-book-festival/",
+   "outlet": "Chiswick Calendar",
+   "published": "2026-09-14",
+   "summary": "Deborah Annetts, chief executive of the Independent Society of Musicians, recounts confronting former Meta global affairs chief Nick Clegg at the Chiswick Book Festival over the firm's use of scraped creative work to train its AI. She writes that Clegg dismissed the practice as using \"public domain\" material and refused to read a January 2026 report which found one in three UK creative jobs lost to AI and 99% of creators reporting unauthorized scraping. The exchange, she argues, shows the gulf between Big Tech and the copyright that keeps creators earning."
+  },
+  {
+   "headline": "On using AI to write newsletters - Part 2",
+   "url": "https://boz.substack.com/p/on-using-ai-to-write-newsletters-d12",
+   "outlet": "Latin America Risk Report",
+   "published": "2026-09-14",
+   "summary": "In a follow-up to his essay on AI-assisted newsletter writing, the Latin America Risk Report's Boz says he now uses AI far less, finding it takes longer and dulls the thinking that produces original analysis. He argues you can't let AI write the things you want to write, because the struggle is where the learning happens, and warns that AI \"gets lazy\" over long exchanges and drifts into generic clichés. He also notes AI detectors recently flagged some of his hand-written prose as \"likely AI\" for the first time."
+  },
+  {
+   "headline": "AI wants the last word: How chatbots are becoming our argument coaches",
+   "url": "https://www.digitaljournal.com/article/ai-wants-the-last-word-how-chatbots-are-becoming-our-argument-coaches/",
+   "outlet": "Digital Journal",
+   "published": "2026-09-14",
+   "summary": "A Use.AI survey of 7,684 adults across the US, UK, Canada, Australia, the EU and Latin America found 43% have used AI to draft a reply to someone who annoyed or criticised them, rising to 54% among 18-to-34-year-olds. Nearly a third asked a chatbot to make a response sharper, colder or more cutting, and 22% sent an AI-generated comeback in a real exchange. The piece weighs AI's role as an invisible \"conversation coach\" against the risk that manufactured spontaneity erodes authenticity."
+  },
+  {
+   "headline": "Interview with Chinese sci-fi writer: Can Chinese sci-fi find its next breakthrough after Three-Body?",
+   "url": "https://www.globaltimes.cn/page/202609/1370531.shtml",
+   "outlet": "Global Times",
+   "published": "2026-09-14",
+   "summary": "Chinese sci-fi author Chen Qiufan, speaking after winning his seventh Galaxy Award for Ocean Break, says the field still needs \"a work like The Three-Body Problem in the post-Three-Body era\" and a genuinely different path. On AI, which he has experimented with since 2017, Chen calls machine-generated text \"too smooth, like glass that leaves no fingerprints,\" insisting good literature needs the friction of human imperfection. This year's Galaxy Awards guidelines specifically scrutinised improperly labelled AI-generated work."
+  },
+  {
+   "headline": "Audit of 111M references finds 146,932 fake 2025 citations",
+   "url": "https://aiweekly.co/alerts/audit-of-111m-references-finds-146932-fake-2025-citations",
+   "outlet": "AI Weekly",
+   "published": "2026-09-14",
+   "summary": "An arXiv preprint that audited 111 million references across 2.5 million papers on arXiv, bioRxiv, SSRN and PubMed Central estimates 146,932 hallucinated citations appeared in 2025 alone. The authors report a sharp rise in non-existent references after widespread LLM adoption, concentrated in AI-heavy fields and in papers with \"linguistic signatures of AI-assisted writing.\" They also find the fake citations disproportionately credit already prominent, male scholars, reinforcing existing inequities in scientific recognition."
+  },
+  {
+   "headline": "As thousands of AI slop books flood online marketplaces, human authors are getting squeezed",
+   "url": "https://fortune.com/2026/09/14/ai-slop-books-amazon-marketplace-publishing-human-authors/",
+   "outlet": "Fortune",
+   "published": "2026-09-14",
+   "summary": "Fortune reports on two studies quantifying AI's flood of online booksellers: an Originality.AI report found 63% of religious titles published on Amazon in the past year were likely AI-written, while a Stony Brook-led study found about 20% of 14,419 self-published genre novels sold from 2023–2026 had \"substantial\" AI text. Over three years the number of books with observed sales rose 19.2-fold while revenue rose only 8.9-fold, squeezing human authors as AI titles crowd out discovery. Researchers describe a looming split between formulaic AI content and the literary fiction AI can't yet match."
+  },
+  {
+   "headline": "AI Companies Solve Math Problems Decades Old, Warns Fields Medallist",
+   "url": "https://quantumzeitgeist.com/ai-companies-math-problems-solve/",
+   "outlet": "Quantum Zeitgeist",
+   "published": "2026-09-14",
+   "summary": "Twenty-five Fields Medal winners, including Alessio Figalli, signed a declaration warning that AI's application to mathematics is \"severely misaligned\" with the field's goals, after an OpenAI model produced a potential proof of the Navier-Stokes Millennium Prize Problem. Figalli argues AI accelerates results without fostering understanding, generating opaque 166-page proofs that lack a human mathematician's logical sequencing. The group urges the community to treat AI as a tool that must not erode the discipline's core values."
+  },
+  {
+   "headline": "Pangram's AI detector now scans every Substack post after ending a book deal",
+   "url": "https://startupfortune.com/pangrams-ai-detector-now-scans-every-substack-post-after-ending-a-book-deal/",
+   "outlet": "Startup Fortune",
+   "published": "2026-09-14",
+   "summary": "Startup Fortune profiles Pangram Labs, whose detector has been embedded in Substack since July 21, letting readers scan posts over 100 words to see how much of the text it believes is human- or AI-written. The piece traces Pangram's role in the Shy Girl controversy — founder Max Spero flagged the novel at 78% AI, after which Hachette pulled it — and the Commonwealth Short Story Prize dispute. Its warning: publishers and platforms risk treating a black-box score as a verdict, punishing writers who dictate, revise with software, or simply land near AI's patterns."
+  }
+ ]
+}

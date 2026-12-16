@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-26",
+ "picks": [
+  {
+   "headline": "1 million LinkedIn users clicked its 'seems like AI slop' button as dead internet theory proves accurate",
+   "url": "https://fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/",
+   "outlet": "Fortune",
+   "published": "2026-08-25",
+   "summary": "LinkedIn's new \"seems like AI slop\" button racked up more than a million clicks in its first two weeks, and the platform reports members now see 40% fewer views of AI-generated posts. The piece ties the trend to broader dead-internet data: bots made up 61.9% of search requests, and a Pangram analysis found LinkedIn to be the most AI-saturated text platform, with over 40% of long-form posts flagged as fully AI-generated."
+  },
+  {
+   "headline": "An AI Detector Flagged Mary Shelley's Frankenstein as 99% AI Generated",
+   "url": "https://startupfortune.com/ai-detector-flagged-mary-shelleys-frankenstein-as-99-percent-ai-generated/",
+   "outlet": "Startup Fortune",
+   "published": "2026-08-25",
+   "summary": "A viral screenshot showed one AI detector scoring a passage from Frankenstein's fifth chapter as 99% AI-generated, while six other detectors called the same text human. The piece uses the episode to argue detectors measure statistical pattern, not authorship, and notes that a 2023 study found seven tools misclassified 61.3% of TOEFL essays by non-native English writers as AI."
+  },
+  {
+   "headline": "Wall Street Journal defends billionaire's use of AI to write op-ed",
+   "url": "https://www.washingtonpost.com/business/2026/08/25/wall-street-journal-says-ai-generated-op-ed-didnt-breach-its-standards/",
+   "outlet": "Washington Post",
+   "published": "2026-08-25",
+   "summary": "The Wall Street Journal said investor Stanley Druckenmiller did not violate its policies by using AI to write an op-ed criticizing Treasury Secretary Scott Bessent's bond-market interventions. The opinion editor's defense signals a newsroom norm-setting moment over how much AI assistance a bylined column can carry."
+  },
+  {
+   "headline": "AI-detection tools have made huge leaps forward — how good are they?",
+   "url": "https://www.nature.com/articles/d41586-026-02569-3",
+   "outlet": "Nature",
+   "published": "2026-08-25",
+   "summary": "Nature reports that new detectors like Pangram and GPTZero, which train models on human-AI \"mirror\" text pairs rather than perplexity heuristics, now claim near-zero false-positive rates on human writing and are being adopted by journals, conferences, and universities. The trade-off is a higher false-negative rate, and the tools still struggle to judge mixed AI-assisted writing, where human and machine text intertwine."
+  },
+  {
+   "headline": "Barnes & Noble CEO: AI-written books are 'rubbish'",
+   "url": "https://www.yahoo.com/news/videos/barnes-noble-ceo-ai-written-120000592.html",
+   "outlet": "Yahoo News",
+   "published": "2026-08-25",
+   "summary": "Barnes & Noble CEO James Daunt told Masters of Scale the chain actively works to exclude AI-generated books, which he calls \"rubbish,\" though he said transparency labels may be the answer if customer demand appears. He doubts AI will ever write a truly great book."
+  }
+ ]
+}

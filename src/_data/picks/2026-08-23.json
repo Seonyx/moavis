@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-23",
+ "picks": [
+  {
+   "headline": "AI-Generated Children's Stories Contain Bizarre Patterns",
+   "url": "https://futurism.com/future-society/ai-kids-stories-patterns",
+   "outlet": "Futurism",
+   "published": "2026-08-22",
+   "summary": "A University of Washington study that asked six leading AI models to finish sentences about talking animals found they described just 2% of animal characters as female versus 41% as male, across 24,000 responses. Lead author Imani Finkley says the models haven't just erased female characters but all non-masculine identities, amplifying human gender bias \"in strange, unexpected ways.\" The team sees the talking-animal results as a window onto what AI does to storytelling more broadly."
+  },
+  {
+   "headline": "Is AI destroying the art and magic of children's books?",
+   "url": "https://www.creativebloq.com/ai/ai-art/is-ai-destroying-the-art-and-magic-of-childrens-books",
+   "outlet": "Creative Bloq",
+   "published": "2026-08-22",
+   "summary": "A wave of shoddily produced, AI-generated picture books is now showing up in physical shops and libraries, with one illustrator's viral post of an incoherent AI book drawing more than 60,000 likes. The piece ties the boom to tools that let grandparents generate personalized storybooks from photos and details of real children — a practice Wired found is straining family relationships. Macquarie University researcher Daozhi Xu argues children don't love a book because their name appears in it, but because the story is interesting, something AI slop largely lacks."
+  },
+  {
+   "headline": "Thinking is a sport, not a chore: Why children's literature creators will win the war against AI",
+   "url": "https://scroll.in/article/1095103/thinking-is-a-sport-not-a-chore-why-childrens-literature-creators-will-win-the-war-against-ai",
+   "outlet": "Scroll.in",
+   "published": "2026-08-22",
+   "summary": "Children's author Vibha Batra argues, in a self-consciously human-authored essay, that kidlit creators \"will win the war against AI\" because AI only curates what people create — likening it to \"the Uber of the literary world,\" which doesn't own the vehicles it uses. She cites Anthropic's $1.5 billion settlement with authors and a Bloomsbury payout as early wins, and quotes fellow writers arguing that original, heartfelt work depends on \"the joy in the struggle\" machines don't feel."
+  },
+  {
+   "headline": "AI has young writers between a rock and a hard place",
+   "url": "https://www.fastcompany.com/91592042/ai-has-young-writers-between-a-rock-and-a-hard-place",
+   "outlet": "Fast Company",
+   "published": "2026-08-22",
+   "summary": "A Society of Authors survey finds 20% of fiction writers and 25% of nonfiction writers say they use AI, while 65% and 57% respectively believe it will hurt their future income from creative work. The piece argues young writers are caught between adopting AI to stay competitive and avoiding it to preserve trust and originality — a bind deepened by incidents like AI prompts left in published books and fabricated AI-generated quotes."
+  },
+  {
+   "headline": "US Civic Groups Condemn AI Book Hoarding as Unfair Practice",
+   "url": "https://www.chosun.com/english/industry-en/2026/08/22/4UGLKCX6OBEWJOFPZU2HB2MQFY/",
+   "outlet": "Chosun Daily",
+   "published": "2026-08-22",
+   "summary": "US civic groups are condemning the practice of hoarding books for AI training data as unfair. Titles published before the widespread adoption of generative AI are reportedly especially prized, since they represent human-authored content free of machine-generated contamination."
+  }
+ ]
+}

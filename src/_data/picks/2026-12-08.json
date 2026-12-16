@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-08",
+ "picks": [
+  {
+   "headline": "K–12 vs. Higher Ed: Why High School Essays Trigger More False Flags Than University Papers",
+   "url": "https://techbullion.com/k-12-vs-higher-ed-why-high-school-essays-trigger-more-false-flags-than-university-papers/",
+   "outlet": "TechBullion",
+   "published": "2026-12-07",
+   "summary": "AI content detectors flag handwritten high school essays as AI-generated far more often than university papers, largely because the tools measure \"perplexity\" — the predictability of word choices — and reward lexical richness and syntactic complexity. A Stanford study found seven detectors misclassified 61% of TOEFL essays by non-native English speakers, and shorter essays give the tools less text to analyze, skewing scores. The piece argues educators should understand this bias before leveling accusations."
+  },
+  {
+   "headline": "Harry Potter publisher Bloomsbury receives initial $9.3M payout from Anthropic's record copyright settlement",
+   "url": "https://mlq.ai/news/harry-potter-publisher-bloomsbury-receives-initial-93m-payout-from-anthropics-record-copyright-settlement/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury Publishing disclosed an initial £7.2 million ($9.3 million) payout from Anthropic's $1.5 billion copyright class-action settlement, one of the first public-company cash receipts under Bartz et al. v. Anthropic. The publisher had 14,087 titles in the settlement pool, valued at roughly $3,000 each, with proceeds divided between publishers and authors, and says it continues to engage administrators on further tranches."
+  },
+  {
+   "headline": "Harry Potter publisher Bloomsbury receives £7.2m from Anthropic in AI copyright settlement",
+   "url": "https://www.business-live.co.uk/technology/harry-potter-publisher-bloomsbury-receives-35020720",
+   "outlet": "Business Live",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury announced it received £7.2m from Anthropic after a US district court found the Claude maker liable for downloading pirated books to build and maintain a central library. The $1.5bn settlement — the largest copyright class action in US history — allocates roughly $3,000 per pirated work, split equally between publishers and authors."
+  },
+  {
+   "headline": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI",
+   "url": "https://www.dailymail.com/news/article-16350683/anthropic-claude-ai-pirated-books-settlement.html",
+   "outlet": "Daily Mail",
+   "published": "2026-12-07",
+   "summary": "Anthropic has paid Bloomsbury £7.2m, the first payout from its record $1.5bn US copyright settlement after authors sued over Claude being trained on pirated books. More than 14,000 Bloomsbury titles are included, and about 91% of the 482,000 works covered have been claimed. Bloomsbury expects further payments but hasn't disclosed amounts or timing."
+  },
+  {
+   "headline": "Bloomsbury receives £7.2 million from Anthropic's pirated-book settlement",
+   "url": "https://superpowerdaily.com/posts/bloomsbury-receives-7-2-million-from-anthropic-s-pirated-book-settlement",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury confirmed it received £7.2m from Anthropic's $1.5bn settlement, a payout that reflects the existing deal rather than a new one. The report stresses the 2025 ruling's split — using books to train Claude was fair use, but downloading and retaining pirated copies was not — and notes the ~$3,000 per work is split between publishers and authors, not paid to each claimant."
+  },
+  {
+   "headline": "Harry Potter publisher Bloomsbury receives £7.2m from Anthropic in AI copyright settlement",
+   "url": "https://www.aol.com/articles/harry-potter-publisher-bloomsbury-receives-110000000.html",
+   "outlet": "AOL.com",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury announced it received £7.2m from Anthropic after a US district court found the Claude maker liable for downloading pirated books to build and maintain a central library. The $1.5bn settlement, the largest copyright class action in US history, allocates roughly $3,000 per pirated work, split equally between publishers and authors."
+  },
+  {
+   "headline": "Harry Potter Publisher Bloomsbury Lands £7.2m From Anthropic in AI Copyright Row",
+   "url": "https://ground.news/article/harry-potter-publisher-lands-7m-from-anthropic-over-piracy-row",
+   "outlet": "Ground News",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury has received £7.2m from Anthropic in the AI copyright dispute over pirated books used to train Claude.",
+   "headline_only": true
+  },
+  {
+   "headline": "Bloomsbury Anthropic AI Copyright Settlement: £7.2 million payout",
+   "url": "https://www.el-balad.com/17073089",
+   "outlet": "El-Balad.com",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury received £7.2m in the first payout from the Anthropic settlement after a California district court ruled the company liable for downloading pirated books to build a central library. About 91% of the 482,000 works covered have been claimed, and Bloomsbury expects several more payments over the second half of its financial year but hasn't disclosed amounts. It also repaid the $10m Rowman & Littlefield debt, and shares rose 3% in early trading."
+  },
+  {
+   "headline": "UK publisher Bloomsbury gets £7.2m from Anthropic in copyright row",
+   "url": "https://finance.yahoo.com/technology/ai/articles/uk-publisher-bloomsbury-gets-7-110336921.html",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-07",
+   "summary": "Harry Potter publisher Bloomsbury received £7.2m ($9.36m) in the first payout from the Anthropic copyright settlement over pirated books. The publisher — also home to Sarah J Maas — said it expects several more payments over the second half of its financial year but has not disclosed value or timing. It separately repaid the $10m Rowman & Littlefield debt, and shares rose 3% on Monday."
+  },
+  {
+   "headline": "New York Times Sues Brave Over AI Search and Paywalls",
+   "url": "https://openclassactions.com/news/new-york-times-brave-ai-copyright-lawsuit.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-07",
+   "summary": "The New York Times is suing Brave Software over its AI answer feature, its Search API, and the browser's paywall-blocker filter, alleging each copies or delivers its journalism without permission. The complaint, citing Brave's own marketing, names Anthropic, Perplexity, Mistral, xAI and Cohere as Search API users, though none is a defendant. The Times seeks damages, profits, an injunction, and invokes the DMCA over the paywall filter."
+  },
+  {
+   "headline": "Market Watch: Harry Potter publisher receives £7.2m from AI copyright settlement",
+   "url": "https://www.agcc.co.uk/news-article/market-watch-harry-potter-publisher-receives-7-2m-from-ai-copyright-settlement",
+   "outlet": "AGCC",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury received £7.2m ($9.3m) from Anthropic in the first instalment of the pirated-books settlement, and confirmed it has repaid the $10m Rowman & Littlefield debt, leaving the business debt-free. The publisher is also preparing for a sales boost from the HBO Max Harry Potter adaptation, whose first two episodes premiere Christmas Day."
+  },
+  {
+   "headline": "The real footprint of retracted research",
+   "url": "https://www.turnitin.com/blog/the-real-footprint-of-retracted-research-he",
+   "outlet": "Turnitin",
+   "published": "2026-12-07",
+   "summary": "Paper mills — commercial fraud operations selling fabricated manuscripts and authorship slots — are valued at $1B and doubling output every 18 months, with roughly 75% going uncaught. Retracted papers keep accumulating citations (35,000+ for those pulled in 2023) and now pollute generative AI training data, which treats them as credible sources. With 84% of researchers using AI tools, Turnitin argues pre-publication review is the only effective way to protect research integrity."
+  },
+  {
+   "headline": "SiteChat MCP: WordPress AI Content & SEO Automation",
+   "url": "https://www.stl.news/sitechat-mcp-wordpress-ai-content-seo-automation/",
+   "outlet": "STL.News",
+   "published": "2026-12-07",
+   "summary": "SiteChat MCP is a WordPress plugin that connects AI clients such as ChatGPT and Claude to actual publishing operations, letting site owners ask the assistant to draft, edit, schedule and restore posts and pages rather than merely generate text. ODealing advertises 80+ AI tools spanning publishing, SEO, media and WooCommerce, and pitches the workflow to publishers and newsrooms for press releases, business profiles and evergreen guides."
+  },
+  {
+   "headline": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "outlet": "Ars Technica",
+   "published": "2026-12-07",
+   "summary": "Crusader Kings 3 game director Alexander Oltner admitted on the Paradox forums that he used AI for ideation and phrasing in the \"Silk & Silver\" DLC's writing, producing content that \"does not meet our quality standards.\" He acknowledged his personal taste sits close to how AI text sounds — snappy, witty, formulaic — and that he skipped the second-pair-of-eyes review the rest of the team's work receives. The DLC's Steam page also lacks the AI-content disclosure Valve's rules appear to require."
+  },
+  {
+   "headline": "AI Is Making Everything Sound the Same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "outlet": "MIT Press Reader",
+   "published": "2026-12-07",
+   "summary": "Using an ecological lens, this essay argues LLMs are built from our own cultural material and reward responses that resemble the average human, producing a \"monoculture\" across creative and scientific writing. Where human culture prized idiosyncrasy, AI output leans toward sameness — the same tone whether it writes a sonnet, a sales pitch, or a sermon."
+  },
+  {
+   "headline": "DeepMind turned 28,000 papers into code",
+   "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+   "outlet": "The Neuron",
+   "published": "2026-12-07",
+   "summary": "Google DeepMind released \"Formal Papers\" on GitHub: 27,939 published math and computer science papers rewritten by Gemini 4 into Lean code, so a computer can check every step of the reasoning. Some 1,109 papers (4%) carry a \"Refuted Key Results\" section — 2.1% of math and 5.9% of CS papers — though the author cautions a \"refutation\" only means the Lean version of a claim is false, not necessarily the original."
+  },
+  {
+   "headline": "The final content edit: What to check before publishing AI-assisted writing",
+   "url": "https://www.onmanorama.com/news/business/2026/12/07/the-final-content-edit-what-to-check-before-publishing-ai-assisted-writing.html",
+   "outlet": "Onmanorama",
+   "published": "2026-12-07",
+   "summary": "An editor's step-by-step account of the final check before publishing AI-assisted writing: verifying every confident claim (\"always\", \"never\", \"guaranteed\") against sources, and smoothing AI-flavoured openings back into the publication's own voice. The piece argues AI can assemble a draft, but checking what it asserts — and restoring the writer's tone — remains the human's job."
+  },
+  {
+   "headline": "Semafor finds more Jonathan Alpert columns flagged as AI-written; he denies using AI",
+   "url": "https://superpowerdaily.com/posts/semafor-finds-more-jonathan-alpert-columns-flagged-as-ai-written-he-denies-using-ai",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-07",
+   "summary": "Semafor tested multiple Jonathan Alpert columns and found several — two Wall Street Journal pieces at 92% and 88%, and a Los Angeles Times piece at 70% — flagged by Pangram as largely AI-written, widening a dispute that began with his November New York Times essay. Alpert denies using AI and attributes his changed style to years of editorial work, while Pangram's co-founder notes the tool is only about 75% accurate on mixed human-and-AI text."
+  },
+  {
+   "headline": "CK3 Director Admits Using AI on Silk & Silver DLC Writing",
+   "url": "https://everythingedinburgh.com/games/news/crusader-kings-3-director-ai-silk-silver-dlc/",
+   "outlet": "Everything Edinburgh",
+   "published": "2026-12-07",
+   "summary": "Alexander Oltner, Crusader Kings 3's game director, posted a forum confession confirming the Silk & Silver DLC shipped AI-assisted writing, after players noticed the expansion's events carried a familiar LLM intonation. He said he personally wrote some scenes with AI help for ideation and phrasing, and that his own taste — snappy, witty, formulaic — let machine-sounding text through a self-review process that bypassed the studio's normal checks."
+  },
+  {
+   "headline": "Building a Responsible AI Writing Workflow for Modern Digital Work",
+   "url": "https://www.remio.ai/post/responsible-ai-writing-workflow",
+   "outlet": "remio AI",
+   "published": "2026-12-07",
+   "summary": "A vendor guide to building a responsible AI writing workflow: use AI for research and drafting while keeping humans responsible for judgment, verification and the final message, and treat first drafts as working material rather than finished copy. It advises checking factual claims, and using AI detectors only as a prompt for closer review rather than definitive proof of authorship."
+  },
+  {
+   "headline": "Fake books as dangerous as counterfeit currency: Special court rejects publisher's bail plea",
+   "url": "https://www.dinamalar.com/kalvimalareng/1/62653-fake-books-as-dangerous-as-counterfeit-currency-special-court-rejects-publisher39s-bail-plea",
+   "outlet": "Dinamalar",
+   "published": "2026-12-07",
+   "summary": "A Chennai special court rejected the bail plea of Mohan, proprietor of Agal Vilakku publishing house, observing that \"fake books are as dangerous as counterfeit currency.\" Mohan is accused of using AI to produce books under fictitious authors' names and supplying them to public libraries in Coimbatore; the judge found the allegations serious enough that bail could hamper the investigation."
+  },
+  {
+   "headline": "Books are the antidote to AI, the kryptonite to its dark powers",
+   "url": "https://www.facebook.com/MarieClaire/posts/books-are-the-antidote-to-ai-the-kryptonite-to-its-dark-powers/1515621737089555/",
+   "outlet": "Marie Claire",
+   "published": "2026-12-07",
+   "summary": "Marie Claire shares the sentiment that books are the antidote to AI — its kryptonite.",
+   "headline_only": true
+  },
+  {
+   "headline": "Bloomsbury gets £7.2m: Anthropic settlement payouts begin",
+   "url": "https://www.nacionale.com/en/articles/is-anthropic-settlement-paying-authors-bloomsbury-7-2m-first-payment-when-rest-paid",
+   "outlet": "Nacionale",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury has received £7.2m as the first Anthropic settlement payouts begin.",
+   "headline_only": true
+  },
+  {
+   "headline": "Bloomsbury Receives 7.2 Million Pounds in Anthropic Settlement",
+   "url": "https://cwibc.co.id/en/bloomsbury-anthropic-settlement-payment-2026",
+   "outlet": "cwbc.co.id",
+   "published": "2026-12-07",
+   "summary": "Bloomsbury received £7.2m ($9.3m), its first payment from Anthropic's $1.5bn copyright settlement over books downloaded without permission, with more than 14,000 of its titles in the agreement. The report adds detail on individual payouts: author Isaac Butler posted a settlement check of $550.89, and Anthropic must still contribute roughly another $450m to complete the fund, tied to a public offering or significant investment."
+  },
+  {
+   "headline": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
+   "url": "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
+   "outlet": "Unite.AI",
+   "published": "2026-12-07",
+   "summary": "Suno will introduce \"Liner Notes\" and a human-authored badge in the coming weeks, giving creators optional ways to document and signal the human work behind songs made with its tools. Only songs whose verifiable human creative contribution reaches a minimum will qualify for the badge, which certifies human input without claiming AI was absent. The announcement follows YouTube's move to exclude fully AI-generated tracks from monetization."
+  },
+  {
+   "headline": "AI Music Generator Suno Is Fine With YouTube Demonetizing AI Songs",
+   "url": "https://www.hollywoodreporter.com/music/music-industry-news/suno-endorses-youtube-decision-to-demonetize-ai-music-1236770914/",
+   "outlet": "The Hollywood Reporter",
+   "published": "2026-12-07",
+   "summary": "Suno endorsed YouTube's decision to demonetize fully AI-generated songs, with CEO Mikey Shulman saying monetization should center on \"rewarding human artistry and creativity.\" Alongside four principles on \"AI, human creativity, and monetization,\" Suno will add \"liner notes\" showing the human effort behind a song and a \"human-authored\" label for songs meeting a minimum verifiable threshold of human creativity."
+  },
+  {
+   "headline": "Indie artist Zanther sues Udio, alleging an artist-name prompt recreated his chorus",
+   "url": "https://superpowerdaily.com/posts/indie-artist-zanther-sues-udio-alleging-an-artist-name-prompt-recreated-his-chorus",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-07",
+   "summary": "Independent musician Zanther (Zachary T. Bishop) sued Udio operator Uncharted Labs, alleging that prompting for songs \"in the style of Zanther\" reproduced his chorus and distinctive elements from four tracks without specifying genre or tempo. The Iowa complaint seeks destruction of training copies and, if needed to stop infringement, the model weights derived from them, with statutory damages potentially reaching $600,000."
+  },
+  {
+   "headline": "AI music company Suno is introducing \"principles\" about \"AI, human creativity, and monetization.\"",
+   "url": "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
+   "outlet": "The Verge",
+   "published": "2026-12-07",
+   "summary": "Suno is introducing principles on \"AI, human creativity, and monetization\" after YouTube said it would demonetize AI music. In the coming weeks the company plans to let creators add a \"human-authored\" badge to songs that have a minimum verifiable amount of human creativity."
+  },
+  {
+   "headline": "Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs",
+   "url": "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
+   "outlet": "Variety",
+   "published": "2026-12-07",
+   "summary": "Suno endorsed YouTube's decision to demonetize fully AI-generated music, with CEO Mikey Shulman outlining new guidelines to maintain \"a human-centric music ecosystem.\" The company plans to introduce liner notes — credits outlining the work behind a song — and a \"human-authored\" label, and says the guidelines were in development for more than a year."
+  },
+  {
+   "headline": "Suno proposes 'human-authored' labels for AI-assisted songs",
+   "url": "https://superpowerdaily.com/posts/suno-proposes-human-authored-labels-for-ai-assisted-songs",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-07",
+   "summary": "Suno's December 7 principles propose a \"human-authored\" label for songs meeting a minimum verifiable human-creativity threshold, plus liner notes documenting contributors' work. CEO Mikey Shulman backed YouTube's exclusion of fully AI-generated tracks from subscription payouts while arguing disclosure should focus on low-input cases like a song made from one prompt — and the label and notes remain proposals that streaming services have not agreed to recognize."
+  },
+  {
+   "headline": "AI music platform Suno will let creators show badges to flaunt the human input",
+   "url": "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/",
+   "outlet": "Digital Trends",
+   "published": "2026-12-07",
+   "summary": "Suno will let creators generate read-only Liner Notes links showing the extent of human work in a song, and add a \"Human-authored\" badge for songs meeting a minimum verifiable amount of human creativity, while low-effort single-prompt songs should carry a simple disclosure. The piece notes a Guardian investigation found AI-generated music with millions of plays still appears unlabeled across Spotify, Apple Music, YouTube, Deezer and Tidal."
+  },
+  {
+   "headline": "Suno Human-Authored Badge: What Changes for AI Music",
+   "url": "https://explainx.ai/blog/suno-human-authored-badge-liner-notes-low-intent-music-demonetization-december-2026",
+   "outlet": "explainx.ai",
+   "published": "2026-12-07",
+   "summary": "Suno CEO Mikey Shulman published the company's principles for AI, human creativity and monetization, agreeing with YouTube's move to exclude fully AI-generated tracks from payouts and promising private Liner Notes plus an optional human-authored badge \"in the coming weeks.\" The piece flags that no platform has agreed to accept either tool as proof, and that a self-applied badge is effectively self-attestation."
+  },
+  {
+   "headline": "Suno CEO Agrees With YouTube Cutting Pay for Fully AI-Generated Songs",
+   "url": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+   "outlet": "Billboard",
+   "published": "2026-12-07",
+   "summary": "Suno's CEO published a blog post supporting YouTube's move to demonetize fully AI-generated music and laying out four principles aimed at a \"human-centric music ecosystem.\" In coming weeks Suno will add Liner Notes (private, read-only links showing human effort), an optional human-authored badge for songs meeting a minimum threshold, and broader work with DSPs. Tidal has claimed 94% of the AI songs it caught came from Suno."
+  },
+  {
+   "headline": "Suno Backs YouTube's AI-Music Demonetization, Plans 'Human-Authored' Badge for Songs",
+   "url": "https://finance.biggo.com/news/87d14593-11a2-4232-b8c0-ed10d45d0d14",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-07",
+   "summary": "Suno unveiled principles on \"AI, human creativity, and monetization\" and a forthcoming human-authored label for songs with a minimum verifiable human contribution, days after YouTube said it would stop paying ad revenue on fully AI-generated music. Under the plan, single-prompt songs would carry a disclosure while multi-prompt tracks count as having some human involvement — though streaming platforms are under no obligation to honor Suno's labels as proof."
+  },
+  {
+   "headline": "Suno to introduce human-authored music labels as AI monetisation rules tighten",
+   "url": "https://routenote.com/radar/suno-to-introduce-human-authored-music-labels-as-ai-monetisation-rules-tighten/",
+   "outlet": "RouteNote",
+   "published": "2026-12-07",
+   "summary": "Suno announced plans to introduce features recognizing human creativity and providing transparency around AI-made music, with co-founder Mikey Shulman outlining two upcoming tools: private Liner Notes and a human-authored badge. The company also expressed support for YouTube's decision to exclude fully AI-generated music from subscription payouts, though it has yet to outline the exact criteria for the badge or confirm whether streaming services will recognize it."
+  },
+  {
+   "headline": "Suno to add 'Liner Notes' and 'Human-Authored' badges in coming weeks",
+   "url": "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/",
+   "outlet": "Music Ally",
+   "published": "2026-12-07",
+   "summary": "Suno is rolling out new liner notes and human-authored badges in the coming weeks, and promising to work more closely with the music industry on labelling and transparency."
+  },
+  {
+   "headline": "French-owned women's interest sites deploy AI under house bylines",
+   "url": "https://pressgazette.co.uk/news/french-owned-womens-interest-sites-deploy-ai-under-house-bylines/",
+   "outlet": "Press Gazette",
+   "published": "2026-12-07",
+   "summary": "UK women's interest sites owned by French publisher Reworld Media — Netmums, Doctissimo and WeWomen — are publishing AI-generated news articles under team \"house\" bylines, with one Netmums piece found 100% AI-generated including its images. The sites publish around eight such stories a day under the Netmums Editorial byline, while a French researcher says some content appears 100% AI-generated in French then translated into English. All three titles also produce human-authored content."
+  },
+  {
+   "headline": "Police-media guidelines update | Women's interest sites push AI under house bylines",
+   "url": "https://pressgazette.substack.com/p/police-media-guidelines-update-womens",
+   "outlet": "Press Gazette",
+   "published": "2026-12-07",
+   "summary": "Press Gazette's newsletter leads with its research finding that Reworld Media's UK women's interest titles publish mainly AI-generated articles under generic house bylines without flagging them, which it argues risks undermining the brand. It also notes that News Corp and AI browser company Brave have settled their copyright dispute."
+  },
+  {
+   "headline": "Harry Potter publisher gets £7.2m payout from Anthropic",
+   "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+   "outlet": "The Times",
+   "published": "2026-12-07",
+   "summary": "Harry Potter publisher Bloomsbury has received a £7.2m payout from Anthropic.",
+   "headline_only": true
+  }
+ ]
+}

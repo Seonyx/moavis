@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-02",
+ "picks": [
+  {
+   "headline": "AI Slop Threatens Trust in Science",
+   "url": "https://spectrum.ieee.org/ai-slop-trust-science",
+   "outlet": "IEEE Spectrum",
+   "published": "2026-11-01",
+   "summary": "IEEE Spectrum's November issue explores how AI-generated \"slop\" threatens trust in science. Features editor Eliza Strickland and writer Benjamin Skuse detail how effortlessly plausible AI papers can now be produced, and how scholarly publishers and Wikipedia are locked in an arms race between increasingly believable fakes and the tools meant to catch them."
+  },
+  {
+   "headline": "YARO Plans January 2027 Launch to Turn Anyone's Ideas into Audio Stories Across Languages",
+   "url": "https://www.prlog.org/13180364-yaro-plans-january-2027-launch-to-turn-anyones-ideas-into-audio-stories-across-languages.html",
+   "outlet": "PRLog",
+   "published": "2026-11-01",
+   "summary": "Silicon Valley startup YARO Audio is building a voice-first storytelling and publishing platform that turns spoken ideas into structured stories and multilingual audio across 20 languages. The platform combines AI-assisted story development, narration, translation, and publishing, with a launch planned for January 2027."
+  },
+  {
+   "headline": "Reigning in the Thought Police",
+   "url": "https://authorlink.com/writing-insights/reigning-in-the-thought-police-2026/",
+   "outlet": "Authorlink",
+   "published": "2026-11-01",
+   "summary": "An Authorlink piece on reining in the \"thought police\" of AI writing detection, amid the growing backlash against AI-based accusations leveled at authors.",
+   "headline_only": true
+  },
+  {
+   "headline": "Copyright Office Holds Line: AI Outputs Not Copyrightable, Prompting Return to Formalities",
+   "url": "https://news.lavx.hu/article/copyright-office-holds-line-ai-outputs-not-copyrightable-prompting-return-to-formalities",
+   "outlet": "lavx.hu",
+   "published": "2026-11-01",
+   "summary": "The US Copyright Office is holding firm that only human-authored works qualify for copyright, leaving AI-generated output in the public domain. Citing Cory Doctorow, the piece argues this will push companies to recreate private registration systems to track which parts of their products are human-made versus machine-generated."
+  },
+  {
+   "headline": "Authors losing lifetime of creative works over AI",
+   "url": "https://observer.ug/lifestyle-entertainment/authors-losing-lifetime-of-creative-works-over-ai/",
+   "outlet": "The Observer Media Ltd",
+   "published": "2026-11-01",
+   "summary": "The Observer recounts how authors such as Thelyson Orelien, Jerry Falade, and Mia Ballard have lost publishing deals and reputations after AI-detection tools flagged their novels as machine-generated. The piece notes Tope Folarin's argument that AI accusations are being wielded disproportionately against Black and brown authors."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-18",
+ "picks": [
+  {
+   "headline": "An AirTag tracked a shipment of rare books to an Amazon AI training facility",
+   "url": "https://the-decoder.com/airtag-reveals-how-amazon-destroys-rare-books-for-ai-training/",
+   "outlet": "The Decoder",
+   "published": "2026-08-17",
+   "summary": "A 404 Media investigation placed an AirTag inside a shipment of rare books and followed it to a Las Vegas warehouse housing Amazon's VGT3 team, whose logo is a T. rex holding a book. Workers there reportedly cut off book spines to speed scanning, destroying copies to feed Amazon's Nova models. Booksellers suspect AI firms are trying to systematically digitize every book by ISBN — printed texts are prized because they predate 2022 and are free of AI-generated content. Anthropic ran a similar \"Project Panama,\" and a judge in that case ruled the scanning was fair use partly because the originals were destroyed."
+  },
+  {
+   "headline": "Petition for creators' rights over AI usage reaches 10k signatures",
+   "url": "https://www.artsprofessional.co.uk/news/petition-for-creators-rights-over-ai-usage-reaches-10k-signatures",
+   "outlet": "Arts Professional",
+   "published": "2026-08-17",
+   "summary": "The Creators' Rights Alliance petition, demanding a statutory duty for AI developers to disclose which copyrighted works trained their models, has passed 10,000 signatures — the threshold at which the UK government must respond. The CRA, chaired by Society of Authors chief Anna Ganley, wants disclosure \"in enough detail for creators to identify the use of their work, enforce their rights, negotiate licences and be fairly paid.\" Organisers frame it as the minimum creators should expect, following the government's U-turn on a broad data-mining exception."
+  },
+  {
+   "headline": "'We're becoming statistically boring': With AI, are people losing their voice?",
+   "url": "https://www.hrreporter.com/focus-areas/culture-and-engagement/were-becoming-statistically-boring-with-ai-are-people-losing-their-voice/394784",
+   "outlet": "HR Reporter",
+   "published": "2026-08-17",
+   "summary": "An Omni Calculator survey of 921 U.S. workers finds a quarter of those who use AI for workplace messages say their writing no longer sounds like them, and nearly a third catch themselves writing in an \"AI style\" even unaided. Researchers describe \"adaptive dehumanization\" — AI as a \"statistical averaging machine\" that flattens the edges, converging everyone toward the mean. Gen Z is the most skeptical generation by a wide margin: 44% think an AI-using colleague didn't care enough to write the message themselves, and 61% would rather receive a slightly messy, human-written message than a polished AI one."
+  },
+  {
+   "headline": "Why \"Not...But...\" constructions flood all AI outputs",
+   "url": "https://eu.36kr.com/en/p/3940739242868104",
+   "outlet": "36Kr",
+   "published": "2026-08-17",
+   "summary": "The \"It is not X, but Y\" reframe — along with the em dash, the three-parallel structure, and \"I've got you\" — now ranks among AI writing's \"Four Great Classics,\" and Pangram found the \"Not just X, but Y\" variant appears three times more often in AI text than human prose. The piece traces the tic to training data and RLHF, arguing humans use the pattern to overturn a real premise while AI invents a nonexistent one, producing a preachy, over-complete \"AI vibe.\" The cost is a reversal of roles: writers now deliberately inject errors to prove they're human, a trend Wired calls the \"anti-AI literary subculture.\""
+  },
+  {
+   "headline": "AI art risks destroying our imaginations",
+   "url": "https://uscatholic.org/articles/202608/ai-art-risks-destroying-our-imaginations/",
+   "outlet": "U.S. Catholic",
+   "published": "2026-08-17",
+   "summary": "This essay argues that accepting machine-made copies of what already exists risks atrophying the human capacities — like deep reading — that go unused, and that as AI content proliferates the \"cultural gene pool\" is depleted as models train on their own output. It cites the Shy Girl saga, a Stanford study showing human image sales collapsed after AI entered a digital marketplace, and the Authors Guild's copyright suit as the main line of resistance. Its conclusion: today's AI \"slices and dices and repackages,\" and losing the human connection to our stories, songs, and pictures means losing a significant piece of who we are."
+  }
+ ]
+}

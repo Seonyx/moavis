@@ -1,0 +1,54 @@
+{
+ "date": "2026-11-03",
+ "picks": [
+  {
+   "headline": "Why copyright has become a major legal minefield in the age of AI",
+   "url": "https://lawnews.nz/intellectual-property/why-copyright-has-become-a-major-legal-minefield-in-the-age-of-ai/",
+   "outlet": "Law News",
+   "published": "2026-11-02",
+   "summary": "Stanford law professor Mark Lemley calls copyright \"a sort of law in ferment,\" with more than 150 AI lawsuits filed worldwide and courts split on whether models illegally store copies of training works — Germany says yes, England says no, and the US has yet to decide. US courts have largely treated AI training as fair use, though rulings like Thomson Reuters v Ross Intelligence and Bartz v Anthropic carve out exceptions."
+  },
+  {
+   "headline": "Alphabet Shareholder Sues Executives Over AI Copyright Claims",
+   "url": "https://news.bloomberglaw.com/securities-law/alphabet-shareholder-sues-executives-over-ai-copyright-claims",
+   "outlet": "Bloomberg Law",
+   "published": "2026-11-02",
+   "summary": "An Alphabet shareholder is suing the CEO, cofounders, and board, accusing them of directing Google to train AI on pirated books, artwork, and music and to harvest voiceprints from speakers without consent. The suit, filed in federal court in Illinois, claims directors breached their fiduciary duties and misled shareholders while authorizing $169.6 billion in buybacks at prices inflated by those misrepresentations."
+  },
+  {
+   "headline": "AI training on copyrighted works may violate derivative rights, US court told",
+   "url": "https://legal.economictimes.indiatimes.com/news/international/ai-training-on-copyrighted-works-may-violate-derivative-rights-us-court-told/135469122",
+   "outlet": "ETLegalWorld.com",
+   "published": "2026-11-02",
+   "summary": "An amicus brief in the consolidated copyright litigation against OpenAI and Microsoft urges a US federal court to recognize the use of copyrighted works as AI training inputs as a separate licensing market, arguing that such use may constitute the creation of derivative works under copyright law."
+  },
+  {
+   "headline": "I Don't Fear AI Slop. I Fear Untold Stories",
+   "url": "https://finance.biggo.com/podcast/6c74f248431414a0",
+   "outlet": "BigGo Finance",
+   "published": "2026-11-02",
+   "summary": "WorkOS engineer Zack Proser argues AI writing tools should act as \"factories\" that encode an expert's taste so colleagues can publish quality work faster, with humans supplying judgment. He frames the real risk as untold stories rather than AI slop — talented people who tell themselves \"I'm not a writer\" — and details the internal Blogbot tool plus a personal system that turns his toddlers' day into bedtime stories."
+  },
+  {
+   "headline": "Scribsy's Private books use browser AI while writing still syncs to servers",
+   "url": "https://opentools.ai/news/scribsy-private-browser-ai-server-sync-full-story-bible-beta",
+   "outlet": "OpenTools",
+   "published": "2026-11-02",
+   "summary": "Scribsy's November beta lets writers choose per book where AI reads a manuscript: \"Private\" builds a lighter story bible in the browser while words still sync to Scribsy's servers, while \"Full story bible\" sends settled scenes to cloud AI for deeper continuity checking. Scribsy says it never generates prose, with invites rolling out from November 1 and end-to-end encryption listed as coming soon."
+  },
+  {
+   "headline": "YARO Audio Plans January 2027 Launch, Bringing Story Creation and Multilingual Publishing into One Platform",
+   "url": "https://www.openpr.com/news/4678604/yaro-audio-plans-january-2027-launch-bringing-story-creation",
+   "outlet": "openPR.com",
+   "published": "2026-11-02",
+   "summary": "Silicon Valley startup YARO Audio is preparing a January 2027 launch of its voice-first storytelling platform, combining AI-assisted story development, editing, narration, translation, and publishing across 20 languages. Founded by Agradoot Ghatak, it will offer listener and creator subscriptions plus a private Family Vault for preserving personal stories, with export to Word, PDF, and Kindle Direct Publishing."
+  },
+  {
+   "headline": "AI Detection Tools are Changing How Writers Write, Raising False Alarms",
+   "url": "https://www.analyticsinsight.net/amp/story/news/ai-detection-tools-are-changing-how-writers-write-raising-false-alarms",
+   "outlet": "Analytics Insight",
+   "published": "2026-11-02",
+   "summary": "AI detection tools are reshaping how writers write, with authors reportedly changing vocabulary, punctuation, and sentence structure to avoid false AI accusations — dropping words like \"delve\" and em dashes, and even deliberately introducing mistakes. A Bloomberg report highlights Mia Ballard, whose Hachette book deal was dropped after Pangram scored her manuscript 78.3% AI-written, and Nigerian author Jerry Falade, who lost a multi-million-dollar deal over AI accusations."
+  }
+ ]
+}

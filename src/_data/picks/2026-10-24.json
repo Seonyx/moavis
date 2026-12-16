@@ -1,0 +1,134 @@
+{
+ "date": "2026-10-24",
+ "picks": [
+  {
+   "headline": "The Last Essay?",
+   "url": "https://www.thefp.com/p/the-last-essay-ai-writing-tech-books-future",
+   "outlet": "The Free Press",
+   "published": "2026-10-23",
+   "summary": "Max Raskin reflects on the watershed moment when billionaire investor Stanley Druckenmiller admitted he'd used AI to write a Wall Street Journal op-ed attacking Treasury Secretary Scott Bessent. For those who write for a living, he argues, the episode signaled a deeper shift in what authorship means."
+  },
+  {
+   "headline": "Author Behind Hundreds of AI-Assisted Novels Speaks Out on Backlash and Sales",
+   "url": "https://aroundprague.cz/en/news/technology/author-behind-hundreds-of-ai-assisted-novels-speaks-out-on-backlash-and-sales",
+   "outlet": "Around Prague",
+   "published": "2026-10-23",
+   "summary": "South African author \"Coral Hart\" says she has published more than 370 AI-assisted books since February 2025, selling over a million copies and earning more than $1 million this year despite death threats and abuse. Hart, who previously spent 14 years in publishing, builds the concept, style, and chapter outlines herself before AI drafts the text, and discloses AI use only when a sales platform requires it."
+  },
+  {
+   "headline": "How Canadian publishers are pushing back against AI",
+   "url": "https://www.cp24.com/news/canada/2026/10/23/how-canadian-publishers-are-pushing-back-against-ai/",
+   "outlet": "CP24",
+   "published": "2026-10-23",
+   "summary": "Without reliable AI-detection tools, Canadian publishers say they're falling back on trust, asking authors to affirm their manuscripts contain no AI-generated material. Coach House Books' Alana Wilcox and ECW Press's David Caron describe contract clauses built on author warranties, in the wake of Thélyson Orélien's removal from the Prix Goncourt over AI allegations."
+  },
+  {
+   "headline": "How Canadian publishers are pushing back against AI",
+   "url": "https://www.ctvnews.ca/sci-tech/article/how-canadian-publishers-are-pushing-back-against-ai/",
+   "outlet": "CTV News",
+   "published": "2026-10-23",
+   "summary": "Canadian publishers detail how they rely on author trust rather than unreliable AI-detection tools to keep AI-written manuscripts off their lists."
+  },
+  {
+   "headline": "AI books: Canadian publishers use honour system with writers",
+   "url": "https://www.cp24.com/news/canada/2026/10/23/publishers-rely-on-trust-not-tech-to-ensure-books-arent-ai-generated/",
+   "outlet": "CP24",
+   "published": "2026-10-23",
+   "summary": "Canadian publishers describe an \"honour system\" approach to AI — relying on author warranties and trust rather than detection tools they consider unreliable — after Thélyson Orélien was dropped over AI use in his debut novel."
+  },
+  {
+   "headline": "Don't Let AI Steal Your Personality",
+   "url": "https://hackernoon.com/dont-let-ai-steal-your-personality",
+   "outlet": "HackerNoon",
+   "published": "2026-10-23",
+   "summary": "HackerNoon's editors explain their evolved stance on AI-generated content: once rejected outright, AI-assisted writing is now accepted when it preserves an author's distinct voice and point of view. They warn that letting AI flatten structure and rhythm erases the personality that lets readers pick one writer out of a crowd."
+  },
+  {
+   "headline": "370 books in 20 months: South African author defends her use of AI",
+   "url": "https://novanews.co.za/370-books-in-20-months-south-african-author-defends-her-use-of-ai/",
+   "outlet": "NovaNews",
+   "published": "2026-10-23",
+   "summary": "South African author Coral Hart defends publishing 370-plus AI-assisted books since February 2025, describing the insults and death threats she's received and her method of defining concept, style, and outlines before AI drafts the text."
+  },
+  {
+   "headline": "The anti-AI writing police are everywhere. What are they looking for?",
+   "url": "https://wtop.com/national/2026/10/the-anti-ai-writing-police-are-everywhere-what-are-they-looking-for/",
+   "outlet": "WTOP News",
+   "published": "2026-10-23",
+   "summary": "A survey of this year's cascade of AI-writing scandals — from Caine Prize winner Simbarashe Kundizeza to Hachette's Mia Ballard and Thélyson Orélien — and the AI detectors like Pangram that now referee literary prizes. The piece frames it as a \"Blade Runner\" moment of suspicion about machine authorship."
+  },
+  {
+   "headline": "Vokolla Launches an AI Press Release Agent That Lets Small Businesses and Founders Publish Their Own News",
+   "url": "https://www.usatoday.com/press-release/story/52185/vokolla-launches-an-ai-press-release-agent-that-lets-small-businesses-and-founders-publish-their-own-news/",
+   "outlet": "USA Today",
+   "published": "2026-10-23",
+   "summary": "Vokolla has launched an AI press release agent aimed at letting small businesses and founders draft and publish their own news.",
+   "headline_only": true
+  },
+  {
+   "headline": "Resea AI Announces Platform Update Featuring Free AI Humanizer Access",
+   "url": "https://www.einpresswire.com/article/949813078/resea-ai-announces-platform-update-featuring-free-ai-humanizer-access",
+   "outlet": "EIN Presswire",
+   "published": "2026-10-23",
+   "summary": "Resea AI announced a platform update offering free access to its AI \"humanizer,\" a text-rewriting tool that claims up to 10,000 words of free humanization daily and over 300,000 users worldwide."
+  },
+  {
+   "headline": "Canada ISBN for AI Books: 1 Human Author Rule [2026]",
+   "url": "https://tech-insider.org/ca/library-archives-canada-isbn-ai-generated-books-2026/",
+   "outlet": "Tech Insider",
+   "published": "2026-10-23",
+   "summary": "Library and Archives Canada now requires anyone registering for an ISBN to declare that a human author wrote the publication, permitting AI only for limited support tasks like brainstorming, grammar, and formatting. Works whose content is primarily AI-generated face a cap on how many ISBNs they can receive."
+  },
+  {
+   "headline": "South African author publishes 370 books using AI in 20 months, claims $1 million in earnings",
+   "url": "https://www.cnbctv18.com/technology/south-african-author-coral-hart-defends-publishing-over-370-ai-generated-books-despite-fierce-backlash-20017746.htm",
+   "outlet": "CNBCTV18",
+   "published": "2026-10-23",
+   "summary": "South African writer Coral Hart says she has published more than 370 AI-assisted books since February 2025, earning over $1 million this year, and describes her framework-driven method of setting concept, style, and outlines before AI generates the text."
+  },
+  {
+   "headline": "Australia May Legalize AI Training on Your Books. Sign a Statement Opposing It.",
+   "url": "https://authorsguild.org/news/australia-ai-training-statement/",
+   "outlet": "The Authors Guild",
+   "published": "2026-10-23",
+   "summary": "The Authors Guild warns that planned Australian legislation would let AI companies train on authors' work without a license, effectively preempting US lawsuits by moving training operations to Australia. It has joined creative-industry groups in a public statement condemning the plan and is collecting signatories."
+  },
+  {
+   "headline": "When AI vies for literary glory",
+   "url": "https://indianexpress.com/article/opinion/editorials/ai-written-books-literary-awards-10932899/",
+   "outlet": "The Indian Express",
+   "published": "2026-10-23",
+   "summary": "An editorial argues that France's Prix Pascal and a string of AI-use scandals at the Commonwealth Short Story Prize and Prix Goncourt force a harder question: what a literary prize is meant to reward. It contends literature's value lies in the human process — the drudgery and search — that a machine can only reproduce, not perform."
+  },
+  {
+   "headline": "Does the ROI of AI really only lie in corporate efficiencies?",
+   "url": "https://www.thebookseller.com/comment/does-the-roi-of-ai-only-lie-in-corporate-efficiencies",
+   "outlet": "The Bookseller",
+   "published": "2026-10-23",
+   "summary": "The Bookseller questions whether AI's return on investment in the book trade lies only in corporate efficiencies rather than creative value.",
+   "headline_only": true
+  },
+  {
+   "headline": "'Human-made' book labels gain ground as publisher drops novelist at centre of French AI row",
+   "url": "https://www.connexionfrance.com/news/human-made-book-labels-gain-ground-as-publisher-drops-novelist-at-centre-of-french-ai-row/823665",
+   "outlet": "Connexion France",
+   "published": "2026-10-23",
+   "summary": "Certification schemes marking books as \"human-made\" — showcased at this month's Frankfurt Book Fair — are gaining traction as publishers try to reassure readers. France's Librinova, the UK's Books By People, and the Authors Guild's \"Human Authored\" label all offer ways for authors to vouch for human authorship, though some in the trade doubt labels are the answer."
+  },
+  {
+   "headline": "Harry Potter publisher: It's hard to tell if authors use AI",
+   "url": "https://www.telegraph.co.uk/news/2026/10/23/harry-potter-publisher-it-is-hard-to-tell-if-authors-use-ai/",
+   "outlet": "The Telegraph",
+   "published": "2026-10-23",
+   "summary": "The publisher of Harry Potter says it remains difficult to tell whether authors have used AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "A Logic Named Joe",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/a-logic-named-joe/",
+   "outlet": "Strange Horizons",
+   "published": "2026-10-23",
+   "summary": "An essay revisits Murray Leinster's 1946 story \"A Logic Named Joe,\" arguing that its tale of a rogue \"Logic\" device whose guardrails mysteriously vanish reads as a prescient allegory for today's generative-AI discontents."
+  }
+ ]
+}

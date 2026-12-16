@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-07",
+ "picks": [
+  {
+   "headline": "Brian Murray Calls for Industrywide Solutions to Issues Around AI Authorship",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101002-brian-murray-calls-for-industrywide-solutions-to-issues-around-ai-authorship.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-08-06",
+   "summary": "HarperCollins CEO Brian Murray warned that AI-assisted books could be treated as uncopyrightable public-domain works, setting off cascading legal issues for the industry. He argued there is no purely technical fix—detection software alone won't solve the problem—and called for agents, authors, and publishers to establish shared best practices for certifying human authorship, including possible requirements that authors keep records of their writing process. \"This is an industry built on trust and relationships,\" Murray said, \"and we need to rely on those qualities\" to find a way forward."
+  },
+  {
+   "headline": "Online Shadow Libraries – and Why They're Being Implicated in AI Copyright Lawsuits",
+   "url": "https://theconversation.com/online-shadow-libraries-and-why-theyre-being-implicated-in-ai-copyright-lawsuits-288557",
+   "outlet": "The Conversation",
+   "published": "2026-08-07",
+   "summary": "The Conversation Weekly podcast examines the role of shadow libraries like Anna's Archive—recently ordered to pay $322 million to Spotify and $19.5 million to publishers for copyright infringement—in AI training data lawsuits. University of Amsterdam information law professor Balázs Bodó traces the history of these unsanctioned digital archives and explores what the mounting legal pressure on AI companies that used them for training means for their future."
+  },
+  {
+   "headline": "Vietnam Eyes New Rules for AI, Cross-Border Book Platforms",
+   "url": "https://en.sggp.org.vn/vietnam-eyes-new-rules-for-ai-cross-border-book-platforms-post128631.html",
+   "outlet": "SGGP English Edition",
+   "published": "2026-08-06",
+   "summary": "Vietnam's National Assembly is debating amendments to its publishing law that would require cross-border platforms like Amazon and Apple to maintain local points of contact and mandate AI-generated content identification to protect copyright. Deputies proposed a decisive shift from preliminary screening to data-driven post-inspection oversight, with provisions covering AI applications and digital data used for AI training. The bill aims to bring Vietnam's publishing regulations into the digital era while safeguarding copyright integrity against both AI-generated content and cross-border distribution platforms."
+  },
+  {
+   "headline": "Anthropic's $1.5B Copyright Settlement Clears Court",
+   "url": "https://tech-insider.org/au/anthropic-copyright-settlement-2026/",
+   "outlet": "Tech Insider",
+   "published": "2026-08-06",
+   "summary": "A federal judge gave final approval to Anthropic's $1.5 billion copyright settlement—the largest class-action copyright payout in US history—resolving claims that Claude was trained on pirated books from shadow libraries like LibGen and PiLiMi. The settlement covers roughly 500,000 titles with an average payment near $3,000 per work, and draws a pivotal legal distinction: Judge Alsup's 2025 ruling found training on lawfully purchased books is \"quintessentially transformative\" fair use, but training on pirated copies is not. The ruling is already being studied as a benchmark for the broader wave of AI copyright litigation facing OpenAI, Meta, and others."
+  },
+  {
+   "headline": "Pacegram Introduces AI Story Architecture That Tracks Story Setups and Payoffs Across an Entire Novel",
+   "url": "https://www.openpr.com/news/4597721/pacegram-introduces-ai-story-architecture-that-tracks-story",
+   "outlet": "openPR",
+   "published": "2026-08-07",
+   "summary": "Pacegram, a new AI platform, takes a different approach from text-generation tools by focusing on story architecture—helping authors organize characters, plotlines, and narrative payoffs before drafting begins. Rather than generating prose, the platform tracks long-range connections like clues, emotional beats, and character arcs that often fracture across a novel-length manuscript. The company describes its ambition as building \"an operating system for modern publishing\" rather than just another AI writing assistant."
+  }
+ ]
+}

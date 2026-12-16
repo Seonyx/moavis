@@ -1,0 +1,69 @@
+{
+ "date": "2026-11-15",
+ "picks": [
+  {
+   "headline": "University Press Charter: AI Commitment Explained",
+   "url": "https://casrai.org/news/university-presses-ai-charter-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-14",
+   "summary": "The University Press Charter, launched 12 November 2026 during University Press Week, now has 108 signatory publishers across 26 countries, led by Cambridge University Press and Bristol University Press. One of its six shared commitments is \"developing responsible approaches to artificial intelligence,\" framed around keeping human judgment at the center of AI rather than setting charter-level rules on authorship or peer review."
+  },
+  {
+   "headline": "How AI Gets Credit in Science Papers: The Rules, and Witten's Claude Example",
+   "url": "https://fourweekmba.com/how-ai-gets-credit-in-science-papers/",
+   "outlet": "FourWeekMBA",
+   "published": "2026-11-14",
+   "summary": "Edward Witten's recent arXiv preprint credits Claude Opus 5.5 by name in the text and acknowledgements — naming the specific idea the model suggested — but keeps it out of the author line. The piece surveys journal policies and finds they all draw the same line: AI can help but cannot be an author, with human accountability described as non-transferable."
+  },
+  {
+   "headline": "Petal AI for Research: Documents and Citations",
+   "url": "https://casrai.org/guides/petal-ai",
+   "outlet": "CASRAI",
+   "published": "2026-11-15",
+   "summary": "Petal AI, run by Paladin Max, Inc., is a cloud document-analysis platform that lets researchers question their own files, organize references, and generate citations. The guide distinguishes its document chat from its citation generator, treating them as separate parts of a publishing workflow."
+  },
+  {
+   "headline": "It's like the wild west: how AI has rocked the literary world",
+   "url": "https://www.inkl.com/news/its-like-the-wild-west-how-ai-has-rocked-the-literary-world",
+   "outlet": "inkl",
+   "published": "2026-11-14",
+   "summary": "Romance novelist Coral Hart has written 370 novels under 21 pen names using AI since 2025, earning \"high six figures\" through Kindle Unlimited's page-read model. She argues AI removes friction and time rather than the human element, and advises other authors against disclosing AI use given the death threats and doxxing she says disclosers face."
+  },
+  {
+   "headline": "Libraries of lies: The Tamil Nadu scam involving fake authors, stolen ISBNs, and AI slop",
+   "url": "https://www.thenewsminute.com/tamil-nadu/libraries-of-lies-the-tamil-nadu-scam-involving-fake-authors-stolen-isbns-and-ai-slop",
+   "outlet": "The News Minute",
+   "published": "2026-11-14",
+   "summary": "Hundreds of fake books credited to nonexistent authors and publishers such as Phoenix 2023 and Agal Vilakku Pathippagam have been found in Tamil Nadu's public libraries, many riddled with factual errors that writers suspect are AI hallucinations. The scandal involves stolen or fabricated ISBNs and has triggered a Directorate of Vigilance and Anti-Corruption probe and a state audit that has removed 70,674 books so far."
+  },
+  {
+   "headline": "Not by the book: 70,674 suspect titles, 30-day shortcut purchase",
+   "url": "https://www.dtnext.in/news/tamilnadu/not-by-the-book-70674-suspect-titles-30-day-shortcut-purchase",
+   "outlet": "DT Next",
+   "published": "2026-11-14",
+   "summary": "A procurement process that normally takes six months was reportedly completed in 30 days, leaving 70,674 suspect books worth an estimated Rs 7 crore — including AI-generated titles and works by fictitious authors — in Tamil Nadu public libraries. Agalvilakku was reportedly paid Rs 17 lakh for 1,700 titles, and the Madras High Court has directed the DVAC to register an FIR and produce complete procurement records."
+  },
+  {
+   "headline": "How Philip K. Dick Predicted the Future of Artificial Intelligence in literature",
+   "url": "https://www.theguardsman.com/how-philip-k-dick-predicted-the-future-of-artificial-intelligence-in-literature/",
+   "outlet": "The Guardsman",
+   "published": "2026-11-14",
+   "summary": "A reflection on Philip K. Dick's prescience amid the rise of AI-generated books, tracing how detection software Pangram has become the tool behind recent literary scandals — including Thélyson Orélien's removal from the Prix Goncourt and Peruvian writer David Silva Rojas's accusation of 99% AI use. It cites the New York Times' count of 2,168 self-published Amazon books with more than half their content AI-generated, and El País's finding that one in three best-selling self-published books were AI-produced."
+  },
+  {
+   "headline": "Tamil Nadu Periyar Arivulagam Library Scam – When AI Starts Writing Books",
+   "url": "https://m.thewire.in/politics/tamil-nadu-periyar-arivulagam-library-scam-when-ai-starts-writing-books",
+   "outlet": "The Wire",
+   "published": "2026-11-14",
+   "summary": "The Wire's account of the Periyar Arivulagam library scandal details roughly 1,800 hardbound books from an unheard-of publisher, \"Akal Vilakku,\" priced at about Rs 1,445 for a 300-page volume and filled with gibberish and fictitious author names that strongly suggest AI generation. Writer Perumal Murugan flagged the titles, arguing they point to massive corruption in library procurement."
+  },
+  {
+   "headline": "New Indian mega library rocked by scandal over 'AI-generated books'",
+   "url": "http://www.businessghana.com/site/news/politics/359709/New-Indian-mega-library-rocked-by-scandal",
+   "outlet": "BusinessGhana",
+   "published": "2026-11-14",
+   "summary": "A new Indian mega library has been rocked by a scandal over AI-generated books.",
+   "headline_only": true
+  }
+ ]
+}

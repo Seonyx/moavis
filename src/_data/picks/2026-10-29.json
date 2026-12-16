@@ -1,0 +1,133 @@
+{
+ "date": "2026-10-29",
+ "picks": [
+  {
+   "headline": "The New Zealanders making sure music is human made",
+   "url": "https://www.rnz.co.nz/national/programmes/afternoons/audio/2019057646/the-new-zealanders-making-sure-music-is-human-made",
+   "outlet": "RNZ",
+   "published": "2026-10-28",
+   "summary": "AI-generated music is flooding streaming platforms, and listeners often can't tell whether a track was made by a human. With no local laws requiring AI content to be labelled, New Zealand music professionals have launched Original Machine, a service that checks submissions for AI authorship and awards badges certifying work as human-made."
+  },
+  {
+   "headline": "Scientific slop: generative AI, research incentives, and the integrity of the genomic knowledge base",
+   "url": "https://www.frontiersin.org/articles/10.3389/fgene.2026.1894137",
+   "outlet": "Frontiers",
+   "published": "2026-10-28",
+   "summary": "A Yale-led perspective argues that AI's absorption into scientific publishing threatens the integrity of the genomic knowledge base, not because the technology is defective but because publishing rewards publishability over validity. The authors trace three layers of failure — hallucination, cheaper fraud, and \"epistemic blurring\" — and propose embedding governance such as credibility ledgers and auditable notebooks directly into research infrastructure."
+  },
+  {
+   "headline": "Who Chooses What Is Worth Creating? The Making of the New Part 8",
+   "url": "https://medium.com/@adnanmasood/who-chooses-what-is-worth-creating-the-making-of-the-new-part-8-18915db324c6",
+   "outlet": "Medium",
+   "published": "2026-10-28",
+   "summary": "Adnan Masood examines whether AI systems can be said to possess creative agency, arguing that output quality, competence, autonomy and agency should be examined separately rather than treated as rungs on one ladder. Receiving a goal from a human doesn't disqualify a creator, he contends, and legal authorship rules don't settle the deeper psychological question of what creativity requires."
+  },
+  {
+   "headline": "Asian Publishers Gather in Seoul to Debate AI's Impact on Books",
+   "url": "https://en.sedaily.com/culture/2026/10/29/asian-publishers-gather-in-seoul-to-debate-ais-impact-on",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-28",
+   "summary": "Publishers from seven overseas markets will join their Korean counterparts in Seoul from Nov. 3–6 for Asia Publishing Week, themed \"Publishing in the Age of AI: Between Crisis and Opportunity.\" Sessions will cover AI copyright, translation, editing and marketing, with Elsevier chairman Youngsuk Chi arguing AI training must begin with the permission of copyright holders."
+  },
+  {
+   "headline": "Australian musicians unite to fight ALP over proposed AI copyright changes",
+   "url": "https://www.news.com.au/entertainment/music/australian-musicians-unite-to-fight-alp-over-proposed-ai-copyright-changes/news-story/6efda2000cab19d134b9c74ddee3e0ec",
+   "outlet": "News.com.au",
+   "published": "2026-10-28",
+   "summary": "More than 150 Australian musicians have launched the Artists Alliance of Australia to fight proposed copyright changes that would let AI companies train on homegrown music, books, movies and art, possibly through an opt-out regime. Founders KLP and Jack River accuse the government of \"gaslighting\" after earlier assurances, and cite a new ARIA poll finding 78% of Australians want AI firms to keep seeking permission before using creative work."
+  },
+  {
+   "headline": "Less Than Two Weeks After Launch, Society of Authors Withdraws from Global Ethical AI Charter",
+   "url": "https://brittlepaper.com/2026/10/less-than-two-weeks-after-launch-society-of-authors-withdraws-from-global-ethical-ai-charter/",
+   "outlet": "Brittle Paper",
+   "published": "2026-10-28",
+   "summary": "The UK's Society of Authors has withdrawn from the Charter of Ethical AI Use in the Creative Industries less than two weeks after helping launch it, following criticism from members who felt they weren't consulted. CEO Anna Ganley apologised and reiterated that the Society considers generative AI harmful and that there can be \"no truly ethical use\" of it, with next steps to be discussed at the AGM on Nov. 19."
+  },
+  {
+   "headline": "Stanford professors sue Anthropic over pirated books used to train Claude",
+   "url": "https://pasqualepillitteri.it/en/news/27669/stanford-professors-sue-anthropic-pirated-books",
+   "outlet": "Pasquale Pillitteri",
+   "published": "2026-10-28",
+   "summary": "The Stanford Daily reports that books by more than ten Stanford professors, including Tobias Wolff and Chang-rae Lee, were among pirated copies Anthropic allegedly used to train Claude, sourced from shadow libraries LibGen and PiLiMi. The professors, who opted out of Anthropic's $1.5 billion class settlement, are pursuing claims of up to $150,000 per work, arguing the company downloaded and distributed copyrighted books without permission."
+  },
+  {
+   "headline": "Dartmouth Provost Resigns Over AI Use",
+   "url": "https://www.insidehighered.com/news/governance/executive-leadership/2026/10/28/dartmouth-provost-resigns-over-ai-use",
+   "outlet": "Inside Higher Ed",
+   "published": "2026-10-29",
+   "summary": "Dartmouth provost Santiago Schnell resigned after a faculty-led review committee concluded he \"used AI to meaningfully alter his writing\" and fell short of the university's academic integrity standards. Rather than rely on AI detectors, the committee analyzed his published articles and records from his Dartmouth Claude account, finding he overused AI and wasn't forthcoming — a controversy that began when Pangram flagged his Washington Post essay as at least 80% AI-generated."
+  },
+  {
+   "headline": "Slop new world",
+   "url": "https://sandpointreader.com/slop-new-world/",
+   "outlet": "Sandpoint Reader",
+   "published": "2026-10-29",
+   "summary": "The Sandpoint Reader ran candidate questionnaire responses through AI detector Pangram for the first time and found three Republican candidates — Scott Herndon, Jane Sauter and Cornel Rasor — submitted responses flagged as \"100% AI-written.\" The paper calls it a sign of contempt for voters and has adopted a policy refusing to publish AI writing on its opinion and letters pages."
+  },
+  {
+   "headline": "Santiago Schnell resigns as provost of the College",
+   "url": "https://www.thedartmouth.com/article/2026/10/weaverbell-klee-sharma-santiago-schnell-resigns-as-provost-of-the-college",
+   "outlet": "The Dartmouth",
+   "published": "2026-10-28",
+   "summary": "Santiago Schnell has resigned as provost after an independent faculty committee found he may have violated Dartmouth policies by using AI in his public writing without proper disclosure to publishers. Earlier reporting found all of Schnell's independently authored publications this year were flagged as \"AI-written\" by detector Pangram, and Matthew Delmont will serve as interim provost through June 2028."
+  },
+  {
+   "headline": "As Self-Publishing Booms, Novel Maestro Helps Writers Become Their Own Editors",
+   "url": "https://www.courier-journal.com/press-release/story/247850/as-self-publishing-booms-novel-maestro-helps-writers-become-their-own-editors/",
+   "outlet": "Courier Journal",
+   "published": "2026-10-28",
+   "summary": "A press release announces Novel Maestro, pitched at helping writers take on the editor's role themselves as self-publishing continues to boom.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Powered Novel Maestro Revolutionizes Self-Publishing with Affordable Deep Manuscript Analysis",
+   "url": "https://www.businessmole.com/ai-powered-novel-maestro-revolutionizes-self-publishing-with-affordable-deep-manuscript-analysis/",
+   "outlet": "BusinessMole",
+   "published": "2026-10-28",
+   "summary": "British startup Novel Maestro is pitching AI as a developmental editing aid rather than a ghostwriter, offering deep manuscript analysis of story structure, character development and pacing without ever generating text. At £59 for three reads, founder Timothy Large argues the debate over AI writing fiction has overshadowed a more useful role: helping authors spot structural problems they couldn't afford a professional editor to catch."
+  },
+  {
+   "headline": "Human in the Loop AI: Why 83% Don't Publish AI Content As Is",
+   "url": "https://metricool.com/human-in-the-loop-ai/",
+   "outlet": "Metricool",
+   "published": "2026-10-28",
+   "summary": "Metricool's AI report finds only 17% of people publish AI-generated content with minimal changes, while the other 83% edit, rewrite, fact-check or reshape it before it goes out. The guide explains what human-in-the-loop AI is, how it compares to other levels of AI autonomy, and how to build a workflow that keeps AI's speed without giving up human judgment."
+  },
+  {
+   "headline": "AI may quickly generate ideas, but working with people leads to more creative ones",
+   "url": "https://theconversation.com/ai-may-quickly-generate-ideas-but-working-with-people-leads-to-more-creative-ones-292417",
+   "outlet": "The Conversation",
+   "published": "2026-10-28",
+   "summary": "Cognitive scientists assigned 208 participants to complete an alternate-uses task with either ChatGPT or another person, and found that human pairs produced more creative, more distinct and more diverse ideas than those working with the AI, even though the AI wrote longer responses. The authors note individual AI suggestions can be clever, but they recur across sessions, making the overall pool of ideas more homogeneous."
+  },
+  {
+   "headline": "The 500 Billion Yuan \"Men's Paradise\" That Enraged Its Own People",
+   "url": "https://eu.36kr.com/en/p/4045126628250758",
+   "outlet": "36Kr",
+   "published": "2026-10-28",
+   "summary": "A 36Kr report examines how AI has upended China's online web fiction industry, where tools like DeepSeek and Doubao have lowered the barrier to near zero and produced a flood of formulaic, soulless filler content. Some hard-writing authors now livestream their writing process to prove they aren't using AI, even as the industry's 2025 revenue still grew 15.99% to 57.472 billion yuan."
+  },
+  {
+   "headline": "Stanford authors sue Anthropic over use of copyrighted books to train AI",
+   "url": "https://www.theeduledger.com/institutions/article/16050320/stanford-authors-sue-anthropic-over-use-of-copyrighted-books-to-train-ai",
+   "outlet": "The EDU Ledger",
+   "published": "2026-10-28",
+   "summary": "Stanford authors are suing Anthropic over the alleged use of their copyrighted books to train its Claude AI model.",
+   "headline_only": true
+  },
+  {
+   "headline": "Author accused of AI use dropped by his publisher",
+   "url": "https://janefriedman.com/author-accused-of-ai-use-dropped-by-his-publisher/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-28",
+   "summary": "Haitian-Canadian author Thélyson Orélien has been dropped by his publisher, Les Éditions du Boréal, after evidence of AI use emerged in early versions of his manuscript."
+  },
+  {
+   "headline": "Anthropic sued for illegally training Claude on Stanford professors' works",
+   "url": "https://www.newsbytesapp.com/news/business/stanford-professors-works-used-to-train-claude-ai-without-permission/story",
+   "outlet": "NewsBytes",
+   "published": "2026-10-28",
+   "summary": "Anthropic is accused of illegally using the works of more than ten Stanford professors — including Tobias Wolff, Abraham Verghese and Chang-rae Lee — to train its Claude models. Wolff and Lee have opted out of the $1.5 billion Bartz settlement and filed a separate suit, Cruz v. Anthropic, seeking up to $150,000 per infringed work."
+  }
+ ]
+}

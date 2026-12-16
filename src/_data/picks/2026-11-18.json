@@ -1,0 +1,200 @@
+{
+ "date": "2026-11-18",
+ "picks": [
+  {
+   "headline": "Said Yaktine: 'Tsunami Of Novels' Sweeps Arab World As AI Challenges Creativity",
+   "url": "https://see.news/said-yaktine-tsunami-of-novels-sweeps-arab-world-as-ai-challenges-creativity",
+   "outlet": "SEE News — Sada Elbalad English",
+   "published": "2026-11-17",
+   "summary": "Moroccan literary critic Said Yaktine, named Cultural Personality of the Year at the Sharjah International Book Fair, says the Arab world is facing a \"tsunami of novels\" even as AI forces writers and scholars to reconsider what authorship and creativity mean. He cautions that the surge in published fiction has not been matched by stronger critical engagement, and argues Arab literary criticism must build its own theory from Arab narrative rather than importing Western frameworks."
+  },
+  {
+   "headline": "OpenAI Faces Canadian Copyright Lawsuit as Court Rejects Bid to Move Case to US",
+   "url": "https://www.timesofai.com/news/openai-canadian-copyright-lawsuit/",
+   "outlet": "Times Of AI",
+   "published": "2026-11-17",
+   "summary": "The Ontario Court of Appeal rejected OpenAI's bid to move a copyright lawsuit brought by five Canadian news organizations to the US, keeping the case in Canadian courts. The publishers allege OpenAI scraped their journalism to train ChatGPT without permission or compensation, making the case a key test of how Canadian copyright law applies to generative AI."
+  },
+  {
+   "headline": "17th Chinese Nebula Awards honor the year's best amid growing AI tide",
+   "url": "http://www.china.org.cn/2026-11/17/content_118778296.shtml",
+   "outlet": "China.org.cn",
+   "published": "2026-11-17",
+   "summary": "The 17th Chinese Nebula Awards honored the year's best science fiction in Chengdu, where AI was a central theme and driving force of the accompanying Nebulacon. Chen Qiufan's \"Ocean Break\" took gold for best novel, and Baoshu's novella \"Future Stories\" — set in a world where AI writing has replaced human creation — won gold as well, with Baoshu crediting the era's themes partly for the win."
+  },
+  {
+   "headline": "Is Identifying AI-Generated Content Harder Than Using AI on Jinjiang? Self-Testing 30 Samples",
+   "url": "https://eu.36kr.com/en/p/4074000720008329",
+   "outlet": "36kr",
+   "published": "2026-11-18",
+   "summary": "Readers on Chinese platforms are using tools like Zhuque to flag suspected AI-generated chapters in novels on Jinjiang Literature City, with some works by top-ranked authors showing AI suspicion rates above 80%. The controversy has shifted from whether authors use AI to how the platform should identify and handle non-compliant creations, while the detection tools' own accuracy is being questioned."
+  },
+  {
+   "headline": "DMK govt violated own policy; amend guidelines: Pubishers",
+   "url": "https://www.dtnext.in/news/tamilnadu/dmk-govt-violated-own-policy-amend-guidelines-pubishers",
+   "outlet": "DT Next",
+   "published": "2026-11-18",
+   "summary": "Tamil Nadu publishers allege the previous DMK government violated its own 2024 book procurement policy when buying for the modern libraries in Madurai and Coimbatore, where Agalvilakku and Phoenix Publications allegedly supplied fake AI-generated books. Writers including Emerald Publishers CEO Olivannan are calling for the procurement guidelines to be amended and for verification to cover all libraries across the state."
+  },
+  {
+   "headline": "Editorial: Put libraries back on the agenda",
+   "url": "https://www.dtnext.in/edit/editorial-put-libraries-back-on-the-agenda",
+   "outlet": "DT Next",
+   "published": "2026-11-18",
+   "summary": "An editorial argues that the Tamil Nadu AI-generated book scandal and the botched relocation of Delhi's Central Secretariat Library have dragged a neglected public service back into the news. Beyond the corruption, it warns that fraudulent AI-generated content slipping unrefereed into libraries could damage knowledge systems, and calls for acquisitions to be scrupulously vetted for veracity."
+  },
+  {
+   "headline": "R Mohan arrested for AI books with fake author names",
+   "url": "https://www.newsbytesapp.com/news/india/r-mohan-arrested-for-ai-books-with-fake-author-names/tldr",
+   "outlet": "NewsBytes",
+   "published": "2026-11-17",
+   "summary": "R Mohan has been arrested in connection with the Tamil Nadu scandal over AI-generated books carrying fake author names.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu library scam: Fake authors, AI-generated books and the coordination committee",
+   "url": "https://www.theweek.in/news/india/2026/11/17/dvac-arrests-publisher-tamil-nadu-library-scam.html",
+   "outlet": "The Week",
+   "published": "2026-11-17",
+   "summary": "The DVAC has arrested publisher R. Mohan, proprietor of Agalvilakku and Phoenix Publications, over allegedly supplying AI-generated and fictitious books to Tamil Nadu government libraries for ₹1.74 crore. Investigators allege a four-member coordination committee inserted unrecommended titles into the selection list without recording the additions in official files, bypassing expert scrutiny."
+  },
+  {
+   "headline": "AI-Generated Books in Tamil Nadu Library (hmtv)",
+   "url": "https://www.youtube.com/watch?v=MjmiS3WL2-8",
+   "outlet": "YouTube",
+   "published": "2026-11-17",
+   "summary": "A Telugu-language news video reports on the political fallout for Tamil Nadu Chief Minister Vijay over the AI-generated books found in state libraries.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Public Libraries Need Urgent Governance Reform",
+   "url": "https://urbanacres.in/tamil-nadu-public-libraries-need-reform-not-just-more-books/",
+   "outlet": "Urban Acres",
+   "published": "2026-11-17",
+   "summary": "Urban Acres argues Tamil Nadu's public libraries need governance reform, not just more books, after writer Perumal Murugan's criticism of irregular procurement and AI-generated titles. It calls for a transparent process that can verify authorship, content quality and pricing before books enter circulation or are discarded."
+  },
+  {
+   "headline": "Controversy erupts over AI procurement scam in Tamil Nadu public library books",
+   "url": "https://www.dailymotion.com/video/xbxhe1e",
+   "outlet": "Dailymotion",
+   "published": "2026-11-17",
+   "summary": "A video reports on the controversy over the AI procurement scam in Tamil Nadu public library books.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu to display seized fake AI books after probe",
+   "url": "https://www.newsbytesapp.com/news/india/tamil-nadu-to-display-seized-fake-ai-books-after-probe/tldr",
+   "outlet": "NewsBytes",
+   "published": "2026-11-17",
+   "summary": "Tamil Nadu plans to display the seized fake AI-generated books after the probe into the library procurement scam concludes.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Library Scam: Fake Authors, AI-Generated Books & Rs 1.74 Crore Payments",
+   "url": "https://www.youtube.com/watch?v=VmyGMBvvq5Y",
+   "outlet": "YouTube",
+   "published": "2026-11-17",
+   "summary": "A video outlines the Tamil Nadu library scam involving fake authors, AI-generated books and ₹1.74 crore in payments.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu probes ₹1.74 crore library fraud involving AI-generated books",
+   "url": "https://english.pravda.ru/news/world/173183-tamil-nadu-ai-book-procurement-fraud/",
+   "outlet": "PravdaReport",
+   "published": "2026-11-17",
+   "summary": "The Tamil Nadu government is investigating ₹1.74 crore in library procurement fraud, with public funds allegedly used to buy AI-generated books by fictitious authors. Publisher R. Mohan has been arrested and five library officials suspended after the Coordination Committee allegedly bypassed the 2024 procurement policy and its ISBN checks."
+  },
+  {
+   "headline": "White Paper On Library Book Procurement: Madras High Court Questions Tamil Nadu",
+   "url": "https://lawchakra.in/high-court/madras-high-court/library-white-paper/",
+   "outlet": "LawChakra",
+   "published": "2026-11-17",
+   "summary": "The Madras High Court has asked the Tamil Nadu government to produce a white paper on public library book procurement over the last twenty years, saying the scam has \"shaken the conscience of the people of Tamil Nadu.\" A division bench said the earlier procurement guidelines have been \"rendered toothless\" and urged a foolproof, binding procedure to prevent another scam."
+  },
+  {
+   "headline": "AI Content Scam: TN Govt Plans to Put Seized Books on Display",
+   "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/ai-content-scam-tn-govt-plans-to-put-seized-books-on-display-2005223",
+   "outlet": "Deccan Chronicle",
+   "published": "2026-11-17",
+   "summary": "Minister A Rajmohan says Tamil Nadu plans to display the seized fake AI-generated books after the probe concludes, to highlight the scale of irregularities, describing them as \"digital termites\" threatening students preparing for competitive exams. He accused the previous DMK regime of orchestrating the \"world's first AI book scam,\" with books printed under prominent names like C Joseph Vijay and Sachin Tendulkar."
+  },
+  {
+   "headline": "TN to exhibit seized 'AI-generated' books after probe: Minister Rajmohan",
+   "url": "https://www.hindustantimes.com/india-news/tn-to-exhibit-seized-ai-generated-books-after-probe-minister-rajmohan-101794907479559.html",
+   "outlet": "Hindustan Times",
+   "published": "2026-11-17",
+   "summary": "Tamil Nadu plans to exhibit the seized AI-generated books after the probe, with minister A Rajmohan calling them \"digital termites\" and accusing the previous DMK regime of the \"world's first AI book scam.\" Books worth ₹1.74 crore were allegedly procured from obscure, non-existent publishers, some printed under prominent names like Sachin Tendulkar."
+  },
+  {
+   "headline": "TN library case: Chennai publisher arrested over procuring AI-generated books",
+   "url": "https://www.hindustantimes.com/india-news/tn-library-case-chennai-publisher-arrested-over-procuring-ai-generated-books-101794889384437.html",
+   "outlet": "Hindustan Times",
+   "published": "2026-11-17",
+   "summary": "The DVAC arrested R Mohan, publisher of Akhal Vilakku Publications and Phoenix Publications, over the procurement of AI-generated and fake books for the Periyar Arivulagam and other government libraries. Initial investigations allege conspiracy, cheating, forgery and copyright offences, following Perumal Murugan's claim that nearly 1,800 books used AI and fake author names."
+  },
+  {
+   "headline": "Fake authors, real payments, and AI — what Tamil Nadu's library scandal reveals",
+   "url": "https://indianexpress.com/article/explained/tamil-nadu-library-scandal-reveal-dmk-10965364/",
+   "outlet": "The Indian Express",
+   "published": "2026-11-17",
+   "summary": "The Indian Express explains how the Tamil Nadu library scandal goes beyond AI writing to the question of how a publicly funded selection system approved bad books in the first place. The FIR names publisher R Mohan and records ₹1.74 crore in payments, while distinguishing between what the recommendation committee approved and what was actually submitted."
+  },
+  {
+   "headline": "Distrust in AI Detection Fuels Pre-2023 Content Demand",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/18/RTFJXR6I6NAHNDEGPXZODVCAEA/",
+   "outlet": "The Chosun Daily",
+   "published": "2026-11-17",
+   "summary": "Distrust in AI detection tools is fueling demand for content published before 2023, on the assumption it predates AI-generated writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI novels spur copyright and creative ethics debate",
+   "url": "https://www.digitaltoday.co.kr/en/view/126744/is-the-era-of-human-writers-ending-ai-novels-spark-copyright-and-creative-ethics-debate",
+   "outlet": "DigitalToday",
+   "published": "2026-11-17",
+   "summary": "DigitalToday reports confusion is growing in the literary world as AI spreads through novel writing, with disputes over copyright, disclosure and how to verify authorship. It cites romance novelist Coral Hart (370 novels under 21 pen names), a BookBub survey finding 45% of writers use AI and 74% don't disclose it, and a Stony Brook study detecting AI text in about 20% of self-published Amazon genre novels."
+  },
+  {
+   "headline": "Paul Kelly Urges Albanese to Hold Firm on AI Copyright",
+   "url": "https://journalarta.com/en/2026/11/18/paul-kelly-albanese-ai-copyright-campaign/",
+   "outlet": "JournalArta Global",
+   "published": "2026-11-17",
+   "summary": "Australian musician Paul Kelly has urged Prime Minister Albanese to \"show some backbone\" and protect copyright as the Not AI's To Take campaign — backed by Jimmy Barnes and Peter Garrett — warns weaker rules could put Australia's $70bn creative industry at risk. Creative groups argue existing copyright law needs stronger enforcement, not rewriting, ahead of AI legislation expected by early 2027."
+  },
+  {
+   "headline": "Paul Kelly pleads for Albanese to 'show some backbone' over AI as creatives campaign for copyright",
+   "url": "https://www.theguardian.com/technology/2026/nov/18/paul-kelly-albanese-ai-copyright-protections-creatives-campaign",
+   "outlet": "the Guardian",
+   "published": "2026-11-17",
+   "summary": "Australia's creative community has launched the Not AI's To Take campaign, pleading with the Albanese government not to water down copyright law amid lobbying from AI companies, with Jimmy Barnes, Paul Kelly and Peter Garrett among its backers. The campaign, supported by dozens of groups including the Australian Society of Authors, argues copyright law needs better enforcement rather than updating."
+  },
+  {
+   "headline": "Not AI's to Take: arts, screen and media sectors join forces to protect creatives from AI theft",
+   "url": "https://www.artshub.com.au/news/news/not-ais-to-take-arts-screen-and-media-sectors-join-forces-to-protect-creatives-from-ai-theft-2880192/",
+   "outlet": "ArtsHub Australia",
+   "published": "2026-11-17",
+   "summary": "The Not AI's to Take campaign launches with 36 screen, media and literature organisations calling on the Federal Government to reject any weakening of Australian copyright law for AI companies. The campaign demands \"permission first and agreed payment,\" and pushes back against a proposed \"opt-out\" model that would shift the burden onto creators."
+  },
+  {
+   "headline": "Australian Society of Authors, Australian Publishers Association among orgs launching \"Not AI's to Take\" campaign",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/11/17/344957/australian-society-of-authors-media-organisations-launch-not-ais-to-take-campaign/",
+   "outlet": "Books+Publishing",
+   "published": "2026-11-17",
+   "summary": "The Australian Society of Authors and Australian Publishers Association are among the organisations launching Not AI's to Take, a national campaign calling on the government to \"keep existing copyright protections in place.\" The petition demands AI companies seek permission before using Australian creative work, noting the sector contributes $70.3 billion to the economy."
+  },
+  {
+   "headline": "Magabala Books urges reform over Indigenous stories used to train AI without permission",
+   "url": "https://nit.com.au/17-11-2026/27580/magabala-books-ceo-urges-reform-over-extractive-artificial-intelligence-ai-practices",
+   "outlet": "National Indigenous Times",
+   "published": "2026-11-17",
+   "summary": "Magabala Books CEO Dr Lilly Brown says at least 37 titles published by the Broome-based Aboriginal publishing house were used by Meta to train AI without permission, payment or recognition. She argues Australian IP laws fail to protect Indigenous Cultural and Intellectual Property, and calls for reform so First Nations creators can say no to the use of their stories."
+  },
+  {
+   "headline": "Not AI's To Take",
+   "url": "https://www.recordoftheday.com/news-and-press/not-ais-to-take",
+   "outlet": "Record of the Day",
+   "published": "2026-11-17",
+   "summary": "Record of the Day reports Australia's creative and media industries have united in the Not AI's To Take campaign, insisting AI platforms get permission and agree payment before training on Australian creative work, journalism and media content. The national campaign launches 18 November and argues a permissive regime would create a safe harbour for creative works from anywhere in the world."
+  }
+ ]
+}

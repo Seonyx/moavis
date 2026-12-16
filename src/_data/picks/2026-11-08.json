@@ -1,0 +1,124 @@
+{
+ "date": "2026-11-08",
+ "picks": [
+  {
+   "headline": "Yomu AI: Features, Pricing and Limits for Academic Writing",
+   "url": "https://casrai.org/guides/yomu-ai",
+   "outlet": "CASRAI",
+   "published": "2026-11-08",
+   "summary": "Yomu AI bills itself as \"citation-backed AI for academic writing,\" aimed at essays, research papers, literature reviews and theses, with Pro ($10/month) and Ultra ($17/month) plans. CASRAI's guide lays out what the vendor claims and what researchers must still verify themselves on citations, data handling and disclosure rules."
+  },
+  {
+   "headline": "Best AI Detectors 2026: 10 Tools Ranked by False Positives",
+   "url": "https://memeburn.com/best-ai-detectors/",
+   "outlet": "Memeburn",
+   "published": "2026-11-07",
+   "summary": "Memeburn ranks 10 AI detectors by the mistake that hurts most — flagging human writing as AI — rather than by claimed accuracy, and notes an FTC case where a tool marketed at 98% accuracy scored only 53% in independent testing. GPTZero leads its recommendations, having wrongly flagged about 0.7% of human texts in a 2025 study, with Originality.ai, Turnitin and seven others compared on price and risk."
+  },
+  {
+   "headline": "Study Links GenAI Literacy to Writing Engagement in EFL Students",
+   "url": "https://bioengineer.org/study-links-genai-literacy-to-writing-engagement-in-efl-students/",
+   "outlet": "Bioengineer.org",
+   "published": "2026-11-07",
+   "summary": "A study published in the journal AI, Brain and Child found that integrating generative AI into digital multimodal composing instruction significantly improved Hong Kong EFL primary students' GenAI literacy, writing motivation and engagement. The research, involving 36 students, points to a four-dimensional relationship between GenAI literacy and writing engagement."
+  },
+  {
+   "headline": "Tamil Nadu AI Book Scam Row Widens; Minister Orders Audit, DVAC Probe",
+   "url": "https://www.youtube.com/watch?v=A4kv67wWF6E",
+   "outlet": "YouTube",
+   "published": "2026-11-07",
+   "summary": "A news report on the widening Tamil Nadu controversy over allegedly AI-generated books, with a state minister ordering an audit and a DVAC probe.",
+   "headline_only": true
+  },
+  {
+   "headline": "DMK moves DVAC over irregularities in Periyar Arivulagam book purchases",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/dmk-moves-dvac-over-irregularities-in-periyar-arivulagam-book-purchases/amp_articleshow/135645907.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-07",
+   "summary": "The DMK has moved the DVAC over alleged irregularities, including AI-generated content, in book purchases for Coimbatore's Periyar Arivulagam library.",
+   "headline_only": true
+  },
+  {
+   "headline": "Periyar Arivulagam library: What is the row over AI-generated books and fake authors?",
+   "url": "https://thefederal.com/category/states/south/tamil-nadu/periyar-arivulagam-library-book-row-tvk-dmk-perumal-murugan-262155",
+   "outlet": "The Federal",
+   "published": "2026-11-07",
+   "summary": "The Federal explains the controversy at Coimbatore's new Periyar Arivulagam library, where writer Perumal Murugan flagged nearly 1,800 books from one publisher and more than 100 from another as containing AI-generated content, fictitious authors and inflated prices. Examples include a book describing Naladiyar as an individual poet and another naming the wrong first chief minister of Tamil Nadu."
+  },
+  {
+   "headline": "Battle over 'dubious' books: TVK, DMK pass the buck; TN govt forms panel to inspect libraries",
+   "url": "https://thesouthfirst.com/tamilnadu/battle-over-dubious-books-tvk-dmk-pass-the-buck-tn-govt-forms-panel-to-inspect-libraries/",
+   "outlet": "The South First",
+   "published": "2026-11-07",
+   "summary": "The book procurement row has become a political confrontation between Tamil Nadu's ruling TVK and the opposition DMK, both citing purchase orders and date stamps over who procured the allegedly AI-generated books. A special committee will inspect other government libraries while the DVAC investigates."
+  },
+  {
+   "headline": "Periyar Arivulagam Book Controversy புத்தகங்கள் அதிரடி அகற்றம்",
+   "url": "https://www.youtube.com/watch?v=U11ZgM-wDLQ",
+   "outlet": "YouTube",
+   "published": "2026-11-07",
+   "summary": "A Tamil-language video report on the Periyar Arivulagam book controversy and the abrupt removal of the disputed books.",
+   "headline_only": true
+  },
+  {
+   "headline": "DMK files DVAC complaint over AI-generated books at Coimbatores Periyar library",
+   "url": "https://aimamedia.org/newsdetails.aspx?nid=845110&state=Delhi%20(DL)&title=CHENNAI:%20(Nov%207)%20The%20DMK%20on%20Saturday%20lodged%20a%20complaint%20with%20the%20DVAC,%20seeking%20a",
+   "outlet": "AIMA Media",
+   "published": "2026-11-07",
+   "summary": "The DMK lodged a DVAC complaint seeking a detailed probe into alleged irregularities, including the procurement of AI-generated books, for the recently opened Periyar Arivulagam library in Coimbatore."
+  },
+  {
+   "headline": "Periyar Arivulagam book purchase irregularities: DMK seeks DVAC probe",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/periyar-arivulagam-book-purchase-irregularities-dmk-seeks-dvac-probe/articleshow/135640884.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-07",
+   "summary": "The DMK is seeking a DVAC probe into irregularities in book purchases for the Periyar Arivulagam library.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Generated Books in Tamil Nadu Libraries Face Scrutiny",
+   "url": "https://urbanacres.in/ai-generated-books-allegedly-bought-by-tamil-nadu-libraries-raise-procurement-questions/",
+   "outlet": "Urban Acres",
+   "published": "2026-11-07",
+   "summary": "AI-generated books allegedly bought by Tamil Nadu libraries are facing scrutiny over procurement questions.",
+   "headline_only": true
+  },
+  {
+   "headline": "TVK Govt to Probe 'AI Book Scam' Under DMK, Seeks 'Unconditional Apology'",
+   "url": "https://ground.news/article/dmk-has-committed-ai-corruption-for-the-first-time-in-the-country-minister-rajmohan-alleges-news7-tamil",
+   "outlet": "Ground News",
+   "published": "2026-11-07",
+   "summary": "Tamil Nadu School Education Minister Rajmohan alleged the previous DMK government procured over 2,000 AI-generated books across five libraries at a cost of Rs 17 lakh, and has called for an unconditional apology. A special team will audit purchases and trace funds while the DVAC investigates fake authors, factual errors and inflated pricing."
+  },
+  {
+   "headline": "AI books in library spark 'literary scam' row in TN",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/07/ai-books-in-library-spark-literary-scam-row-in-tn",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-07",
+   "summary": "Alleged AI-generated books featuring non-existent historical figures, dubious publishing houses and fictional authors have clouded the procurement process at Coimbatore's Periyar Knowledge World. Writer Perumal Murugan detailed errors including a \"Muthuvelu Subbaiah Iyer\" misidentified as Tamil Nadu's first chief minister, and found no matching ISBN records for the flagged titles."
+  },
+  {
+   "headline": "Tamil Nadu Library Fraud: Minister Calls It 'India's First AI Scam'",
+   "url": "https://indianexpress.com/article/india/tamil-nadu-library-fraud-ai-scam-dmk-allegation-10954795/",
+   "outlet": "The Indian Express",
+   "published": "2026-11-07",
+   "summary": "Minister A Rajmohan widened the controversy into a statewide procurement scam, announcing a special committee and a bid to recover \"every rupee\" spent on allegedly fraudulent AI-generated books across multiple libraries. He held up \"Naladiyar: A Guide to Life\" as an example and ridiculed author names he described as \"books manufactured under invented identities.\""
+  },
+  {
+   "headline": "AI books in library spark 'literary scam' row in TN (Dharmapuri edition)",
+   "url": "https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Dharmapuri/AI-BOOKS-IN-LIBRARY-SPARK-LITERARY-SCAM-ROW-IN-TN",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-07",
+   "summary": "A print edition of the New Indian Express report on the Tamil Nadu library \"literary scam\" row over AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "Fake publishers, authors: Library row in TN",
+   "url": "https://www.magzter.com/stories/newspaper/The-Morning-Standard/FAKE-PUBLISHERS-AUTHORS-LIBRARY-ROW-IN-TN",
+   "outlet": "The Morning Standard",
+   "published": "2026-11-07",
+   "summary": "A report on the Tamil Nadu library row over fake publishers and authors amid the AI-generated books controversy.",
+   "headline_only": true
+  }
+ ]
+}

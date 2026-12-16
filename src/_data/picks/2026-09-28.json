@@ -1,0 +1,54 @@
+{
+ "date": "2026-09-28",
+ "picks": [
+  {
+   "headline": "Abuja To Host Inaugural International Literature Festival In October",
+   "url": "https://independent.ng/abuja-to-host-inaugural-international-literature-festival-in-october/",
+   "outlet": "Independent (Nigeria)",
+   "published": "2026-09-27",
+   "summary": "Abuja will host the first Abuja Festival of Literature & Ideas (AFLI) on October 9–10, organised by the Book Buzz Foundation with the EU Delegation to Nigeria and ECOWAS. Among the sessions, Spanish filmmaker Stephane M. Grueso and Swedish digital expert Carl Heath will lead conversations on AI, authorship, intellectual property, privacy, artistic labour and the future of creativity. The festival, featuring speakers from Colombia, Zimbabwe and across Europe, is pitched as placing Abuja within global conversations about literature, ideas and culture."
+  },
+  {
+   "headline": "British celebrities beat AI companies lobbying to get free use of their work. They have a warning for Australia",
+   "url": "https://www.theguardian.com/australia-news/2026/sep/28/uk-celebrity-warning-for-australia-ai-copyright",
+   "outlet": "The Guardian",
+   "published": "2026-09-28",
+   "summary": "The Guardian looks at how the UK's creative industries — marshalled by peer Beeban Kidron and amplified by Elton John, Paul McCartney, Björn Ulvaeus and Thom Yorke — forced the government to backtrack on letting AI firms train on copyright-protected work without permission, capped by a \"Don't Steal This Book\" stunt naming 10,000 writers. Campaigners including composer Ed Newton-Rex now warn Australia's Albanese government against repeating the mistake as it weighs its own AI copyright reforms. Polling showed seven in ten UK adults support royalties for creators whose work trains AI models."
+  },
+  {
+   "headline": "Big AI's content problem: Take the work, keep the money",
+   "url": "https://news.lavx.hu/article/big-ai-s-content-problem-take-the-work-keep-the-money",
+   "outlet": "LavX News",
+   "published": "2026-09-27",
+   "summary": "An analysis tying together unsealed filings in the New York Times' copyright case against OpenAI and Microsoft, a Ninth Circuit ruling in Doe v. GitHub, and a new antitrust complaint naming Anthropic, OpenAI, xAI and Google. It argues AI firms train on creators' work while shifting legal and financial risk onto authors, developers and customers, and urges companies to track provenance and licence terms. The piece highlights deposition testimony that OpenAI had no process to identify paywalled material in its training data."
+  },
+  {
+   "headline": "Spotting AI writing: How reliable are the AI detectors?",
+   "url": "https://www.philstar.com/lifestyle/2026/09/28/2559499/spotting-ai-writing-how-reliable-are-ai-detectors",
+   "outlet": "Philstar (AFP)",
+   "published": "2026-09-28",
+   "summary": "The AFP's explainer, using the Thelyson Orelien row as its hook, walks through how detectors like Pangram hunt for \"linguistic tics\" such as triadic phrasing and em-dashes. Researchers warn the tools chase a \"moving target\" as models evolve and risk false positives — a writer's genuine style can read as machine-generated. Pangram's CEO stresses detection should be a starting point for investigation, not a final verdict."
+  },
+  {
+   "headline": "Publishing Needs to Stop Putting Writers on Trial by Algorithm",
+   "url": "https://medium.com/@jon.malysiak/publishing-needs-to-stop-putting-writers-on-trial-by-algorithm-10663586342e",
+   "outlet": "Medium (Jon Malysiak)",
+   "published": "2026-09-27",
+   "summary": "Literary agent and author Jon Malysiak argues the Orélien affair shows how quickly a screenshot from an AI detector is treated as conclusive proof. He warns against a \"publishing witch hunt,\" noting detectors cannot reveal how a book was conceived, drafted or revised, and calls for a clearer public line between AI assistance and AI-generated fraud. He draws his own line at having AI write a manuscript passed off as one's own."
+  },
+  {
+   "headline": "Goncourt Prize Excludes Novel After Suspicions of AI Generation",
+   "url": "https://www.jordannews.jo/Section-49/Books/Goncourt-Prize-Excludes-Novel-After-Suspicions-of-AI-Generation-56600",
+   "outlet": "Jordan News",
+   "published": "2026-09-27",
+   "summary": "The Goncourt Academy excluded Thélyson Orélien's novel after jury members said it was \"most likely\" largely produced using AI, citing accusations of both AI use and literary plagiarism. Essayist Samuel Fitoussi later admitted to being among the group behind the anonymous X account that sparked the claim. The Authors Guild warns that certain AI-detection tools can be highly inaccurate and should never be relied upon as the sole basis for withdrawing or excluding a book."
+  },
+  {
+   "headline": "From literary phenomenon to the 'black sheep' of the Prix Goncourt Prize",
+   "url": "https://www.vietnam.vn/en/tu-hien-tuong-van-hoc-den-con-ghe-cua-giai-thuong-prix-goncourt",
+   "outlet": "Vietnam.vn (ZNews)",
+   "published": "2026-09-26",
+   "summary": "A detailed recap of the Orélien affair, tracing the accusation to an anonymous X account — later revealed as columnist Samuel Fitoussi — that ran the novel through Pangram on 21 September. It notes the Authors Guild tested detection tools and found some produce \"extremely inaccurate results,\" while French outlets using other detectors concluded the book was likely human-written. The academy said its move aimed to \"send a clear message\" against AI-assisted creation, as Orélien denies the allegations, calls them racist, and his Canadian publisher Boréal suspended the promotional tour."
+  }
+ ]
+}

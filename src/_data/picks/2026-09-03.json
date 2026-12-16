@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-03",
+ "picks": [
+  {
+   "headline": "U.S. urges G20 countries to allow AI training on creators' work",
+   "url": "https://www.ctvnews.ca/sci-tech/article/us-urges-g20-countries-to-allow-ai-training-on-creators-work/",
+   "outlet": "CTV News",
+   "published": "2026-09-02",
+   "summary": "The United States is pressing G20 nations to let AI companies train models on copyrighted creators' work under fair-use-style rules, while the Justice Department separately filed a brief backing OpenAI's argument that AI training generally makes fair use of material. The stance stops short of a blanket licence, urging a framework that permits training in many cases while preserving creator protections and voluntary licensing."
+  },
+  {
+   "headline": "Trump administration backs OpenAI in newspapers' copyright case",
+   "url": "https://www.politico.com/news/2026/09/02/open-AI-copyright-case-justice-department",
+   "outlet": "POLITICO",
+   "published": "2026-09-02",
+   "summary": "The Justice Department has weighed in on OpenAI's side against a coalition of newspapers, book imprints, record labels and tens of thousands of individual authors. The administration argues rules of law that make it \"significantly more difficult\" to train models on copyrighted material would hobble the technology."
+  },
+  {
+   "headline": "Pangram Has Emerged as the Gold Standard of AI Detection. Should You Trust It?",
+   "url": "https://www.wired.com/story/pangram-has-emerged-as-the-gold-standard-of-ai-detection/",
+   "outlet": "WIRED",
+   "published": "2026-09-02",
+   "summary": "A long profile of the 24-person Brooklyn startup that has become publishing's de facto AI gatekeeper, tracing its rise from the Shy Girl cancellation through the Commonwealth Prize and Substack integration. WIRED presses CEO Max Spero on false positives, detector bias against non-native and neurodiverse writers, and the awkward reality that a humanizer tool drops Pangram's catch rate below 4 percent."
+  },
+  {
+   "headline": "AI-favoured words spread to humans, confusing detectors",
+   "url": "https://www.digitaltoday.co.kr/en/view/99403/ai-frequent-words-spread-to-humans-confusing-detectors",
+   "outlet": "Digital Today",
+   "published": "2026-09-02",
+   "summary": "An analysis of nearly 19,000 arXiv abstracts finds AI-style vocabulary — \"delve,\" \"intricate,\" \"underscore,\" \"showcase,\" \"nuanced\" — seeping into human-written and edited text since late 2022, rising roughly sevenfold in computational linguistics. The study warns that as these expressions accumulate under human names, word-based detectors face rising false positives and a shifting baseline for what counts as \"human\" writing."
+  },
+  {
+   "headline": "Q&A: Scott Milner on 'Writing and Presenting for Scientists and Engineers'",
+   "url": "https://www.psu.edu/news/engineering/story/qa-scott-milner-writing-and-presenting-scientists-and-engineers",
+   "outlet": "Penn State",
+   "published": "2026-09-02",
+   "summary": "Chemical engineering professor Scott Milner, whose new MIT Press book grew out of a writing course he teaches, argues AI-assisted writing is \"dangerous for a beginning writer\" because writing clarifies your thinking — outsource the phrasing and you lose that benefit. He found ChatGPT good at summarizing papers but bloated and bland in style, with a \"tin ear\" and a habit of hallucinating on anything not widely understood."
+  }
+ ]
+}

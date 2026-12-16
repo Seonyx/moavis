@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-13",
+ "picks": [
+  {
+   "headline": "Caught in the backlash over AI, book publishers face mounting questions",
+   "url": "https://www.csmonitor.com/Arts-Culture/Books/2026/0812/ai-publishing-commonwealth-prize-shy-girl",
+   "outlet": "Christian Science Monitor",
+   "published": "2026-08-12",
+   "summary": "The Christian Science Monitor surveys the rupturing trust between readers, writers, and publishers as AI scandals pile up — from the withdrawn crime novel *Call Me, I'll Hide the Body* to Hachette pulling Mia Ballard's *Shy Girl* and the Commonwealth Short Story Prize controversy. Author Vauhini Vara argues a new \"social contract\" between reader and writer is needed, while a YouGov survey showing 61% of readers feel less fulfilled by AI-written books — and Anthropic's newly announced watermarks — suggest the industry is still far from settling where the line between assistance and authorship should be drawn."
+  },
+  {
+   "headline": "AI Content Matches Human Output Online, and a Detection Industry Rises to Keep Pace",
+   "url": "https://en.tmtpost.com/post/8100694",
+   "outlet": "TMTPOST",
+   "published": "2026-08-13",
+   "summary": "Research by digital marketing firm Graphite, analyzing more than 54,000 URLs from the Common Crawl archive, finds AI-authored web articles climbed from near zero in early 2020 to roughly 50.9% by late 2025 — reaching parity with human writing. The shift has fueled a detection industry that Dataintelo pegs at $3.8 billion in 2025, projected to hit $22.6 billion by 2034, spanning GPTZero and Turnitin to NVIDIA's Synthetic Video Detector. The piece frames detection as an arms race measured in probability scores, one whose long-term demand hinges on whether watermarking at the source eventually renders third-party detectors obsolete."
+  },
+  {
+   "headline": "AI Watermarks Are Coming for Your Writing. But What Do They Actually Prove?",
+   "url": "https://techlomedia.in/2026/08/ai-watermarks-are-coming-for-your-writing-but-what-do-they-actually-prove-125642/",
+   "outlet": "Techlomedia",
+   "published": "2026-08-12",
+   "summary": "Techlomedia digs into the limits of Anthropic's new Claude watermark, arguing it is a provenance signal rather than an authorship certificate — a journalist who uses Claude to proofread and someone who prompts a whole article from scratch both produce watermarked text. The piece notes that independent research found meaning-preserving paraphrasing can erase watermarks (SynthID-Text lost its mark in 98.3% of tested cases), and that a watermark still can't answer the harder question of where the information inside a piece of writing actually came from."
+  },
+  {
+   "headline": "Bring on the AI backlash",
+   "url": "https://sandpointreader.com/bring-on-the-ai-backlash/",
+   "outlet": "Sandpoint Reader",
+   "published": "2026-08-12",
+   "summary": "Sandpoint Reader columnist Zach Hagadone welcomes the growing tech backlash, nodding along to Pope Leo XIV's first encyclical condemning AI's \"technocratic paradigm\" and lamenting the AI-assisted writing features now \"intrusively standard\" in Google Docs. Framing generative AI as fundamentally unlike the printing press — because it doesn't merely transmit human creation but generates it — the column argues the pushback is less nostalgia than a defense of creative authenticity and human dignity."
+  }
+ ]
+}

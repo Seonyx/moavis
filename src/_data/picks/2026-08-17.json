@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-17",
+ "picks": [
+  {
+   "headline": "Why Wikipedia still won't let AI write articles, says CEO Jimmy Wales",
+   "url": "https://www.thenews.com.pk/latest/1412452-why-wikipedia-still-wont-let-ai-write-articles-says-ceo-jimmy-wales",
+   "outlet": "The News International",
+   "published": "2026-08-16",
+   "summary": "Jimmy Wales says hallucination remains the core obstacle to letting LLMs author encyclopedia articles — models predict the next likely word rather than verify facts, and the error rate climbs sharply on obscure topics. He cites a German Wikipedia case where a new editor added book references using AI-generated ISBN numbers that turned out not to exist. Wales also dismisses Grokipedia as likely reflecting Musk's own political views, with no transparency over training data or instructions."
+  },
+  {
+   "headline": "Anthropic paid $1.5 billion over books! Here is where AI copyright law actually stands now",
+   "url": "https://www.wionews.com/world/anthropic-paid-1-5-billion-over-books-here-is-where-ai-copyright-law-actually-stands-now-1786907294293",
+   "outlet": "WION",
+   "published": "2026-08-16",
+   "summary": "Two rulings have now set the boundaries. In Bartz v Anthropic, a court held that training on copyrighted books is fair use but storing pirated copies is not, settling for $1.5 billion — roughly $3,000 per work. In New York Times v OpenAI, a motion to dismiss was denied because the Times plausibly alleged ChatGPT's outputs substitute for its journalism. The upshot: provenance of training data is now a compliance matter, and market substitution remains the open question."
+  },
+  {
+   "headline": "The Write Stuff",
+   "url": "https://spyglass.org/ai-writing/",
+   "outlet": "Spyglass",
+   "published": "2026-08-16",
+   "summary": "Reacting to Steven Levy's WIRED interview with Tim O'Reilly, M.G. Siegler wrestles with O'Reilly's claim that \"AI is literally a medium\" — like paint or music — and that refusing to write with AI will one day seem as odd as refusing to photograph a landscape. Siegler mostly agrees but admits the output he sees still follows the same patterns. His core objection stands: most of what he gets out of writing is the process itself, \"like having a robot run a marathon for you.\""
+  },
+  {
+   "headline": "\"We Need To Hold On Tightly To The Creative Ideas That Make Us Human\": Our Editor-in-Chief Reflects On AI",
+   "url": "https://girlslife.com/life/327926/we-need-to-hold-on-tightly-to-the-creative-ideas-that-make-us-human-our-editor-in-chief-reflects-on-ai/",
+   "outlet": "Girls' Life",
+   "published": "2026-08-16",
+   "summary": "The magazine's editor cites an eight-year Georgetown study of more than 370,000 student essays, which found that after ChatGPT arrived the writing grew technically polished but thin on original ideas — essays produced without AI offered eight times more new ideas. Her plea is to let AI fix your grammar but draw the line at letting it guide your thought process, and to keep hold of the creative ideas that make us human."
+  }
+ ]
+}

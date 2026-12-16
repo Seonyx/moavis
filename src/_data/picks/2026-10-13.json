@@ -1,0 +1,68 @@
+{
+ "date": "2026-10-13",
+ "picks": [
+  {
+   "headline": "Caine Prize-Winning Story The Blue Fighter Faces AI Writing Allegations",
+   "url": "https://www.timesnownews.com/lifestyle/books/caine-prize-winning-story-the-blue-fighter-faces-ai-writing-allegations-article-156323981",
+   "outlet": "Times Now",
+   "published": "2026-10-12",
+   "summary": "Zimbabwean writer Simbarashe Steyn Kundizeza won the 2026 Caine Prize for African Writing for 'The Blue Fighter', but an Atlantic investigation using the AI-detection tool Pangram flagged the story as AI-generated, prompting an official inquiry. The prize's board chair cautioned that machine results are not conclusive proof, while Kundizeza's agency maintains the work is his own."
+  },
+  {
+   "headline": "The Anatomy of a Literary Scandal",
+   "url": "https://www.thenation.com/article/world/france-literary-scandal-ai-authorship/",
+   "outlet": "The Nation",
+   "published": "2026-10-12",
+   "summary": "Canadian-Haitian novelist Thélyson Orélien's acclaimed novel 'C'était ça ou mourir' was accused of being AI-written by the anonymous account \"Balance ton Claude,\" which used Pangram to claim systematic AI use, igniting a scandal with far-right echoes. Orélien denies the allegations and has described them as racist attacks, even as the controversy hardened France's literary ideological lines."
+  },
+  {
+   "headline": "Publishers urged to join appeal for greater AI transparency",
+   "url": "https://chytomo.com/en/publishers-urged-to-join-appeal-for-greater-ai-transparency/",
+   "outlet": "Читомо",
+   "published": "2026-10-12",
+   "summary": "The Frankfurt Appeal, signed by more than 150 publishing organisations including Suhrkamp, Hanser and Penguin Random House Verlagsgruppe, urges the European Commission, Parliament and German government to require AI companies to disclose which copyrighted books they train on and compensate rights holders. Signatories argue publishers currently bear an impossible burden of proof against opaque AI firms."
+  },
+  {
+   "headline": "Introducing AI to an online petition platform changed outputs but not outcomes",
+   "url": "https://aiweekly.co/alerts/introducing-ai-to-an-online-petition-platform-changed-outputs-but-not-outcomes-18080",
+   "outlet": "AI Weekly",
+   "published": "2026-10-12",
+   "summary": "A Nature Human Behaviour study found that after Change.org added an AI-assisted writing tool in 2023, petition text changed measurably but signatures and comments did not improve. The finding suggests AI writing assistance reshapes what people write without necessarily moving the outcomes they are after."
+  },
+  {
+   "headline": "University of Chicago Professor's AI-Assisted Papers Spark Academic Debate",
+   "url": "https://www.universityherald.com/articles/80513/20261012/university-chicago-professors-ai-assisted-papers-spark-academic-debate.htm",
+   "outlet": "University Herald",
+   "published": "2026-10-12",
+   "summary": "Statistician Nicholas Polson had hundreds of AI-assisted papers — 253, per The Washington Post — removed from the preprint platform SSRN over concerns about his unusually high submission volume, sparking debate about research quality and publishing rules. Polson acknowledges using AI in his research, and the case has renewed questions about how online research platforms should handle AI-assisted papers and whether high-speed production leaves room for verification."
+  },
+  {
+   "headline": "Publishers Accused of Using AI Behind the Scenes as Authors Face Scrutiny on AI-Written Books",
+   "url": "https://www.ibtimes.co.uk/us-publishers-expand-ai-use-amid-staff-concerns-1825119",
+   "outlet": "International Business Times UK",
+   "published": "2026-10-13",
+   "summary": "A WIRED report finds major US publishers — HarperCollins, Simon & Schuster and Hachette — are using AI tools like ChatGPT and Anthropic's Claude for marketing copy, publicity and routine communications, even as authors face scrutiny over suspected AI-written books. Employees described pressure to adopt the technology, concerns over AI cover art and workplace surveillance, and disputed titles such as Hachette's horror novel 'Shy Girl'."
+  },
+  {
+   "headline": "EWC calls for a more ambitious stance within the Draft Report 2025/2180(INI)",
+   "url": "https://europeanwriterscouncil.eu/ewc_owninireport_draft_mindthegap/",
+   "outlet": "EWC - European Writers Council",
+   "published": "2026-10-13",
+   "summary": "The European Writers' Council, representing 260,000 writers and translators, is urging the EU to stop treating generative AI uncritically as an \"opportunity\" in its draft report on the cultural and creative sectors. The EWC warns of job, income and reputational loss across literature and the book sector, and pushes for its ART principle — authorisation, remuneration and transparency."
+  },
+  {
+   "headline": "South Korea takes strong measures to prevent AI companies from buying up used books",
+   "url": "https://www.vietnam.vn/en/han-quoc-manh-tay-ngan-chan-viec-thu-mua-sach-cu-cua-cac-cong-ty-ai",
+   "outlet": "vietnam.vn",
+   "published": "2026-10-13",
+   "summary": "South Korea's publishing industry is moving to block AI companies from bulk-buying used books for training data, after a US distributor sought pallet- and container-scale quantities of Korean-language titles from Seoul Book Bogo and YES24. The Korean Publishers Association plans to scrutinise who is purchasing books in bulk and why, amid fears of mass copyright infringement."
+  },
+  {
+   "headline": "'Human-authored' book labels gain ground amid AI scandals",
+   "url": "https://images.dawn.com/news/1195989",
+   "outlet": "Dawn Images",
+   "published": "2026-10-12",
+   "summary": "Labelling schemes certifying books as human-authored are proliferating at the Frankfurt Book Fair in the wake of a string of AI authorship scandals. Librinova's 'human creation' stamp, Britain's Books By People mark and the Authors Guild's US 'human authored' certification are among the initiatives, with around 6,500 titles stamped so far."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-05",
+ "picks": [
+  {
+   "headline": "AI's role in book publishing raises questions about quality, transparency",
+   "url": "https://rhcjcnews.com/10458/news/perry-county/ais-role-in-book-publishing-raises-questions-about-quality-transparency/",
+   "outlet": "RHCJC",
+   "published": "2026-11-04",
+   "summary": "A 2025 BookBub survey of 1,229 authors found 45% used generative AI in their work, and 74% of those never disclosed it to readers. The piece pairs reader concerns — shallow characters, choppy sentences, voices that all sound alike — with a Mississippi author who now leans on AI for brainstorming, organizing, and editing, citing speed as the main payoff."
+  },
+  {
+   "headline": "South African author made R17 million in a year using AI to write novels",
+   "url": "https://newsday.co.za/south-africa/30545/south-african-author-made-r17-million-in-a-year-using-ai-to-write-novels/",
+   "outlet": "Newsday",
+   "published": "2026-11-04",
+   "summary": "A South African author reportedly earned R17 million in a single year using AI to write novels.",
+   "headline_only": true
+  },
+  {
+   "headline": "5 Best AI-Assisted Nonfiction Publishing Platforms for Editing, Marketing Tone, and Author Control",
+   "url": "https://yonkerstimes.com/5-best-ai-assisted-nonfiction-publishing-platforms-for-editing-marketing-tone-and-author-control/",
+   "outlet": "Yonkers Times",
+   "published": "2026-11-04",
+   "summary": "A roundup of AI-assisted nonfiction publishing tools, led by Golden Bestseller Empire's all-in-one platform for editing and Amazon marketing. The piece flags Amazon KDP's line between AI-generated and AI-assisted books, and notes the US Copyright Office protects AI-assisted human creativity while denying protection to purely AI-generated output."
+  },
+  {
+   "headline": "AI Fiction Writer: How Artificial Intelligence Can Help Develop Better Stories and Novels",
+   "url": "https://www.bignewsnetwork.com/news/279410523/ai-fiction-writer-how-artificial-intelligence-can-help-develop-better-stories-and-novels",
+   "outlet": "Big News Network",
+   "published": "2026-11-04",
+   "summary": "A look at how AI fiction-writing assistants can help authors brainstorm ideas, develop characters, organize plots, and explore alternative narrative directions rather than replace human creativity. It highlights Jenova's dedicated Creative Fiction Writer agent as a focused environment for developing longer fictional projects."
+  },
+  {
+   "headline": "IPOPHL reminds Filipino creatives: Use AI only as tools to improve work, not to replace human creativity",
+   "url": "https://news.abs-cbn.com/news/technology/2026/11/4/ipophl-reminds-pinoy-creatives-use-ai-only-as-tools-to-improve-work-1901",
+   "outlet": "ABS-CBN News",
+   "published": "2026-11-04",
+   "summary": "The Intellectual Property Office of the Philippines reminded Filipino creatives to use AI only as tools to improve their work, not to replace human creativity.",
+   "headline_only": true
+  },
+  {
+   "headline": "UK report finds almost half of illustrators lost work to generative AI",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/11/04/343713/uk-report-finds-almost-half-of-illustrators-lost-work-to-generative-ai/",
+   "outlet": "Books+Publishing",
+   "published": "2026-11-04",
+   "summary": "A new UK survey by the Association of Illustrators found almost half of illustrators have lost work to generative AI, with a growing number reporting lost work and income.",
+   "headline_only": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "date": "2026-09-26",
+ "picks": [
+  {
+   "headline": "France's prestigious Goncourt prize drops novel after author accused of using AI",
+   "url": "https://www.globalbankingandfinance.com/frances-prestigious-goncourt-prize-drops-novel-author/",
+   "outlet": "Reuters (via Global Banking & Finance)",
+   "published": "2026-09-25",
+   "summary": "The Académie Goncourt removed Thélyson Orélien's debut *C'était ça ou mourir* from its longlist \"to preserve the integrity of the Goncourt Prize\" after the \"Balance ton Claude\" X account claimed Pangram showed the book was written almost entirely by AI, followed by reports of plagiarism in his earlier work. Orélien denies using AI and has yet to respond to the plagiarism claims; the academy said it would make no further comment before the Oct. 6 shortlist announcement."
+  },
+  {
+   "headline": "A Lauded French Novel Was Written With A.I., Experts Say",
+   "url": "https://www.nytimes.com/2026/09/25/world/europe/thelyson-orelien-ai-canada-haiti-france.html",
+   "outlet": "The New York Times",
+   "published": "2026-09-25",
+   "summary": "The New York Times reports the Académie Goncourt removed Thélyson Orélien's novel after the academy cited \"consistent findings\" from researchers and journalists, and that the Pangram detector was highly confident AI played a role across the book's 34 chapters. The piece frames the withdrawal as the latest flashpoint in a broader reckoning over machine authorship and how the literary establishment judges authenticity."
+  },
+  {
+   "headline": "Spotting AI writing: how reliable are the detectors?",
+   "url": "https://www.france24.com/en/live-news/20260925-spotting-ai-writing-how-reliable-are-the-detectors",
+   "outlet": "AFP (via France 24)",
+   "published": "2026-09-25",
+   "summary": "AFP ran excerpts of Orélien's novel through multiple detection tools and got wildly inconsistent verdicts — from \"very likely\" human to \"100 percent\" AI-generated. Experts caution the tools chase a \"moving target\" as models evolve and can mistake a writer's stylistic quirks for machine output, with Pangram's own CEO stressing the score should be a starting point for investigation, not a final arbiter."
+  },
+  {
+   "headline": "Canada's literary awards say publishers are in best position to sniff out AI",
+   "url": "https://ca.news.yahoo.com/canadas-literary-awards-publishers-best-202928759.html",
+   "outlet": "The Canadian Press (via Yahoo News Canada)",
+   "published": "2026-09-25",
+   "summary": "Canada's major literary prizes say they bar AI-written works but largely rely on publishers' attestations that submissions are human-authored. Writers' Trust and the Giller Foundation both reaffirmed their rules in the wake of the Goncourt withdrawal, while the Canada Council for the Arts said it is still drafting a policy for the Governor General's Literary Awards that it hopes to have ready next cycle."
+  },
+  {
+   "headline": "OpenAI Accuses Plaintiffs' Lawyers Of Paying For, Hiding, And Then Laundering Sketchy Key Evidence In AI Copyright Case",
+   "url": "https://www.techdirt.com/2026/09/25/openai-accuses-plaintiffs-lawyers-of-paying-for-hiding-and-then-laundering-sketchy-key-evidence-in-ai-copyright-case/",
+   "outlet": "Techdirt",
+   "published": "2026-09-25",
+   "summary": "OpenAI and Microsoft have filed a motion accusing the plaintiffs' firm Susman Godfrey of paying $100,000 to fund research by copyright maximalist Jane Ginsburg and Tuhin Chakrabarty on market \"dilution,\" hiding the funding, and sneaking it into the case through a post-deadline supplemental expert report from an author who didn't analyze the underlying data. Mike Masnick calls it the real \"bombshell\" of the AI copyright docket — potentially fraud on the court — and traces how the paper was built to fill a gap two federal judges had flagged in plaintiffs' fair-use arguments."
+  },
+  {
+   "headline": "Exclusive: Wisconsin author pushes back on AI as legal battles grow",
+   "url": "https://www.nbc26.com/news/local-news/exclusive-wisconsin-author-pushes-back-on-ai-training-with-books-as-legal-battles-grow",
+   "outlet": "NBC26",
+   "published": "2026-09-25",
+   "summary": "Appleton science-fiction author Rebecca Zornow says she was stunned to learn Meta allegedly used her books to train its AI without permission, and has added a notice to her new novel *Lonesome Roses* expressly prohibiting AI training and stating no AI was used in its creation. She argues current copyright law is failing writers, with a key ruling expected in December and a jury trial set for the spring in the major AI copyright cases."
+  },
+  {
+   "headline": "A Ruin, Great and Free by Cadwell Turnbull",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/a-ruin-great-and-free-by-cadwell-turnbull/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-25",
+   "summary": "Helena Ramsaroop reviews *A Ruin, Great and Free*, the third book and conclusion to Cadwell Turnbull's Convergence Saga, finding it a satisfying close that shifts focus to the gods while grounding other chapters in the monster settlement of Moon. The review highlights the series' insistence that no single protagonist saves the world — freedom is won through community and collective action."
+  }
+ ]
+}

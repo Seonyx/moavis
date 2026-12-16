@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-10",
+ "picks": [
+  {
+   "headline": "AI writing is A-ok if you're a billionaire. For everyone else, it can be a career-ending scandal",
+   "url": "https://fortune.com/2026/09/09/ai-writing-stanley-druckenmiller-career-ending-scandal-not-for-billionaires/",
+   "outlet": "Fortune",
+   "published": "2026-09-09",
+   "summary": "Fortune's take on the Stanley Druckenmiller affair: the billionaire's AI-drafted Wall Street Journal op-ed drew \"Claudeslop\" mockery but no retraction, while authors from Mia Ballard to Jerry Falade have seen book deals collapse over suspected AI use. The piece argues the real fix isn't AI detection but \"proof of sweat\" — a mandatory disclosure bibliography so audiences know exactly what was human and what wasn't."
+  },
+  {
+   "headline": "Authors Guild, Co-Plaintiffs Seek Summary Judgment in OpenAI Case",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101196-authors-guild-co-plaintiffs-seek-summary-judgment-in-openai-case.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-09",
+   "summary": "The Authors Guild and its 13 lead co-plaintiffs — including Baldacci, Grisham, Franzen, and George R.R. Martin — filed for summary judgment in the consolidated OpenAI/Microsoft litigation, accusing the companies of building GPT on \"mass piracy\" via deleted LibGen copies. OpenAI's reply leans on fair use, pointing to a 1,899-word contiguous excerpt of A Game of Thrones it says is only 0.62% of the book, with opposition briefs due in October."
+  },
+  {
+   "headline": "Authors Guild Addresses Anthropic Settlement Concerns",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101200-authors-guild-addresses-anthropic-settlement-hiccups.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-09",
+   "summary": "Authors Guild CEO Mary Rasenberger addressed the confusion over Anthropic's $1.5 billion settlement, saying fewer than 25% of claims have issues and most are fixable typos rather than real disputes. She was adamant agents aren't entitled to any cut, and said rights-reversion disputes that can't be resolved will go to a special master."
+  },
+  {
+   "headline": "Claude Text Watermark Embeds Invisible Pattern in AI Writing",
+   "url": "https://www.newsanyway.com/2026/09/09/claude-text-watermark-embeds-invisible-pattern-in-ai-writing/",
+   "outlet": "News Anyway",
+   "published": "2026-09-09",
+   "summary": "Anthropic's Claude text watermark, built on Google DeepMind's SynthID-Text and tied to EU AI Act transparency obligations, embeds a hidden word-choice pattern in all new Claude output from 2 August 2026. The piece notes the watermark's key limitation for publishers: a trace only proves Claude was involved at some stage, not the degree of authorship."
+  },
+  {
+   "headline": "Looking at AI literature in Utah Valley",
+   "url": "https://universe.byu.edu/metro/looking-at-ai-literature-in-utah-valley",
+   "outlet": "The Daily Universe",
+   "published": "2026-09-09",
+   "summary": "A look at how Barnes & Noble CEO James Daunt's comment that he'd stock transparent AI-written books sparked a backlash — including boycotts — while indie booksellers in Utah Valley say they're individually vetting titles and turning away authors who use AI-generated covers. B&N's PR office clarified it excludes AI-generated books from its catalogue and demands publishers label them."
+  }
+ ]
+}

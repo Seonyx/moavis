@@ -1,0 +1,89 @@
+{
+ "date": "2026-09-25",
+ "picks": [
+  {
+   "headline": "Australia is to propose new legislation on AI and copyright licensing, but what it will look like?",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/australia-is-to-propose-new-legislation-on-ai-and-copyright-licensing-but-what-it-will-look-like/",
+   "outlet": "Wolters Kluwer Copyright Blog",
+   "published": "2026-09-24",
+   "summary": "A Wolters Kluwer analysis surveys the options Australia is weighing for AI copyright licensing — statutory licensing, extended collective licensing, an AI cultural fund, or a levy — ahead of draft legislation promised for early 2027. It argues no single approach works well alone and recommends shifting remuneration from the training stage to deployment, keeping collected fees with Australian right holders, and guaranteeing creators rather than only secondary right holders a fair share."
+  },
+  {
+   "headline": "French Author Denies AI Usage Allegations for Award Winning Book",
+   "url": "https://suaragarut.id/en/french-author-denies-ai-allegations",
+   "outlet": "SuaraGarut.ID",
+   "published": "2026-09-24",
+   "summary": "SuaraGarut collects Thélyson Orélien's rebuttal and the statements around it, including his insistence that the imagery, repetition, and rhythm flagged by Pangram are \"my own,\" and Grasset's dismissal of the accusations as \"fake news.\" It also surfaces the split among commentators over whether AI detection can fairly judge creolized French, with writers arguing both sides."
+  },
+  {
+   "headline": "Award-Winning French Author Accused Of Using AI to Write Debut Novel",
+   "url": "https://www.timesnownews.com/lifestyle/books/award-winning-french-author-accused-of-using-ai-to-write-debut-novel-article-156213711",
+   "outlet": "Times Now",
+   "published": "2026-09-24",
+   "summary": "Times Now details the allegation that Thélyson Orélien's debut was written almost entirely with AI, and his defence that the rhythms, repetitions, and imagery flagged by Pangram come from his Haitian and Caribbean literary traditions — with a first draft he says dates to 2019, before generative tools went mainstream. The piece stresses that detectors measure statistical patterns rather than copied text, framing the case around writers' new burden of proving their work is human."
+  },
+  {
+   "headline": "Canadian and French publishers stand by author accused of using AI for prize-winning novel",
+   "url": "https://bworldonline.com/arts-and-leisure/2026/09/25/781199/canadian-and-french-publishers-stand-by-author-accused-of-using-ai-for-prize-winning-novel/",
+   "outlet": "BusinessWorld (Reuters)",
+   "published": "2026-09-24",
+   "summary": "Reuters reports both of Thélyson Orélien's publishers — Grasset in France and Éditions du Boréal in Canada — have publicly backed him against the AI-writing accusation. Académie Goncourt president Philippe Claudel said the longlist decision could be revisited at the Oct. 6 meeting if \"indisputable\" information emerges, and called a charter distinguishing human from AI work \"almost inevitable.\""
+  },
+  {
+   "headline": "French Literary Star Faces AI And Plagiarism Allegations Over Prize-Winning Novel",
+   "url": "https://leadership.ng/french-literary-star-faces-ai-and-plagiarism-allegations-over-prize-winning-novel/",
+   "outlet": "Leadership",
+   "published": "2026-09-24",
+   "summary": "Leadership adds a separate thread to the Orélien story: Canadian media allege several pieces he published in the 2010s closely resembled previously published work, including a 2012 text reportedly echoing a 1960 book preface. It notes those plagiarism claims concern earlier writings and are distinct from the AI dispute, with neither yet establishing that the novel was machine-written."
+  },
+  {
+   "headline": "Amazon reduces weekly KDP uploads from 10 to two per format",
+   "url": "https://www.thebookseller.com/news/amazon-reduces-weekly-kdp-uploads-from-10-to-two-per-format",
+   "outlet": "The Bookseller",
+   "published": "2026-09-24",
+   "summary": "Amazon is cutting the number of new Kindle Direct Publishing titles an author can upload each week from ten down to two per format. The full report sits behind The Bookseller's paywall, but KDP forum users are speculating the change responds to the surge in AI-generated books being uploaded to the platform."
+  },
+  {
+   "headline": "AI detection cannot decide whether an argument is sound",
+   "url": "https://news.lavx.hu/article/ai-detection-cannot-decide-whether-an-argument-is-sound",
+   "outlet": "LavX News",
+   "published": "2026-09-24",
+   "summary": "An essay argues AI-detection scores are provenance metadata rather than a verdict on substance — a Pangram result can misclassify text and says nothing about whether the evidence and reasoning hold up. It urges readers to keep authorship questions separate from assessing an argument's claims, while noting that drafting one's own work still has value because writing is part of thinking."
+  },
+  {
+   "headline": "Mop the slop from your LinkedIn feed with a new open-source Chrome extension",
+   "url": "https://news.lavx.hu/article/mop-the-slop-from-your-linkedin-feed-with-a-new-open-source-chrome-extension",
+   "outlet": "LavX News",
+   "published": "2026-09-24",
+   "summary": "Developer Tom Frazier has released Slop Mop, a free open-source Chrome extension that scores LinkedIn posts on nine \"low-value writing\" signals — hype language, engagement bait, forced expansions, tidy lessons — and flags or hides those that cross a threshold. Built on TypeSafe's Jev decision model, it's framed as a quality filter rather than an AI detector, though the write-up flags unanswered questions about how the extension handles users' post text."
+  },
+  {
+   "headline": "LIVE: How Professional Writers Write with AI | Write-along",
+   "url": "https://finance.biggo.com/podcast/067397f6d0575b06",
+   "outlet": "BigGo Finance (Every / AI & I)",
+   "published": "2026-09-24",
+   "summary": "This Every (AI & I) write-along has Katie Parrott and senior editor Jack Chang demonstrating their AI-assisted writing and editing pipelines in Claude and ChatGPT, from Parrott's folder-and-reviewer-persona system to Chang's comment-first line-editing with Titan Draft and de-jargonify skills. The 90-minute episode's core takeaway is that aggressively pruning context beats accumulating it, and that the writer's judgment remains the scarce resource."
+  },
+  {
+   "headline": "Katie Parrott: Prune Your AI Context or It Will Quietly Sabotage Your Work",
+   "url": "https://finance.biggo.com/news/067397f6d0575b06",
+   "outlet": "BigGo Finance",
+   "published": "2026-09-24",
+   "summary": "Every staff writer Katie Parrott describes how her \"compound writing\" system in Claude collapsed after she told it to save every output, producing \"crowded and flat\" drafts until she diagnosed the fault as conflicting instructions and rebuilt from scratch. The lesson is that AI context degrades through accumulation rather than neglect and should be pruned like a bonsai tree, with the writer's judgment — not the model's output — the scarce resource."
+  },
+  {
+   "headline": "AI Skepticism Is an Identity Crisis",
+   "url": "https://blog.startupstash.com/ai-skepticism-is-an-identity-crisis-9127e1891959",
+   "outlet": "Startup Stash",
+   "published": "2026-09-24",
+   "summary": "Gil Pignol's essay argues that the loudest AI skepticism among technologists is driven by identity threat rather than evidence, dismantling the \"just ask it yourself,\" \"stochastic parrot,\" and \"we all have access\" arguments. It counters with studies — Harvard/BCG and MIT finding large productivity and quality gains — and points to the double standard of developers who once leaned on Stack Overflow now dismissing LLM assistance."
+  },
+  {
+   "headline": "How AI Humanizers Work and Why Content Writers Use Them",
+   "url": "https://techbullion.com/how-ai-humanizers-work-and-why-content-writers-use-them/",
+   "outlet": "TechBullion",
+   "published": "2026-09-24",
+   "summary": "TechBullion explains how AI humanizers rewrite machine-generated text — paraphrasing, vocabulary diversification, and injecting perplexity and burstiness — to evade detectors that flag low-perplexity, low-burstiness prose. It argues writers adopt them largely to dodge false positives, and notes non-native English speakers are disproportionately flagged despite entirely original intent."
+  }
+ ]
+}

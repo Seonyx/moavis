@@ -1,0 +1,76 @@
+{
+ "date": "2026-10-28",
+ "picks": [
+  {
+   "headline": "Effect of AI authorship disclosure on purchase intention in cultural tourism souvenirs",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0969698926004613",
+   "outlet": "ScienceDirect",
+   "published": "2026-10-28",
+   "summary": "A study examines how disclosing that a cultural tourism souvenir was authored with AI affects consumers' intention to purchase it.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI in Theatre Performs Best Offstage",
+   "url": "https://www.popmatters.com/ai-in-theatre-performs-offstage",
+   "outlet": "PopMatters",
+   "published": "2026-10-27",
+   "summary": "A playwright and artistic director argues that while generative AI can imitate form, syntax, and structure, it cannot experience existential urgency or the embodied act of play — so live theatre keeps an \"aura\" that algorithmic reproduction can't replicate."
+  },
+  {
+   "headline": "Is AI optimising the internet into irrelevance?",
+   "url": "https://www.exchange4media.com/digital-news/when-everyone-optimises-for-engagement-who-is-actually-engaging-159521.html",
+   "outlet": "Exchange4Media",
+   "published": "2026-10-27",
+   "summary": "An essay examines how AI-generated content is flooding platforms like LinkedIn, citing an NP Digital study finding that fully AI-generated material made up 52.1% of new content but drew just 4.9% of organic traffic — and asks whether optimising everything for the same algorithms is making the web increasingly uniform."
+  },
+  {
+   "headline": "Why Authors Are Fighting An AI Copyright Battle In Australia",
+   "url": "https://www.timesnownews.com/lifestyle/books/why-authors-are-fighting-an-ai-copyright-battle-in-australia-article-156412181",
+   "outlet": "Times Now",
+   "published": "2026-10-27",
+   "summary": "The US Authors Guild has joined Australian authors including Anna Funder, Charlotte Wood and Markus Zusak in opposing proposed changes to Australian copyright rules that could let AI companies train on copyrighted works without individual licensing, arguing authors should have to opt in rather than opt out."
+  },
+  {
+   "headline": "South African author uses AI to generate 370 novels and makes R16 million",
+   "url": "https://bandwidthblog.co.za/2026/10/27/carol-hart-ai-novels/",
+   "outlet": "Bandwidth Blog",
+   "published": "2026-10-27",
+   "summary": "Coral Hart, founder of PlotProse, has used AI and custom prompt engineering to produce over 370 books across 21 pen names since February 2025, selling more than one million copies and earning over $1 million in 2026 alone."
+  },
+  {
+   "headline": "Can scientists reliably tell if a novel is written using AI?",
+   "url": "https://www.nature.com/articles/d41586-026-03394-4",
+   "outlet": "Nature",
+   "published": "2026-10-27",
+   "summary": "Computer scientist Tuhin Chakrabarty discusses how to detect AI-generated prose, his research finding that prize-winning literary fiction overlaps least with existing books while AI-flagged titles contain more verbatim rare phrasing, and what the rise of AI means for the future of creativity."
+  },
+  {
+   "headline": "Can one AI tell if another has written a novel? The Pangram debate, explained",
+   "url": "https://english.elpais.com/technology/2026-10-27/can-one-ai-tell-if-another-has-written-a-novel-the-pangram-debate-explained.html",
+   "outlet": "EL PAÍS English",
+   "published": "2026-10-27",
+   "summary": "EL PAÍS explains the debate over Pangram, the AI detector that found 99% of Peruvian writer David Silva Rojas's prize-winning novel Donde el agua trabaja was AI-generated, and the evidence that its false-positive rate on human texts is extremely low."
+  },
+  {
+   "headline": "Australian book publishing in 'crisis' over rise of AI",
+   "url": "https://www.abc.net.au/news/2026-10-28/can-australian-publishing-survive-rise-of-ai/107251850",
+   "outlet": "ABC News",
+   "published": "2026-10-28",
+   "summary": "ABC News reports that Australian book publishing is facing an \"existential threat\" from AI, exploring the rise of \"human-authored\" certification schemes and warnings from judges that AI-detection tools can level false accusations at new authors, as happened with this year's Commonwealth Short Story Prize winner."
+  },
+  {
+   "headline": "Australian publishers press for AI disclosure rules as industry warns of market disruption",
+   "url": "https://tradersunion.com/news/regulators/show/3988472-australian-publishers-ai-disclosure-rules/",
+   "outlet": "TU News",
+   "published": "2026-10-28",
+   "summary": "Australian publishers are escalating calls for AI disclosure rules ahead of the Joint Select Committee on AI's final report due November 30, warning that a proposed opt-out copyright regime and AI-generated summaries and knock-offs are undermining authors' income and confidence in human-authored work."
+  },
+  {
+   "headline": "Industry representatives at AI inquiry; ACT Book of the Year; Writing Australia survey",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/10/28/343323/industry-representatives-at-ai-inquiry-act-book-of-the-year-writing-australia-survey/",
+   "outlet": "Books+Publishing",
+   "published": "2026-10-28",
+   "summary": "Books+Publishing's roundup reports that industry representatives argued against changes to copyright before the Joint Select Committee on AI in Canberra, and notes the Society of Authors has withdrawn from the Ethical AI Charter it launched with organisations including the Australian Society of Authors."
+  }
+ ]
+}

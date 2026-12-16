@@ -1,0 +1,69 @@
+{
+ "date": "2026-11-23",
+ "picks": [
+  {
+   "headline": "AI copyright in NZ: who owns AI-assisted work by 2027",
+   "url": "https://b2bnews.co.nz/news/ai-copyright-in-nz-who-owns-ai-assisted-work-by-2027/",
+   "outlet": "B2B News",
+   "published": "2026-11-22",
+   "summary": "New Zealand is rewriting its copyright framework for generative AI, and businesses face real uncertainty over who owns AI-assisted work. Under the Copyright Act 1994, whoever inputs the parameters can potentially be deemed the author, but originality still turns on the degree of human skill and judgment applied. Legal experts urge firms to document human input, since an AI provider's terms of service can undercut statutory ownership."
+  },
+  {
+   "headline": "Wizards of the Coast will pass its Anthropic settlement money to D&D writers",
+   "url": "https://mlq.ai/news/wizards-of-the-coast-will-pass-its-anthropic-settlement-money-to-dd-writers/",
+   "outlet": "MLQ.ai",
+   "published": "2026-11-22",
+   "summary": "Wizards of the Coast says it will hand its share of the $1.5 billion Bartz v. Anthropic settlement to the authors of the D&D novels, modules, and stories it claimed. Writer James Lowder estimated the total at \"hundreds of thousands of dollars,\" crediting novelist R.A. Salvatore and Wizards executive Dan Ayoub for championing the writers after months of talks."
+  },
+  {
+   "headline": "The best answer to AI in the classroom is centuries old",
+   "url": "https://sfstandard.com/2026/11/22/oral-exams-ai-college-essays/",
+   "outlet": "The San Francisco Standard",
+   "published": "2026-11-22",
+   "summary": "Faced with AI that can produce credible college-level essays, some professors are reviving oral exams as a way to assess genuine understanding. A philosophy professor describes returning to the centuries-old practice, arguing that defending and revising ideas in real time is itself a form of critical thinking worth teaching."
+  },
+  {
+   "headline": "Oireachtas hears from writers on the impact of AI on their livelihoods",
+   "url": "https://foro3d.com/en/2026/noviembre/oireachtas-escucha-a-escritores-sobre-el-impacto-de-la-ia-en-sus-medio.html",
+   "outlet": "Foro3D",
+   "published": "2026-11-22",
+   "summary": "Ireland's Oireachtas AI committee heard from writers and artists about how AI is hurting their incomes. Irish Writers Union's Conor Kostick described used books being bought in bulk, scanned, and destroyed to train language models, and warned of half a million untagged AI-generated books on Amazon."
+  },
+  {
+   "headline": "AI, THE NEW TERMITE ON BOOK SHELVES",
+   "url": "https://www.magzter.com/stories/newspaper/The-Morning-Standard/AI-THE-NEW-TERMITE-ON-BOOK-SHELVES",
+   "outlet": "The Morning Standard",
+   "published": "2026-11-22",
+   "summary": "An opinion piece casting AI as the new \"termite\" gnawing at bookshelves.",
+   "headline_only": true
+  },
+  {
+   "headline": "Authors Guild v. OpenAI: Latest News and Developments",
+   "url": "https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/",
+   "outlet": "The Authors Guild",
+   "published": "2026-11-22",
+   "summary": "The Authors Guild's class-action suit against OpenAI and Microsoft over training on authors' books has reached summary-judgment briefing, with a hearing likely in early 2027 and a possible decision by spring. The case, consolidated with other copyright suits before Judge Sidney Stein in New York, has still not been briefed on class certification."
+  },
+  {
+   "headline": "Victorian Liberal party uses AI to write Jess Wilson's tribute to Molly Meldrum",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/23/victorian-liberal-party-uses-ai-to-write-jess-wilsons-tribute-to-molly-meldrum",
+   "outlet": "the Guardian",
+   "published": "2026-11-23",
+   "summary": "Victoria's Liberal party confirmed it used AI to research and draft opposition leader Jess Wilson's tribute to the late music journalist Molly Meldrum. An AI detector scored the 177-word statement as 100% AI-authored, though the party says it was fact-checked and edited by a team member before approval."
+  },
+  {
+   "headline": "We need to be more human: Cambridge South Asia MD on Word of the Year",
+   "url": "https://www.edexlive.com/news/we-need-to-be-more-human-cambridge-south-asia-md-on-word-of-the-year",
+   "outlet": "EdexLive",
+   "published": "2026-11-22",
+   "summary": "Cambridge Dictionary chose \"human\" as its 2026 Word of the Year, reflecting renewed appreciation for human creativity as \"AI slop\" spreads and content homogenises. Arun Rajamani, MD of Cambridge University Press & Assessment South Asia, says the word now distinguishes human-made and human-authored work from machine-generated output."
+  },
+  {
+   "headline": "AI and Intellectual Property UAE: 2026 Business Guide",
+   "url": "https://globaladvisoryexperts.com/news/ai-and-intellectual-property-uae-business-guide-2026",
+   "outlet": "Global Advisory Experts",
+   "published": "2026-11-22",
+   "summary": "A business guide to AI and intellectual property in the UAE notes the country has no single statute resolving who owns machine-generated work. Instead, examiners apply existing tests — human authorship for copyright, human inventorship for patents — while rights holders increasingly use automated tools to detect infringement online and at the border."
+  }
+ ]
+}

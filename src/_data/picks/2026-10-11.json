@@ -1,0 +1,64 @@
+{
+ "date": "2026-10-11",
+ "picks": [
+  {
+   "headline": "Generative AI, AI Authorship, Technological Generator, Human Authorship, Copyright",
+   "url": "https://news.vaquill.com/item/16ea86a6-a8e5-4231-b0b4-ba97757edb4a",
+   "outlet": "Khurana & Khurana",
+   "published": "2026-10-10",
+   "summary": "A new case is testing how copyright law treats work produced by generative AI and the boundary around human authorship. The plaintiff, reportedly \"algorithmically disappointed\" over reuse of their work by a technological generator, raises questions about the legal standing of AI-generated content; the outcome could shape how copyright is interpreted in the AI age."
+  },
+  {
+   "headline": "'Human-authored' book labels gain ground amid AI scandals",
+   "url": "https://techxplore.com/news/2026-10-human-authored-gain-ground-ai.html",
+   "outlet": "Tech Xplore",
+   "published": "2026-10-10",
+   "summary": "\"Human-authored\" certification labels for books are gaining traction after a string of scandals over undisclosed AI use, showcased this week at the Frankfurt book fair. Programs from France's Librinova, Britain's Books By People, and the US Authors Guild now offer certification marks, with the controversy over Haitian-Canadian author Thelyson Orelien—removed from consideration for France's top literary prize—serving as a catalyst."
+  },
+  {
+   "headline": "Reflections on Generative AI in Academic Writing",
+   "url": "https://www.e-ir.org/p/reflections-on-generative-ai-in-academic",
+   "outlet": "E-International Relations",
+   "published": "2026-10-10",
+   "summary": "An editor's account of how the open-access publisher E-International Relations has adapted to generative AI in academic submissions since ChatGPT's 2022 arrival. The outlet rewrote its submissions policy to require that \"your thoughts and your words must be your own,\" and after years of automated rejections and a rising tide of hybrid AI-assisted pieces, its editor-in-chief describes growing weary of reading AI text."
+  },
+  {
+   "headline": "Does the author have to prove that their work wasn't written by AI?",
+   "url": "https://www.vietnam.vn/en/nha-van-phai-chung-minh-tac-pham-khong-phai-do-ai-viet",
+   "outlet": "Vietnam.vn",
+   "published": "2026-10-10",
+   "summary": "A look at whether authors must now prove their work wasn't written by AI, as the Frankfurt Book Fair spotlights certification programs for \"human-created\" books. The piece surveys France's Librinova, Britain's Books By People, and the US Authors Guild labels, and notes experts warn the line between AI-assisted editing and AI-generated content remains thin and open to \"whitewashing.\""
+  },
+  {
+   "headline": "'Human-authored' book labels gain ground amid AI scandals",
+   "url": "https://www.nst.com.my/opinion/columnists/2026/10/1552552/human-authored-book-labels-gain-ground-amid-ai-scandals",
+   "outlet": "NST Online",
+   "published": "2026-10-10",
+   "summary": "Initiatives to label books as written by humans rather than AI are gaining ground amid a string of scandals over undisclosed AI use.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Generated Film Heads to Theaters in December With an Oscar Bid",
+   "url": "https://colombiaone.com/2026/10/09/ai-generated-film-oscar-bid/",
+   "outlet": "ColombiaOne",
+   "published": "2026-10-10",
+   "summary": "An AI-generated feature, *Gods Don't Give Gifts*, from Fable studio and YouTuber Zack London (\"Gossip Goblin\"), will hit U.S. theaters Dec. 4 with its creators aiming for a best-animated-feature Oscar nomination. The R-rated anthology, billed as the first fully AI-generated feature to earn one, arrives months after the Academy tightened its rules to require \"demonstrably\" human acting and \"human-authored\" writing for eligibility."
+  },
+  {
+   "headline": "'Human-authored' book labels gain ground amid AI scandals",
+   "url": "https://timesofmalta.com/article/humanauthored-book-labels-gain-ground-amid-ai-scandals.1135391",
+   "outlet": "Times of Malta",
+   "published": "2026-10-10",
+   "summary": "Initiatives to label books as written by humans rather than AI are gaining ground amid a string of scandals over undisclosed AI use.",
+   "headline_only": true
+  },
+  {
+   "headline": "Human-authored book labels gain ground amid AI scandals",
+   "url": "https://www.magzter.com/stories/newspaper/Gulf-Today/HUMANAUTHORED-BOOK-LABELS-GAIN-GROUND-AMID-AI-SCANDALS",
+   "outlet": "Gulf Today",
+   "published": "2026-10-10",
+   "summary": "Initiatives to label books as written by humans rather than AI are gaining ground amid a string of scandals over undisclosed AI use.",
+   "headline_only": true
+  }
+ ]
+}

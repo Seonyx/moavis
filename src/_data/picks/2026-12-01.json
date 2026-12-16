@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-01",
+ "picks": [
+  {
+   "headline": "Study Finds AI-Written Praise Seems Less Genuine",
+   "url": "https://wisevoter.com/world/us/mi/2026/11/30/ai-written-praise-seen-less-genuine",
+   "outlet": "Wisevoter",
+   "published": "2026-12-01",
+   "summary": "A University of Michigan study finds people view AI-generated positive messages as less genuine than human-written ones, while negative messages read as just as authentic. Disclosing AI use weakened perceptions that a sender felt grateful, satisfied or friendly, but did little to change how disappointment or hostility was read."
+  },
+  {
+   "headline": "Claude Fable 5.2 identified 55% of ICML reviews",
+   "url": "https://www.neoteo.com/en/claude-fable-52-identified-55-of-icml-reviews",
+   "outlet": "NeoTeo",
+   "published": "2026-11-30",
+   "summary": "A preprint reports that Claude Fable 5.2 identified the authors of 55% of 15,000 anonymous ICML 2020 reviews using a single-text, zero-shot prompt with no web access or tools. Coauthor Mohit Iyyer said the finding adds to existing problems with peer review."
+  },
+  {
+   "headline": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+   "url": "https://www.tradingview.com/news/gurufocus:ed2dfd9e0094b:0-microsoft-backed-openai-challenges-india-s-ai-copyright-ruling/",
+   "outlet": "TradingView",
+   "published": "2026-11-30",
+   "summary": "OpenAI has petitioned an Indian court to declare that the country's copyright law does not apply to AI training performed on computers outside India. The appeal, reportedly planned for Dec. 5, could expose multinational AI developers to copyright lawsuits from Indian publishers."
+  },
+  {
+   "headline": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+   "url": "https://tribune.com.pk/story/2643178/openai-asks-indian-court-to-rule-copyright-law-cannot-cover-overseas-ai-training?amp=1",
+   "outlet": "The Express Tribune",
+   "published": "2026-11-30",
+   "summary": "OpenAI has asked the Delhi High Court to rule that India's copyright law cannot cover AI training done on servers abroad, challenging part of a July ruling in a lawsuit brought by news agency ANI. The appeal, due December 5, tests whether publishers can sue where chatbots are used or only where the models are built and trained."
+  },
+  {
+   "headline": "A Viral Post Compares the Lawsuits Over Music Downloads with Today's AI Copyright Battles",
+   "url": "https://thoughtcatalog.com/jeremy-london/2026/11/a-viral-post-compares-the-lawsuits-over-music-downloads-with-todays-ai-copyright-battles/",
+   "outlet": "Thought Catalog",
+   "published": "2026-11-30",
+   "summary": "A viral Bluesky post compares the RIAA's 2000s lawsuits against individual music downloaders with today's AI copyright battles. The piece notes authors suing OpenAI allege it obtained over 4 million books through the piracy site LibGen, while Anthropic's separate books dispute produced a $1.5 billion settlement."
+  },
+  {
+   "headline": "OpenAI Appeals India Copyright Reach, 2 Years Into ANI Case",
+   "url": "https://fourweekmba.com/ai-openai-appeals-india-copyright-reach-2-years-into-ani-case/",
+   "outlet": "FourWeekMBA",
+   "published": "2026-11-30",
+   "summary": "OpenAI has appealed the reach of India's copyright law two years into its case against news agency ANI, asking the Delhi High Court to rule that training on overseas servers falls outside Indian copyright law.",
+   "headline_only": true
+  },
+  {
+   "headline": "From Judicial Adaptation to Statutory Frameworks: AI Copyright Regulation in Russia and Kazakhstan",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/from-judicial-adaptation-to-statutory-frameworks-ai-copyright-regulation-in-russia-and-kazakhstan/",
+   "outlet": "Kluwer Copyright Blog",
+   "published": "2026-11-30",
+   "summary": "A Kluwer Copyright Blog post surveys AI copyright regulation in Russia and Kazakhstan. Russian courts have treated AI as a tool rather than an author under existing civil-law principles, before Federal Law No. 243-FZ focused on foundational models, while Kazakhstan's 2025 AI law introduced direct copyright rules."
+  },
+  {
+   "headline": "OpenAI challenges Indian copyright law's reach over AI training done abroad",
+   "url": "https://www.business-standard.com/amp/technology/tech-news/openai-challenges-indian-copyright-law-s-reach-over-ai-training-done-abroad-126113000557_1.html",
+   "outlet": "Business Standard",
+   "published": "2026-11-30",
+   "summary": "In a Delhi High Court filing, OpenAI argues Indian copyright law cannot cover AI training on overseas servers, challenging part of a July ruling in ANI's copyright case. The appeal, due December 5, turns on whether publishers can sue where chatbots are used or only where models are trained."
+  },
+  {
+   "headline": "A Viral Post Compares the Lawsuits Over Music Downloads with Today's AI Copyright Battles",
+   "url": "https://www.newsbreak.com/thought-catalog-336974102/5037840385411-a-viral-post-compares-the-lawsuits-over-music-downloads-with-today-s-ai-copyright-battles",
+   "outlet": "NewsBreak",
+   "published": "2026-11-30",
+   "summary": "A viral Bluesky post by Eric Ravenscraft compares the RIAA's music-download lawsuits with today's AI copyright disputes. The syndicated Thought Catalog piece recounts the authors' suit alleging OpenAI obtained over 4 million books via LibGen, and Anthropic's $1.5 billion settlement over books."
+  },
+  {
+   "headline": "Frost & Sullivan Released the White Paper \"Review Is the New Bottleneck\"",
+   "url": "https://www.openpr.com/news/4703912/frost-sullivan-released-the-white-paper-review-is-the-new",
+   "outlet": "openPR",
+   "published": "2026-12-01",
+   "summary": "Frost & Sullivan's new white paper argues that, as generative AI speeds up drafting of clinical study reports, review has become the bottleneck — already accounting for roughly 60% of CSR preparation time. It follows how AI helps draft and review regulatory documents and what stays with the writer."
+  },
+  {
+   "headline": "7 Questions to Ask Before Submitting an AI-Assisted Grant Proposal",
+   "url": "https://www.fundsforngos.org/how-to-write-a-proposal/7-questions-to-ask-before-submitting-an-ai-assisted-grant-proposal/",
+   "outlet": "fundsforNGOs",
+   "published": "2026-11-30",
+   "summary": "A guide laying out seven questions grant applicants should ask before submitting an AI-assisted proposal.",
+   "headline_only": true
+  },
+  {
+   "headline": "Medium Launches 'TK': An AI-Integrated Writing App That Embraces the Machine-Human Collaboration",
+   "url": "https://vocal.media/01/medium-launches-tk-an-ai-integrated-writing-app-that-embraces-the-machine-human-collaboration",
+   "outlet": "Vocal Media",
+   "published": "2026-11-30",
+   "summary": "Medium has launched TK, an AI-integrated writing app that embeds an assistant directly in the text editor for generating ideas, fact-checking, and refining prose via an \"@TK\" prompt. Named after the publishing placeholder \"to come,\" TK offers editorial feedback, headline optimization, and transparency features that let authors disclose how AI was used."
+  },
+  {
+   "headline": "'Slopaganda' has been named the Oxford University Press word or phrase of the year",
+   "url": "https://www.instagram.com/reel/DgYezzdBnPi/",
+   "outlet": "Instagram",
+   "published": "2026-11-30",
+   "summary": "\"Slopaganda\" has been named the Oxford University Press word or phrase of the year, a portmanteau of \"slop\" and \"propaganda\" tied to AI-generated content.",
+   "headline_only": true
+  },
+  {
+   "headline": "Watermarking AI-generated text is getting easier",
+   "url": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
+   "outlet": "The Economist",
+   "published": "2026-11-30",
+   "summary": "The Economist reports that watermarking AI-generated text is getting easier.",
+   "headline_only": true
+  },
+  {
+   "headline": "Margaret Atwood Used AI to Make Herself a Tolkien Wizard, Then Conceded Her Critics Had a Point",
+   "url": "https://thoughtcatalog.com/jeremy-london/2026/11/margaret-atwood-used-ai-to-make-herself-a-tolkien-wizard-then-conceded-her-critics-had-a-point/",
+   "outlet": "Thought Catalog",
+   "published": "2026-11-30",
+   "summary": "Margaret Atwood used an AI portrait of herself as a Tolkien wizard to illustrate an essay, then conceded critics had a point about AI-generated fakes and environmental costs. The Handmaid's Tale author said she'd enable Substack's setting to block AI training on her work, while defending some uses of the technology."
+  }
+ ]
+}

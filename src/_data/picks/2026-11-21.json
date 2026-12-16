@@ -1,0 +1,118 @@
+{
+ "date": "2026-11-21",
+ "picks": [
+  {
+   "headline": "AI Now Writes Half of New English Articles",
+   "url": "https://wisevoter.com/world/2026/11/20/ai-writes-half-new-english-articles",
+   "outlet": "Wisevoter",
+   "published": "2026-11-20",
+   "summary": "A Graphite study of 55,400 articles from Common Crawl found AI authored 49.9% of new English-language articles in Q1 2026, up from roughly 36% a year after ChatGPT's launch. AI-generated content also accounts for 14% of top Google pages and 18% of citations surfaced by AI assistants."
+  },
+  {
+   "headline": "Who owns AI-generated work? Copyright rules in the US, UK and EU",
+   "url": "https://ceoeconomy.com/article/who-owns-ai-generated-work-copyright-us-uk-eu",
+   "outlet": "CEO Economy",
+   "published": "2026-11-20",
+   "summary": "Work created entirely by AI generally cannot be copyrighted in the US, and the UK and EU are moving toward the same position. The Supreme Court declined to review Thaler v. Perlmutter in March 2026, leaving the human-authorship requirement in place, and the open question is now how much human input is enough."
+  },
+  {
+   "headline": "Caine Prize clears Zimbabwean writer Kundizeza of AI claim",
+   "url": "https://aiweekly.co/alerts/caine-prize-clears-zimbabwean-writer-kundizeza-of-ai-claim",
+   "outlet": "AI Weekly",
+   "published": "2026-11-20",
+   "summary": "The Caine Prize's internal review concluded that Simbarashe Kundizeza's winning story \"The Blue Fighter\" was human-written, rejecting a Pangram tool's classification of it as AI-generated. Kundizeza keeps the £10,000 award, and the prize will now require AI declarations from publishers and shortlisted writers."
+  },
+  {
+   "headline": "Wizards of the Coast shares AI copyright settlement money with D&D's authors",
+   "url": "https://www.wargamer.com/dnd/anthropic-settlement",
+   "outlet": "Wargamer",
+   "published": "2026-11-20",
+   "summary": "Wizards of the Coast says it will pass its entire share of the Bartz v. Anthropic settlement on to the authors of its Dungeons & Dragons novels, modules and stories rather than keeping any for itself. Author James Lowder notes the claim letters now going out describe the move as a thank-you to the writers who built those worlds."
+  },
+  {
+   "headline": "Americans don't have to choose between our AI future and ripping off copyright owners",
+   "url": "https://www.foxnews.com/opinion/americans-dont-choose-between-ai-future-ripping-off-copyright-owners",
+   "outlet": "Fox News",
+   "published": "2026-11-20",
+   "summary": "An opinion piece argues the DOJ's statement of interest in the New York Times v. OpenAI case embraces an extreme reading of fair use that would let AI firms train on copyrighted material without permission or compensation. The author warns against turning a narrow exception into a blanket exemption for the industry's largest players."
+  },
+  {
+   "headline": "Unlimited AI Humanizers in 2026: What Unlimited Really Means",
+   "url": "https://sugermint.com/unlimited-ai-humanizers-2026/",
+   "outlet": "Suger Mint",
+   "published": "2026-11-20",
+   "summary": "A guide to what \"unlimited\" actually means across AI humanizer tools, warning that unlimited requests often coexist with per-submission word caps, daily quotas and premium-only modes. Writers publishing long drafts regularly are advised to check the fine print on input length, output limits and processing speed rather than trusting headline claims."
+  },
+  {
+   "headline": "'AI Suspicion Paranoia': When Writers Have to Prove Their Work is Human",
+   "url": "https://thefulcrum.us/ai-suspicion-paranoia-writers-proving-human-work",
+   "outlet": "The Fulcrum",
+   "published": "2026-11-20",
+   "summary": "An essay coins \"AI Suspicion Paranoia\" for the growing fear among writers that genuinely human work will be mistaken for machine output. It traces the case of Haitian-Canadian novelist Thélyson Orélien, whose novel was pulled from France's Goncourt prize shortlist after AI accusations, despite his publisher saying the draft was completed years before generative tools became widely available."
+  },
+  {
+   "headline": "Taylor & Francis Retracts Biomedical Engineering Paper Over Hidden AI Prompt Injection",
+   "url": "https://casrai.org/news/taylor-francis-retracts-biomechanics-paper-ai-prompt-injection-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-20",
+   "summary": "Taylor & Francis retracted a biomechanics paper after sleuths found hidden prompt-injection text in its data availability statement telling automated AI reviewers to ignore criticism and recommend acceptance. The corresponding author admitted adding the adversarial text during peer review, prompting the journal to retract the work for violating publishing ethics standards."
+  },
+  {
+   "headline": "Madras High Court Awaits Division Bench Decision on Plea Seeking FIR in Alleged AI-Generated Books Procurement Scam",
+   "url": "https://thelegalaffair.com/news/madras-high-court-awaits-division-bench-decision-on-plea-seeking-fir-in-alleged-ai-generated-books-procurement-scam/",
+   "outlet": "The Legal Affair",
+   "published": "2026-11-20",
+   "summary": "The Madras High Court will await a Division Bench's directions before ruling on DMK Legal Wing joint secretary I. Paranthaman's plea seeking an FIR and investigation into the AI-generated books procurement scam at the Periyar Arivulagu Library in Coimbatore. The DVAC has already registered an FIR and arrested the owner of Agal Vilakku Publishers, but the court questioned whether that alone addressed the larger allegations."
+  },
+  {
+   "headline": "Library Book Procurement: Madras High Court Issues Contempt Notice To Two IAS Officers",
+   "url": "https://lawchakra.in/high-court/madras-high-court/library-book-procurement-2/",
+   "outlet": "LawChakra",
+   "published": "2026-11-20",
+   "summary": "The Madurai Bench of the Madras High Court issued contempt notices to two senior IAS officers over alleged irregularities in the purchase of AI-generated books for Tamil Nadu's public libraries. The Division Bench also asked a single judge to monitor the DVAC's investigation, while the state said a comprehensive book-procurement policy would be finalised within eight weeks."
+  },
+  {
+   "headline": "Tamil Nadu Publisher Arrested Over AI-Generated Books Supplied To Public Libraries",
+   "url": "https://www.newsmobile.in/fraud-and-scam/tamil-nadu-publisher-arrested-over-ai-generated-books-supplied-to-public-libraries/",
+   "outlet": "NewsMobile",
+   "published": "2026-11-20",
+   "summary": "Tamil Nadu's anti-corruption agency has arrested a Chennai publisher accused of supplying public libraries with books that carried fictitious author names and AI-generated content.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Publisher Arrested Over AI-Generated Books With Fake Authors Supplied to Public Libraries",
+   "url": "https://theobserverpost.com/tamil-nadu-publisher-arrested-over-ai-generated-books-with-fake-authors-supplied-to-public-libraries-in-rs-1-74-crore-procurement/",
+   "outlet": "The Observer Post",
+   "published": "2026-11-20",
+   "summary": "DVAC arrested R Mohan, proprietor of Agal Vilakku and Phoenix Publications, over a roughly Rs 1.74 crore procurement in which books allegedly carried fictitious author names and AI-generated content. He sent lists of 2,339 titles, purchase orders were issued for 1,857 books for the Periyar Arivulagam library in Coimbatore, and investigators seized hard disks and payment records."
+  },
+  {
+   "headline": "AI copyright carve-out would be a massive own goal for Australia",
+   "url": "https://thepoint.com.au/explainers/261121-ai-copyright-carve-out-would-be-a-massive-own-goal-for-australia",
+   "outlet": "The Point",
+   "published": "2026-11-20",
+   "summary": "An explainer argues Labor's proposed AI copyright carve-out would be an \"own goal\" for Australia, citing the APRA-led \"Not theirs to take\" campaign backed by the Australian Society of Authors and other creative groups. It draws on ex-ACCC boss Rod Sims's warning that the proposals could turn Australia into a copyright \"tax haven\" for large AI companies."
+  },
+  {
+   "headline": "AI Copyright Rulings Put Data Governance on the Institutional Agenda",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-copyright-rulings-put-data-governance-on-the-institutional-agenda/",
+   "outlet": "PYMNTS.com",
+   "published": "2026-11-20",
+   "summary": "Recent rulings in *Thomson Reuters v. ROSS*, *Bartz v. Anthropic*, *Kadrey v. Meta* and *Doe v. GitHub* show that institutions feeding licensed articles and books into AI systems must treat copyright as a routine governance question, not just a publishing concern. Attorneys advising on the cases argue universities, employers and agencies should review data provenance, licensing and what a vendor does with uploaded material before deploying AI tools."
+  },
+  {
+   "headline": "When AI writes and when it merely edits: Who owns the words?",
+   "url": "https://www.thedailystar.net/campus/news/when-ai-writes-and-when-it-merely-edits-who-owns-the-words-4329501",
+   "outlet": "The Daily Star",
+   "published": "2026-11-21",
+   "summary": "Academic journals increasingly treat \"written by AI\" and \"linguistically edited by AI\" as if they meant the same thing, but the distinction matters because disclosure is not verification. The author argues publishers must lean on rigorous peer review rather than polished prose alone, since genuine intellectual contribution — not language quality — is what ultimately validates a manuscript."
+  },
+  {
+   "headline": "FlipHTML5's AI Pamphlet Maker Turns Rough Notes Into Ready-to-Share Pages",
+   "url": "https://www.webwire.com/ViewPressRel.asp?SESSIONID=&aId=364215",
+   "outlet": "WebWire",
+   "published": "2026-11-21",
+   "summary": "FlipHTML5 has launched an AI pamphlet maker that turns rough notes or an existing document into an interactive, page-flipping digital pamphlet. The tool can build a structured outline, rewrite or condense text, translate selected passages into up to 30 languages, and generate supporting images — pitched at schools, nonprofits and museums producing promotional material."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-25",
+ "picks": [
+  {
+   "headline": "Marker words suggest sharp rise in AI-assisted biomedical writing after ChatGPT",
+   "url": "https://phys.org/news/2026-08-marker-words-sharp-ai-biomedical.html",
+   "outlet": "Phys.org",
+   "published": "2026-08-24",
+   "summary": "A preprint tracking 379 \"marker words\" that AI tools overuse found that by 2025, 77% of biomedical papers showed signs of AI-assisted writing — up from 19% in 2023 and 52% in 2024. AI use was heaviest in discussion sections and in papers led by non-native-English-speaking countries, which the authors frame as a language-barrier equaliser as much as a quality concern."
+  },
+  {
+   "headline": "The New York Times is testing AI summaries on readers",
+   "url": "https://thenextweb.com/news/new-york-times-ai-summaries-search-guild",
+   "outlet": "TNW",
+   "published": "2026-08-24",
+   "summary": "The Times has quietly rolled out AI-generated search summaries drawn only from its own reporting — its first machine-written text to reach readers without passing through a journalist. The Times Guild is fighting it, arguing the paper is violating its own AI standards and pushing for a 22.5% staff payment pool on AI licensing deals."
+  },
+  {
+   "headline": "Twitch and Amazon face legal action over using livestreams to train AI",
+   "url": "https://www.aol.com/articles/twitch-amazon-face-legal-action-130949000.html",
+   "outlet": "AOL",
+   "published": "2026-08-24",
+   "summary": "A class action filed by a Connecticut streamer accuses Amazon of using Twitch broadcasters' content to train its AI models without consent or compensation. The opt-out toggle Amazon offers only covers individual streams, leaving creators exposed whenever they appear in someone else's broadcast."
+  },
+  {
+   "headline": "Signs of AI Authorship in Federal Appellate Opinions",
+   "url": "https://reason.com/volokh/2026/08/24/signs-of-ai-authorship-in-federal-appellate-opinions/",
+   "outlet": "Reason (Volokh Conspiracy)",
+   "published": "2026-08-24",
+   "summary": "A lawyer ran all ~2,250 published federal appellate opinions from 2026 through the Pangram AI-detection tool and found more than 50 with signs of AI-authored prose — versus zero in a January 2022 baseline. He argues the real risk isn't AI drafting itself but the quiet erosion of the discipline that writing forces on judgment."
+  },
+  {
+   "headline": "A book about what AI still can't do comes from inside an agency that uses automation every day",
+   "url": "https://www.bizcommunity.com/article/a-book-about-what-ai-still-cant-do-comes-from-inside-an-agency-that-uses-automation-every-day-301458a",
+   "outlet": "Bizcommunity",
+   "published": "2026-08-24",
+   "summary": "Kara Fox, chief of staff at an ecommerce agency that uses automation daily, has published *Human Still Wins*, arguing trust, judgement, taste and courage become more valuable as AI makes competence cheap. The book carries the Authors Guild's Human Authored certification — a quiet counterpoint to the agency's own automation-heavy work."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "date": "2026-10-08",
+ "picks": [
+  {
+   "headline": "OpenAI Selects Martin Vechev for AI Text Watermarking Research",
+   "url": "https://www.bta.bg/en/news/1219358-openai-selects-martin-vechev-for-ai-text-watermarking-research",
+   "outlet": "BTA",
+   "published": "2026-10-07",
+   "summary": "OpenAI has tapped INSAIT founder Martin Vechev, alongside a select group of researchers, to study and refine its new invisible text watermarking, which embeds a statistical signal during generation for a dedicated detector to read rather than inferring authorship from style. Access is limited to chosen researchers as EU transparency rules push machine-readable marking of AI content."
+  },
+  {
+   "headline": "Draft Copyright Bill Adds Provisions on AI Authorship",
+   "url": "https://rri.co.id/voice-of-indonesia/national/2793148/draft-copyright-bill-adds-provisions-on-ai-authorship",
+   "outlet": "rri.co.id",
+   "published": "2026-10-07",
+   "summary": "Indonesia's parliament has formed a working committee to deliberate amendments to its copyright law, explicitly adding provisions covering works created with the assistance of, or entirely by, AI systems. The bill aims to clarify the legal status of AI-assisted and AI-generated works alongside royalty management and digital-platform obligations."
+  },
+  {
+   "headline": "Authorship responsibilities of scientists who use AI research agents",
+   "url": "https://www.frontiersin.org/articles/10.3389/fgene.2026.1954843",
+   "outlet": "Frontiers",
+   "published": "2026-10-07",
+   "summary": "A Frontiers paper argues that AI research agents (AIRAs) cannot qualify for authorship because they cannot be held morally responsible for their contributions, rejecting the label \"scientist\" for such tools. Human scientists using AIRAs carry three responsibilities: careful oversight, accurate disclosure of the AI's contribution, and accountability to the scientific community and public."
+  },
+  {
+   "headline": "Opening of the 2026 Frankfurt Book Fair: Czech culture minister booed, solidarity with Ukraine and AI copyright concerns",
+   "url": "https://chytomo.com/en/opening-of-the-2026-frankfurt-book-fair-czech-culture-minister-booed-solidarity-with-ukraine-and-ai-copyright-concerns/",
+   "outlet": "Chytomo",
+   "published": "2026-10-07",
+   "summary": "Frankfurt Book Fair 2026 opened with Czechia as guest of honor amid protests over the Czech culture minister and funding cuts to cultural programs. Speakers also raised AI copyright concerns as the fair turned its attention to the impact of artificial intelligence on publishing."
+  },
+  {
+   "headline": "Your Next Great Read Might Be Certified 'Organic'",
+   "url": "https://www.wired.com/story/organic-literature-books-by-people-stamp-ai/",
+   "outlet": "WIRED",
+   "published": "2026-10-07",
+   "summary": "WIRED profiles Books by People, a British startup that has won UK Intellectual Property Office approval to distribute a \"human-authored\" thumbprint mark for book covers. Its certification pairs an authorship declaration with proprietary software screening and manual review of drafts and research materials for \"indicators of humanity,\" with five publishers signed up so far."
+  },
+  {
+   "headline": "Pangram CEO says 'no bias' in its AI-detection tool, as adoption rises",
+   "url": "https://www.thebookseller.com/news/pangram-ceo-says-no-bias-in-its-ai-detection-tool-as-adoption-rises",
+   "outlet": "The Bookseller",
+   "published": "2026-10-07",
+   "summary": "Pangram's CEO says its AI-detection tool carries no bias, as adoption of the tool rises among publishers.",
+   "headline_only": true
+  },
+  {
+   "headline": "Intellectual Property Office registers UK's first 'human-authored' certification mark",
+   "url": "https://www.thebookseller.com/news/intellectual-property-office-registers-uks-first-human-authored-certification-mark",
+   "outlet": "The Bookseller",
+   "published": "2026-10-07",
+   "summary": "The UK Intellectual Property Office has registered Books By People's \"human-authored\" certification mark, the first of its kind in the country.",
+   "headline_only": true
+  },
+  {
+   "headline": "Survey: Germans do not want AI-generated books, AI translations are okay",
+   "url": "https://www.heise.de/en/news/Survey-Germans-do-not-want-AI-generated-books-AI-translations-are-okay-11479496.html",
+   "outlet": "heise online",
+   "published": "2026-10-07",
+   "summary": "A Bitkom survey of 1,006 Germans found 79% support AI-assisted book translation, but only 29% would read a book written entirely by AI, and 72% want a labeling requirement. Younger respondents are more open to AI-assisted writing than older ones, who more strongly favor transparency."
+  },
+  {
+   "headline": "Publishers Launch 'Organic Literature' Stamps to Fight AI Slop",
+   "url": "https://www.techbuzz.ai/articles/publishers-launch-organic-literature-stamps-to-fight-ai-slop",
+   "outlet": "The Tech Buzz",
+   "published": "2026-10-07",
+   "summary": "Publishers are rolling out \"organic literature\" certification stamps that flag human-authored books amid a flood of AI-generated titles, a movement The Tech Buzz credits to the Books by People mark first reported by WIRED. The stamps work like food labeling, requiring verification of author identity and human writing processes."
+  },
+  {
+   "headline": "You can now \"talk\" to characters in Audible",
+   "url": "https://janefriedman.com/you-can-now-talk-to-characters-in-audible/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-07",
+   "summary": "Audible is introducing a feature that lets US and UK readers have an interactive, conversational experience with a character outside a book's narrative, starting with Audible Original titles."
+  },
+  {
+   "headline": "Agent compares using AI detection to using spellcheck",
+   "url": "https://janefriedman.com/agent-compares-using-ai-detection-to-using-spellcheck/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-07",
+   "summary": "Reporting from the AI panel at the Association of American Literary Agents' People of Publishing conference, Jane Friedman relays an agent's comparison of using AI detection to using spellcheck."
+  }
+ ]
+}

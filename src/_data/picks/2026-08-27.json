@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-27",
+ "picks": [
+  {
+   "headline": "AI-written content floods the web, raising the value of proprietary brand assets",
+   "url": "https://www.emarketer.com/content/ai-written-content-floods-web-raising-value-of-proprietary-brand-assets",
+   "outlet": "eMarketer",
+   "published": "2026-08-26",
+   "summary": "eMarketer digs into Pew's finding that 35% of post-ChatGPT webpages carry AI-authorship signals and argues the real consequence is economic: as AI makes scale cheap, uniqueness becomes the scarce asset. They note Gen Z is especially wary — 74% hold a negative view of brand content made with AI — and advise brands to lean on proprietary assets, real customer voices, and original research to stand out."
+  },
+  {
+   "headline": "Andrea Bartz Returns to Ballantine for AI-Inspired Thriller",
+   "url": "https://www.publishersweekly.com/pw/newsbrief/index.html?record=5999",
+   "outlet": "Publishers Weekly",
+   "published": "2026-08-26",
+   "summary": "Andrea Bartz, lead plaintiff in the landmark *Bartz v. Anthropic* AI copyright suit, has sold a speculative thriller to Ballantine. *Delete Your Account* follows a struggling writer who asks an AI chatbot to write a novel in the vein of her favourite blockbuster thriller, only to land inside that very book with 24 hours to escape. Publication is planned for summer 2027."
+  },
+  {
+   "headline": "Artists risk being short-changed by Australia's AI copyright law",
+   "url": "https://www.crikey.com.au/2026/08/26/artists-ai-use-australia-copyright-law-anthropic-data-centres/",
+   "outlet": "Crikey",
+   "published": "2026-08-26",
+   "summary": "Crikey reports that Australia's emerging ban on AI firms training on local creative work without consent has become tangled with a much larger prize: Anthropic reportedly wants to make Australia its \"second home,\" with roughly US$15 billion in data-centre investment contingent on copyright \"clarity.\" The fear is that artists end up with neither compensation nor control over their work."
+  },
+  {
+   "headline": "FTC asked to investigate destruction of books",
+   "url": "https://janefriedman.com/ftc-asked-to-investigate-destruction-of-books/",
+   "outlet": "Jane Friedman",
+   "published": "2026-08-26",
+   "summary": "More than a dozen groups have asked the US Federal Trade Commission to investigate the scanning and destruction of physical books for AI training. The request follows the AirTag investigation that traced Amazon-ordered rare books to an AI-training facility where their spines were removed and pages scanned."
+  },
+  {
+   "headline": "Top WSJ Editor Approves AI-Assisted Writing, Says AI is a \"Fact of Modern Life\"",
+   "url": "https://futurism.com/artificial-intelligence/wsj-ai-writing-fact-of-life",
+   "outlet": "Futurism",
+   "published": "2026-08-26",
+   "summary": "Futurism reports that WSJ opinion editor Paul Gigot is greenlighting AI use by contributors without disclosure, calling AI \"a fact of modern life\" after Stanley Druckenmiller confirmed AI helped draft his op-ed. The stance contrasts with the FT's recent correction over undisclosed AI use and the New York Times's restrictive freelancer rules, and is being read as a precedent-setting line in the sand for news media."
+  }
+ ]
+}

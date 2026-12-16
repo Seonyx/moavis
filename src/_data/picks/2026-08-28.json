@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-28",
+ "picks": [
+  {
+   "headline": "A Turning Point in AI Writing",
+   "url": "https://www.theatlantic.com/technology/2026/08/wall-street-journal-ai-op-ed/688433/",
+   "outlet": "The Atlantic",
+   "published": "2026-08-27",
+   "summary": "Stanley Druckenmiller's WSJ op-ed was flagged as fully AI-generated, and this time he owned it — \"I'm not embarrassed\" — while editorial-page editor Paul Gigot defended the practice and waved off disclosure. The Atlantic argues the Journal's leap from denial to \"so what?\" skips past transparency, and that publishing AI prose under a human byline without telling readers erodes trust more than it builds it."
+  },
+  {
+   "headline": "Google Launches AI Tool to Add Interactivity to E-books",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101136-google-launches-expert-intelligence-adding-interactivity-to-e-books.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-08-27",
+   "summary": "Google introduced Expert Intelligence, letting readers ask questions, take quizzes, and generate infographics about e-books bought on Google Play — with answers grounded in the book itself rather than the model's training data. Launching with 100,000+ nonfiction titles from PRH, Macmillan, Bloomsbury and others, it drew rare praise from the Authors Guild and PRH for building copyright protections into the experience."
+  },
+  {
+   "headline": "Cocomelon's Studio Tells Its Artists to Start Experimenting With AI",
+   "url": "https://www.404media.co/cocomelons-studio-tells-its-artists-to-start-experimenting-with-ai/",
+   "outlet": "404 Media",
+   "published": "2026-08-27",
+   "summary": "Moonbug Entertainment's internal \"Studio AI Bible\" tells animators to use AI for ideation, storyboards and utility tasks, but bars \"prompt to product\" and requires human authorship of core characters, plots and song lyrics to protect copyright. The company says AI isn't in episodes yet, but the guidelines show how a major children's studio is quietly normalizing it behind guardrails."
+  },
+  {
+   "headline": "AI slop: Do you know who wrote that book?",
+   "url": "https://baptistnews.com/article/ai-slop-do-you-know-who-wrote-that-book/",
+   "outlet": "Baptist News Global",
+   "published": "2026-08-27",
+   "summary": "Josh Olds traces the arc from the junk Kindle Unlimited scam novels of 2023 to today's AI books that crack bestseller lists, arguing the flood of AI-generated titles dilutes the market and crowds out human authors. He invokes Orwell's \"novel-writing machines\" and warns that obvious slop has given way to polished deception aimed squarely at readers."
+  },
+  {
+   "headline": "New York Politicians Are Using AI to Write Their Op-Eds",
+   "url": "https://nysfocus.com/2026/08/27/new-york-politicians-ai-opeds",
+   "outlet": "New York Focus",
+   "published": "2026-08-27",
+   "summary": "New York Focus ran 28 politicians' op-eds through Pangram and found more than half contained some AI-generated text, though it only names those who acknowledged using AI — including the governor's running mate and Albany's mayor. The outlet stopped short of naming every flagged author, citing detectors' limits."
+  }
+ ]
+}

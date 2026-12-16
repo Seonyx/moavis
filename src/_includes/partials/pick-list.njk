@@ -1,0 +1,9 @@
+<p class="picks-note">News about AI, writing and publishing, gathered each morning for Mo's newsletter. Stories are chosen and summarised by AI; each headline links to the original article.</p>
+
+{% for pick in day.picks %}
+<article class="pick">
+    <h3 class="pick-title"><a href="{{ pick.url }}" target="_blank" rel="noopener noreferrer">{{ pick.headline }}</a></h3>
+    <p class="pick-meta">{{ pick.outlet }}{% if pick.publishedObj %} &middot; <time datetime="{{ pick.published }}">{{ pick.publishedObj | readableDate }}</time>{% endif %}</p>
+    <p class="pick-summary">{{ pick.summaryHtml | safe }}{% if pick.headline_only %} <span class="pick-caveat">(Summary based on the headline only.)</span>{% endif %}</p>
+</article>
+{% endfor %}

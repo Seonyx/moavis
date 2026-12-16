@@ -1,0 +1,33 @@
+{
+ "date": "2026-09-07",
+ "picks": [
+  {
+   "headline": "Authors push back as publishers and agents make claims on Anthropic settlement",
+   "url": "https://techcrunch.com/2026/09/06/authors-push-back-as-publishers-and-agents-seek-share-of-anthropic-settlement/",
+   "outlet": "TechCrunch",
+   "published": "2026-09-06",
+   "summary": "Authors expecting their share of Anthropic's $1.5 billion copyright settlement say they're getting notices that someone else is claiming their money. Under the deal's terms, in-print books split 50/50 with the publisher while reverted or self-published works go entirely to the author — but writers like April Henry report HarperCollins claiming titles that reverted 17 years ago, and Victoria Strauss says literary agencies that aren't rightsholders are also seeking 15–25% cuts. Authors Guild CEO Mary Rasenberger attributes the pattern to bad record-keeping and a confusing process rather than deliberate grabbing, though Strauss suspects the errors are \"widespread and systemic.\""
+  },
+  {
+   "headline": "Authors say publishers want a cut of Anthropic's payout, the NYT reports",
+   "url": "https://thenextweb.com/news/anthropic-settlement-authors-publishers-payout-split",
+   "outlet": "The Next Web",
+   "published": "2026-09-06",
+   "summary": "A deeper look at the competing claims over Anthropic's settlement, which pays up to $3,000 for each of the roughly 482,000 pirated titles. Textbook authors fare worst — Mary Rasenberger says their contracts leave them as little as 10–15% — and the central question turns out to be who owned the rights when Anthropic downloaded the books in 2021–22, not who owns them now. Georgetown's Kristelia García frames it as publishing's \"streaming moment,\" where decades-old contracts say nothing about technologies nobody had imagined when they were signed."
+  },
+  {
+   "headline": "Is Pangram's AI text detection tool really reliable?",
+   "url": "https://www.vietnam.vn/en/cong-cu-pangram-phat-hien-van-ban-ai-co-thuc-su-dang-tin",
+   "outlet": "Vietnam.vn (Tuổi Trẻ)",
+   "published": "2026-09-06",
+   "summary": "A skeptical look at Pangram, the Brooklyn AI-detection startup that rose to prominence after flagging Mia Ballard's *Shy Girl* at 78% AI-generated, prompting Hachette to cancel publication. A Notre Dame study found Pangram 3.2 wrongly flags lightly AI-edited text 64–80% of the time, while missing text run through \"humanization\" tools in under 4% of cases. Critics including Jane Friedman and Sam Illingworth warn the tool is unreliable and may be biased — all three high-profile cases implicated authors of color, and non-native English writers face higher mislabeling risk."
+  },
+  {
+   "headline": "AI Copyright Fight Expands as Regional Newspapers Target OpenAI, Microsoft",
+   "url": "https://www.pymnts.com/cpi-posts/ai-copyright-fight-expands-as-regional-newspapers-target-openai-microsoft/",
+   "outlet": "PYMNTS",
+   "published": "2026-09-06",
+   "summary": "The Seattle Times and Long Island's Newsday filed suit against OpenAI and Microsoft, alleging their subscription-protected journalism was fed into ChatGPT, Copilot, and Bing without permission or payment. The publishers seek remedies beyond money — including destruction of copies and datasets or models containing their work — and Seattle Times CEO Alan Fisco framed it as defending a multi-million-dollar annual reporting investment. The case shows the copyright fight spreading from national outlets deeper into the regional news business."
+  }
+ ]
+}

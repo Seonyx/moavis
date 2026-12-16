@@ -1,0 +1,54 @@
+{
+ "date": "2026-09-19",
+ "picks": [
+  {
+   "headline": "AI raising questions about who writes the rules",
+   "url": "https://valdostadailytimes.com/2026/09/17/ai-raising-questions-about-who-writes-the-rules/",
+   "outlet": "Valdosta Daily Times",
+   "published": "2026-09-17",
+   "summary": "A Fulton County commissioner in Georgia ran colleagues' legislation through GPTZero and concluded four proposals — including two ethics-policy changes — were likely written by AI. The two commissioners behind the measures acknowledged using AI \"tools\" but insisted it didn't replace their judgment, and one is now planning a countywide AI-use policy."
+  },
+  {
+   "headline": "FTC opens investigation into AI book destruction in 2026?",
+   "url": "https://polymarket.com/event/ftc-opens-investigation-into-ai-book-destruction-in-2026",
+   "outlet": "Polymarket",
+   "published": "2026-09-17",
+   "summary": "A Polymarket prediction market is tracking whether the FTC will open an investigation into AI companies' \"hoard-and-destroy\" practice of buying, destructively scanning, and discarding print books for training data. Traders put the odds at 12%, after an August letter from 18 civil-society groups urged the FTC to act on the practice described in the Bartz v. Anthropic litigation."
+  },
+  {
+   "headline": "Nine in Ten Biomedical Papers Show Signs of AI-Assisted Writing",
+   "url": "https://www.the-scientist.com/nine-in-ten-biomedical-papers-show-signs-of-ai-assisted-writing-74987",
+   "outlet": "The Scientist",
+   "published": "2026-09-19",
+   "summary": "A preprint from Ghent University researchers found the share of biomedical papers in PubMed Central carrying LLM word-frequency signatures climbed from 52% in 2024 to nearly 90% by December 2025. Discussion sections were the most affected, at 78%, which worries researchers given LLMs' tendency to hallucinate data and citations."
+  },
+  {
+   "headline": "How I Spot AI Writing a Mile Away — by an Editor",
+   "url": "https://medium.com/write-a-catalyst/how-i-spot-ai-writing-a-mile-away-by-an-editor-31eb45c61fdc",
+   "outlet": "Medium (Write a Catalyst)",
+   "published": "2026-09-18",
+   "summary": "Editor Tim Smedley, sole editor of a publication with 45,000+ followers, recounts discovering that AI could produce fluent prose but not truth — finding 404 errors and fabricated quotes behind its citations. The piece is a first-person account of learning to spot AI writing."
+  },
+  {
+   "headline": "IPOPHL: AI-generated works need human contribution to qualify for copyright",
+   "url": "https://newsbytes.ph/2026/09/19/ipophl-ai-generated-works-need-human-contribution-to-qualify-for-copyright/",
+   "outlet": "Newsbytes.ph",
+   "published": "2026-09-19",
+   "summary": "The Intellectual Property Office of the Philippines has proposed guidelines allowing registration of AI-related works only to the extent they contain original expression attributable to a human author. The draft sorts works into AI-assisted, AI-enhanced, hybrid, and AI-generated categories, and makes clear that merely prompting an AI generator wouldn't confer copyright."
+  },
+  {
+   "headline": "Press Gazette launches AI content checker for editors",
+   "url": "https://itbrief.co.uk/story/press-gazette-launches-ai-content-checker-for-editors",
+   "outlet": "IT Brief UK",
+   "published": "2026-09-18",
+   "summary": "Press Gazette and Flip-Pay launched \"Made by Humans,\" a newsroom tool that flags AI-generated or manipulated text, images, video, and audio before publication, classifying material as AI Generated, AI Assisted, or Human Made. Aimed at editors facing the EU AI Act's Article 50 labeling rules, it grew out of Press Gazette's \"Reality Wars\" investigations that found 1,000+ articles citing fake AI-generated experts."
+  },
+  {
+   "headline": "May We Feed the King by Rebecca Perry",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/may-we-feed-the-king-by-rebecca-perry/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-18",
+   "summary": "A review of Rebecca Perry's Booker-longlisted novel, which pairs a first-person framing narrative about a woman staging tableaux in a historic building with an inset narrative about an unnamed, reluctant king. Reviewer Roseanna Pendlebury praises the book's playful embrace of ambiguity and its refusal to resolve into fixed meaning."
+  }
+ ]
+}
