@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-26",
+ "videos": [
+  {
+   "title": "What happens when an AI detector reads a book translated from French.",
+   "transcript": [
+    "Two young French converts in Utah kept journals for years. To turn them into an English memoir, they used ChatGPT and Google Translate.",
+    "Two podcasters ran the book through detection tools. Eighty-six percent AI, they said. The BYU store pulled it.",
+    "But part of that book really was machine-translated. Of course it scored high.",
+    "The real problem is simpler. The store that printed it says it never edits anything. Nobody checked the quotes.",
+    "The tool was fine. The missing step was an editor.",
+    "Follow for daily news on AI and writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-26-french-01720b3b.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-26-french-463e15ee.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}

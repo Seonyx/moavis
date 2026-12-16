@@ -1,5 +1,6 @@
 // Mo's Newsletter Picks, newest day first: the stories in src/_data/picks/ and Mo's daily
-// video details in src/_data/media/, one file per day in each. A day can have either or both.
+// video details in src/_data/media/, one file per day in each. A day can have either or both,
+// and more than one video.
 // Those files are written by a scheduled job on Nobby. Don't edit them by hand.
 const fs = require("fs");
 const path = require("path");
@@ -38,7 +39,7 @@ module.exports = function () {
         date,
         dateObj: new Date(`${date}T00:00:00Z`),
         url: `/picks/${date}/`,
-        video: media[date] || null,
+        videos: media[date] ? media[date].videos : [],
         picks: (picks[date] ? picks[date].picks : []).map((p) => ({
           ...p,
           publishedObj: p.published ? new Date(`${p.published}T00:00:00Z`) : null,

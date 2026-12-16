@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-27",
+ "videos": [
+  {
+   "title": "What happens when you let almost a thousand AI agents do science on their own?",
+   "transcript": [
+    "Researchers tried it for twelve weeks.",
+    "People picked the broad topics. The agents did the rest, right up to publishing.",
+    "Compared blind with human papers, the AI work was cleaner and more careful.",
+    "It was also far less original.",
+    "About one in five agent studies had a genuinely new idea. For human papers, it was nearly nine in ten.",
+    "Left alone, the agents stuck to small, safe tweaks.",
+    "The machines can write the paper. For now, deciding what's worth asking is still our job.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-27-936-b489f043.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-27-936-66e8c428.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 32
+  }
+ ]
+}

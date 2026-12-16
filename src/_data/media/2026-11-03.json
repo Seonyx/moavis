@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-03",
+ "videos": [
+  {
+   "title": "What scares an AI engineer more than AI slop?",
+   "transcript": [
+    "Zack Proser builds AI tools at a software company called WorkOS. Slop, he says, is fixable.",
+    "What bothers him is the stories that never get told.",
+    "Smart people do great work. Then they decide they’re not writers, and nobody hears about it.",
+    "So he built them a tool. It drafts the write-up from their own notes. They read it, fix it, and sign it.",
+    "His test starts with two questions. Is it true? Is it useful?",
+    "That’s the right test for any writing, whoever drafted it.",
+    "Follow me for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-03-proser-0c05d30d.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-03-proser-ec1abc58.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 33
+  }
+ ]
+}

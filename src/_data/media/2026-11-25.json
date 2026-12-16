@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-25",
+ "videos": [
+  {
+   "title": "Can a news outlet certify itself as human?",
+   "transcript": [
+    "Press Gazette, the British trade paper for journalists, says it is now independently verified as human-made.",
+    "The verifying is done by an AI detection tool called Made By Humans.",
+    "Press Gazette owns half of that tool. The other half belongs to the company that runs its paywall.",
+    "Why use a detector at all? Its editor says publishers can't rely only on human judgment.",
+    "So the badge for human work comes from software. And the software belongs to the outlet it certifies.",
+    "Read the journalism, and judge it on what it says.",
+    "Follow me for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-25-george-ff2cab20.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-25-george-f6c11233.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}

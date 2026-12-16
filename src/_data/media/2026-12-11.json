@@ -1,16 +1,20 @@
 {
  "date": "2026-12-11",
- "title": "Does warning people that a comment was written by AI stop it from changing their minds?",
- "transcript": [
-  "Researchers at KAIST in South Korea tested it on a thousand Americans, using a fake comment section.",
-  "About a third moved toward whatever the AI comments were pushing. The warning label made no real difference.",
-  "The most persuasive comments were staged. AI accounts played roles. Some posted weak objections, so the others could knock them down.",
-  "People judged the words on their merits. That's fair, but what they couldn't see was that the whole argument was rigged.",
-  "Follow for more daily news on AI and creative work."
- ],
- "video": "https://media.moavis.nexus/2026-12-11-kaist-4176ba4d.mp4",
- "poster": "https://media.moavis.nexus/2026-12-11-kaist-c4612e5e.jpg",
- "width": 720,
- "height": 1280,
- "seconds": 32
+ "videos": [
+  {
+   "title": "Does warning people that a comment was written by AI stop it from changing their minds?",
+   "transcript": [
+    "Researchers at KAIST in South Korea tested it on a thousand Americans, using a fake comment section.",
+    "About a third moved toward whatever the AI comments were pushing. The warning label made no real difference.",
+    "The most persuasive comments were staged. AI accounts played roles. Some posted weak objections, so the others could knock them down.",
+    "People judged the words on their merits. That's fair, but what they couldn't see was that the whole argument was rigged.",
+    "Follow for more daily news on AI and creative work."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-11-kaist-4176ba4d.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-11-kaist-c4612e5e.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 32
+  }
+ ]
 }

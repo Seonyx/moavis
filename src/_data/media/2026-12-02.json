@@ -1,22 +1,26 @@
 {
  "date": "2026-12-02",
- "title": "Can a computer program decide you didn't write your own work?",
- "transcript": [
-  "A New York Times opinion writer is finding out.",
-  "A detection tool called Pangram scored his latest essay as more than seventy percent AI.",
-  "He says he wrote it himself.",
-  "He says Times editors went over it several times.",
-  "The Times hasn't said a word.",
-  "Here's the problem.",
-  "You can't prove you didn't use AI.",
-  "And the people who read every draft are staying quiet.",
-  "So the score gets the last word.",
-  "Whether the essay is any good has dropped out of the conversation.",
-  "Follow for more daily AI writing news."
- ],
- "video": "https://media.moavis.nexus/2026-12-02-pangram-5db21ade.mp4",
- "poster": "https://media.moavis.nexus/2026-12-02-pangram-5826ec95.jpg",
- "width": 720,
- "height": 1280,
- "seconds": 30
+ "videos": [
+  {
+   "title": "Can a computer program decide you didn't write your own work?",
+   "transcript": [
+    "A New York Times opinion writer is finding out.",
+    "A detection tool called Pangram scored his latest essay as more than seventy percent AI.",
+    "He says he wrote it himself.",
+    "He says Times editors went over it several times.",
+    "The Times hasn't said a word.",
+    "Here's the problem.",
+    "You can't prove you didn't use AI.",
+    "And the people who read every draft are staying quiet.",
+    "So the score gets the last word.",
+    "Whether the essay is any good has dropped out of the conversation.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-02-pangram-5db21ade.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-02-pangram-5826ec95.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 30
+  }
+ ]
 }

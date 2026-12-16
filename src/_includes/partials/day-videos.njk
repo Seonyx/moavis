@@ -1,0 +1,15 @@
+{% for v in day.videos %}
+<section class="day-video{% if v.width > v.height %} day-video-wide{% endif %}" aria-labelledby="day-video-{{ loop.index }}">
+    <video controls playsinline preload="none" width="{{ v.width }}" height="{{ v.height }}" poster="{{ v.poster }}" aria-labelledby="day-video-{{ loop.index }}">
+        <source src="{{ v.video }}" type="video/mp4">
+        <a href="{{ v.video }}">Download the video (MP4)</a>
+    </video>
+    <div class="day-video-text">
+        <p class="day-video-label">{% if loop.length > 1 %}Mo's video {{ loop.index }} of {{ loop.length }}{% else %}Mo's video of the day{% endif %} ({% if v.seconds >= 90 %}{{ (v.seconds / 60) | round }} minutes{% else %}{{ v.seconds }} seconds{% endif %})</p>
+        <h2 class="day-video-title" id="day-video-{{ loop.index }}">{{ v.title }}</h2>
+        {% for para in v.transcript %}
+        <p>{{ para }}</p>
+        {% endfor %}
+    </div>
+</section>
+{% endfor %}
