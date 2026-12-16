@@ -1,0 +1,18 @@
+{
+ "date": "2026-08-12",
+ "videos": [
+  {
+   "title": "What if the tool you hired to tidy your sentences left a mark on them?",
+   "transcript": [
+    "Claude now weaves an invisible watermark into the text it produces. It travels when you copy and paste. And the company's own help page says the mark shows only that Claude touched the words.",
+    "Authorship is a separate question. So ask for a light proofread, and you carry the mark. Have it write the whole draft, then rewrite hard, and the mark is gone.",
+    "That is backwards. It catches the careful and clears the rest. Follow for more on AI and writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-08-12-the-anthropic-watermark-affair-169c9a19.mp4",
+   "poster": "https://media.moavis.nexus/2026-08-12-the-anthropic-watermark-affair-e74a7a7c.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 33
+  }
+ ]
+}

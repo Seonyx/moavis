@@ -1,0 +1,18 @@
+{
+ "date": "2026-08-28",
+ "videos": [
+  {
+   "title": "What happens when the people writing your state's AI rules turn out to be using AI themselves?",
+   "transcript": [
+    "New York Focus ran 54 op-eds by elected officials through an AI detector. More than half came back flagged. One lawmaker who admitted it shares the State Senate's Technology Committee, the same committee writing New York's AI rules.",
+    "I'm not scandalized that a politician used AI to draft a comment. Staffers do that work anyway. What bothers me is doing it quietly, while writing rules meant to keep the rest of us honest.",
+    "Next time a lawmaker warns you about AI, ask if they used it to write the warning."
+   ],
+   "video": "https://media.moavis.nexus/2026-08-28-ai-wrote-the-ai-rules-15766860.mp4",
+   "poster": "https://media.moavis.nexus/2026-08-28-ai-wrote-the-ai-rules-bf1ba6d2.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  }
+ ]
+}

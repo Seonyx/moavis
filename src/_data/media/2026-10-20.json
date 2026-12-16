@@ -1,0 +1,18 @@
+{
+ "date": "2026-10-20",
+ "videos": [
+  {
+   "title": "Why is science starting to sound the same?",
+   "transcript": [
+    "A letter in Nature Human Behaviour blames AI. Language models pull writing towards the statistical center. They favor the probable and smooth away the strange, but strange is often where new ideas begin.",
+    "I think the diagnosis is right, but there's another side. Ask the same tool to challenge the consensus, search for neglected explanations, or hunt for the odd angle, and it can help, but someone still has to decide what gets published.",
+    "The letter calls for using AI to make science more varied. That takes more than a clever prompt. Researchers, reviewers, and funders have to want it. Follow for more."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-20-science-hedra-5f3fb485.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-20-science-hedra-d5b03200.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 35
+  }
+ ]
+}

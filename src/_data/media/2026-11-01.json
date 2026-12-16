@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-01",
+ "videos": [
+  {
+   "title": "What happens when climate skeptics ask AI to check their work?",
+   "transcript": [
+    "Emails released by court order show the answer. Scientists picked by the Trump administration asked Microsoft's Copilot to review their report for bias.",
+    "It said their evidence was cherry-picked. They loved it. One called it better than real scientists. They toned down their language. Then, on a later draft, it kept siding with mainstream research.",
+    "So one of them advised pushing back until it changed its mind. Keeping a human in charge is the right rule. The catch is that the human gets to pick which notes to hear. Follow for more."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-01-climate-f889eec5.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-01-climate-8b3ed086.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  },
+  {
+   "title": "This week's newsletter: you rub the lamp, and the genie grants your wish, word for word",
+   "transcript": [
+    "Every week, I round up the stories from the world of AI writing and publishing. This week's edition is out now. And this week, the news kept telling the same old tale.",
+    "You rub the lamp. The genie grants your wish, word for word. What you meant never comes into it. That's where we are with AI tools. They're very good at doing what they're asked.",
+    "The hard part is remembering to check what we asked for. So if you want to know where the genie turned up this week and who forgot to read the small print, the roundup has it.",
+    "For the whole shebang, visit maureenavis.substack.com."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-01-geniereel-a6301cfb.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-01-geniereel-53d02571.jpg",
+   "width": 704,
+   "height": 1248,
+   "seconds": 33
+  }
+ ]
+}

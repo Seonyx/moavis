@@ -1,0 +1,18 @@
+{
+ "date": "2026-09-25",
+ "videos": [
+  {
+   "title": "Why would a programmer who spent years copying strangers' code call AI cheating?",
+   "transcript": [
+    "A lot of software was built on answers pasted from Stack Overflow. It was a running joke. Now the answer comes from an AI instead, and some find it beneath them.",
+    "The writer Gil Pignol argues this was never about evidence. It's about identity. The better you are at something, the more a tool that can do it feels like an accusation.",
+    "You never knew if the pasted code was right either. Checking it was always the job. The tool changed less than the pride did. Follow for more on who really writes now."
+   ],
+   "video": "https://media.moavis.nexus/2026-09-25-stack-a733274f.mp4",
+   "poster": "https://media.moavis.nexus/2026-09-25-stack-a305d598.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 33
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "date": "2026-10-27",
+ "videos": [
+  {
+   "title": "What happens when the moderators can't tell the difference?",
+   "transcript": [
+    "A large forum for open source software has banned projects that use AI. It has also told people who don't speak English to go find a different community.",
+    "The reason given is that moderators can't tell an AI-written post from an AI-translated one. So the detection problem belongs to the moderators. The exit belongs to everybody else.",
+    "Two other developer communities tried versions of this already. Both pulled back. One called its own rules confusing and hard to enforce. Follow along if you want to know where this lands."
+   ],
+   "video": "https://media.moavis.nexus/2026-10-27-verge-41cdba0b.mp4",
+   "poster": "https://media.moavis.nexus/2026-10-27-verge-63fa2163.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 35
+  }
+ ]
+}
