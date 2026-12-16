@@ -1,7 +1,7 @@
-{% include "partials/day-video.njk" %}
+{% include "partials/day-videos.njk" %}
 
 {% if day.picks.length %}
-{% if day.video %}<h2 class="picks-subheading">The day's stories</h2>{% endif %}
+{% if day.videos.length %}<h2 class="picks-subheading">The day's stories</h2>{% endif %}
 <p class="picks-note">News about AI, writing and publishing, gathered each morning for Mo's newsletter. Stories are chosen and summarised by AI; each headline links to the original article.</p>
 
 {% for pick in day.picks %}

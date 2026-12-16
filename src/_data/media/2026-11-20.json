@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-20",
+ "videos": [
+  {
+   "title": "What happens when people who can’t afford a lawyer get a chatbot instead?",
+   "transcript": [
+    "Stanford researchers looked at lawsuits filed in Santa Clara County, California.",
+    "In 2024, about one in five people suing without a lawyer showed signs of AI help.",
+    "By 2026, it was seventy-two percent.",
+    "That’s a lot of people getting into court who might never have tried.",
+    "Here’s the catch. AI will happily cite court cases that don’t exist, and judges notice.",
+    "So the tool isn’t the problem. Skipping the check is.",
+    "Follow for more on who’s really writing what."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-20-bay-7f203d64.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-20-bay-5b9c8243.jpg",
+   "width": 720,
+   "height": 1264,
+   "seconds": 33
+  }
+ ]
+}

@@ -1,18 +1,22 @@
 {
  "date": "2026-12-13",
- "title": "What happens when your department hands you someone else's course, thirty-six hours before class?",
- "transcript": [
-  "Ask Hannah Dina Jannol. She's an English PhD student at UC Irvine, and her own writing course had already been approved.",
-  "Then the program told her to teach a ready-made course instead. Same slides as hundreds of other instructors.",
-  "She says it made her a glorified proctor.",
-  "Her essay is about AI. But no AI was needed for this.",
-  "I judge AI work by whether a human read it and stood behind it.",
-  "Her department kept the teacher and dropped her judgment.",
-  "Follow for more daily AI writing news."
- ],
- "video": "https://media.moavis.nexus/2026-12-13-phd-c63d4516.mp4",
- "poster": "https://media.moavis.nexus/2026-12-13-phd-622a609c.jpg",
- "width": 480,
- "height": 832,
- "seconds": 32
+ "videos": [
+  {
+   "title": "What happens when your department hands you someone else's course, thirty-six hours before class?",
+   "transcript": [
+    "Ask Hannah Dina Jannol. She's an English PhD student at UC Irvine, and her own writing course had already been approved.",
+    "Then the program told her to teach a ready-made course instead. Same slides as hundreds of other instructors.",
+    "She says it made her a glorified proctor.",
+    "Her essay is about AI. But no AI was needed for this.",
+    "I judge AI work by whether a human read it and stood behind it.",
+    "Her department kept the teacher and dropped her judgment.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-13-phd-c63d4516.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-13-phd-622a609c.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 32
+  }
+ ]
 }

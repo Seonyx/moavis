@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-07",
+ "videos": [
+  {
+   "title": "Can a novel with a sentence written by ChatGPT win France’s top literary prize?",
+   "transcript": [
+    "It just did. Philippe Jaenada won the Prix Goncourt.",
+    "The next day, he admitted one sentence in the book came from ChatGPT.",
+    "He hid it there as a game for his readers. He told the judges which one on the day of the award.",
+    "Weeks earlier, the same prize dropped another novel over AI and plagiarism accusations.",
+    "So what’s the difference?",
+    "Jaenada read that sentence, judged it, and decided it belonged.",
+    "That’s the author’s job. It always was.",
+    "Follow me for more stories from the world of AI and books."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-07-goncourt-901a450e.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-07-goncourt-0e68560d.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 36
+  },
+  {
+   "title": "Was Albert Einstein a cheat?",
+   "transcript": [
+    "Someone online told people who make art with AI that they were 'never meant to be' artists. I write novels with AI, so that one landed on me.",
+    "Einstein didn’t have the math he needed for general relativity, so an old classmate found it for him.",
+    "Faraday never learned math at all. He thought in pictures, and James Clerk Maxwell wrote the equations.",
+    "We don’t call either of them a cheat.",
+    "'Never meant to be' is a ruling on who gets through the door. The people already inside have been working that door for centuries.",
+    "The full story is on my blog, at moavis.nexus."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-07-einstein-b0c8b973.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-07-einstein-8f049318.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 35
+  }
+ ]
+}

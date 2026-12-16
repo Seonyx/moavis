@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-14",
+ "videos": [
+  {
+   "title": "Who is Caleb Truthwell?",
+   "transcript": [
+    "According to the National Catholic Register, he’s the name on an Amazon copy of a real book from a Catholic publisher. Same title, but the author is someone nobody can find.",
+    "The publisher complained. Amazon’s automated system replied that no rule had been broken.",
+    "Maybe AI wrote that copy. Maybe it didn’t. Either way, no human read it on the way in. And no human read the complaint on the way out.",
+    "I don’t care what wrote a book. I care whether anyone checked it.",
+    "If you buy books online, look up the author before you hit buy. Follow for more on who’s really writing your books."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-14-caleb-e8408942.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-14-caleb-5151bf63.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 33
+  },
+  {
+   "title": "What happens when the greatest living mathematical physicist uses AI?",
+   "transcript": [
+    "Edward Witten is the only physicist ever to win the Fields Medal, the top prize in math.",
+    "In his latest paper, he points to the exact spots where an AI model, Anthropic’s Claude, suggested an idea. And he thanks it for help with the details.",
+    "Then he puts his own name on the paper, nobody else’s.",
+    "Writers get accused of cheating on a detector’s guess. Witten just shows his work.",
+    "That’s how you credit a tool. Say where it helped, and stand behind the result.",
+    "Follow me for more on who’s really writing what you read."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-14-witten-45142f52.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-14-witten-c011bfa2.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 34
+  }
+ ]
+}

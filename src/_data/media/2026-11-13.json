@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-13",
+ "videos": [
+  {
+   "title": "What happens when software says your prize-winning story was written by AI?",
+   "transcript": [
+    "Ask Simbarashe Kundizeza. He won the Caine Prize, Africa’s top award for short fiction.",
+    "Days later, The Atlantic reported that a detector called Pangram had flagged almost all of his story as machine-written.",
+    "The prize spent a month checking. It interviewed the judges. A forensic investigator went through his drafts.",
+    "The verdict? He wrote it. And the prize says detectors alone can’t decide who wrote anything.",
+    "Then it added a new rule. Every story entered now needs an AI declaration.",
+    "The software got it wrong. The writers get the paperwork.",
+    "For more on AI and writing, visit MaureenAvis.substack.com"
+   ],
+   "video": "https://media.moavis.nexus/2026-11-13-caine-3455d9e9.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-13-caine-63442bdd.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 41
+  }
+ ]
+}

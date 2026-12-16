@@ -1,17 +1,21 @@
 {
  "date": "2026-12-10",
- "title": "What does American Airlines tell its AI when you complain about a broken first-class seat?",
- "transcript": [
-  "One passenger found out, because the instructions came back in his reply.",
-  "Right under his name was the note for the AI. Acknowledge the broken seat. Then explain the compensation \"without overstating refund eligibility.\"",
-  "That line was meant for the machine. The passenger got it instead.",
-  "Drafting replies with AI is normal now. The safeguard is the person who reads the draft before it goes out. Here, nobody caught the first line.",
-  "The most honest sentence in that email was the one nobody meant to send.",
-  "Follow for more daily AI writing news."
- ],
- "video": "https://media.moavis.nexus/2026-12-10-aa-70f8e2ed.mp4",
- "poster": "https://media.moavis.nexus/2026-12-10-aa-784b97a8.jpg",
- "width": 720,
- "height": 1280,
- "seconds": 34
+ "videos": [
+  {
+   "title": "What does American Airlines tell its AI when you complain about a broken first-class seat?",
+   "transcript": [
+    "One passenger found out, because the instructions came back in his reply.",
+    "Right under his name was the note for the AI. Acknowledge the broken seat. Then explain the compensation \"without overstating refund eligibility.\"",
+    "That line was meant for the machine. The passenger got it instead.",
+    "Drafting replies with AI is normal now. The safeguard is the person who reads the draft before it goes out. Here, nobody caught the first line.",
+    "The most honest sentence in that email was the one nobody meant to send.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-10-aa-70f8e2ed.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-10-aa-784b97a8.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 34
+  }
+ ]
 }

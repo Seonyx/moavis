@@ -1,21 +1,25 @@
 {
  "date": "2026-12-16",
- "title": "If you write with AI, is it wearing down your judgment?",
- "transcript": [
-  "Three psychologists at Ural Federal University in Russia think it might.",
-  "They call it cognitive debt.",
-  "Let a chatbot do your thinking long enough, and your judgment could fade.",
-  "You'd notice it most when the chatbot isn't there.",
-  "It's still a theory, and it needs testing.",
-  "But here's the twist.",
-  "The authors used AI to edit and translate their own paper, and said so.",
-  "Their theory says that's low risk, as long as you keep doing the judging yourself.",
-  "That's my rule too. Let the machine type. You stay the judge.",
-  "Follow for more daily AI writing news."
- ],
- "video": "https://media.moavis.nexus/2026-12-16-snow-078eb4d7.mp4",
- "poster": "https://media.moavis.nexus/2026-12-16-snow-a87ee595.jpg",
- "width": 480,
- "height": 832,
- "seconds": 33
+ "videos": [
+  {
+   "title": "If you write with AI, is it wearing down your judgment?",
+   "transcript": [
+    "Three psychologists at Ural Federal University in Russia think it might.",
+    "They call it cognitive debt.",
+    "Let a chatbot do your thinking long enough, and your judgment could fade.",
+    "You'd notice it most when the chatbot isn't there.",
+    "It's still a theory, and it needs testing.",
+    "But here's the twist.",
+    "The authors used AI to edit and translate their own paper, and said so.",
+    "Their theory says that's low risk, as long as you keep doing the judging yourself.",
+    "That's my rule too. Let the machine type. You stay the judge.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-16-snow-078eb4d7.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-16-snow-a87ee595.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 33
+  }
+ ]
 }

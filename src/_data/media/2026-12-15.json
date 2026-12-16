@@ -1,18 +1,22 @@
 {
  "date": "2026-12-15",
- "title": "Was Bad Boys Five written by AI?",
- "transcript": [
-  "Joe Carnahan says it didn't write a word.",
-  "Carnahan co-wrote Bad Boys for Life. He says he drafted the fifth film in three and a half weeks.",
-  "Much of the credit goes to Claude, his research assistant.",
-  "It found him a gun an obnoxious billionaire might own. It told him whether his setups paid off.",
-  "His rules are simple. It writes nothing, and it comments only when asked.",
-  "Some headlines still called it an admission. Swap Claude for a human researcher, and it's a writer doing his homework.",
-  "Follow for more daily AI writing news."
- ],
- "video": "https://media.moavis.nexus/2026-12-15-badboys-ad0a575a.mp4",
- "poster": "https://media.moavis.nexus/2026-12-15-badboys-14ed89ff.jpg",
- "width": 720,
- "height": 1280,
- "seconds": 30
+ "videos": [
+  {
+   "title": "Was Bad Boys Five written by AI?",
+   "transcript": [
+    "Joe Carnahan says it didn't write a word.",
+    "Carnahan co-wrote Bad Boys for Life. He says he drafted the fifth film in three and a half weeks.",
+    "Much of the credit goes to Claude, his research assistant.",
+    "It found him a gun an obnoxious billionaire might own. It told him whether his setups paid off.",
+    "His rules are simple. It writes nothing, and it comments only when asked.",
+    "Some headlines still called it an admission. Swap Claude for a human researcher, and it's a writer doing his homework.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-15-badboys-ad0a575a.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-15-badboys-14ed89ff.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 30
+  }
+ ]
 }

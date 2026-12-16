@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-29",
+ "videos": [
+  {
+   "title": "The New York Times' AI editor says he never uses AI to write, so why is Google's Gemini typing up his drafts?",
+   "transcript": [
+    "He's Dylan Freedman and he writes his first drafts on a typewriter from the nineteen fifties.",
+    "Then he takes a photo of each page, and has Gemini transcribe it.",
+    "At work, he uses AI every day. It digs through mountains of documents, and people check what it finds.",
+    "So he trusts it with the facts, the part a newspaper can get sued over.",
+    "He just won't trust it with a sentence.",
+    "I'd have guessed it was the other way around.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-29-nyt-4f60f40a.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-29-nyt-4ac30664.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 32
+  }
+ ]
+}

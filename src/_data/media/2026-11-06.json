@@ -1,0 +1,20 @@
+{
+ "date": "2026-11-06",
+ "videos": [
+  {
+   "title": "When a company’s report has bad citations, does it matter whether AI made the mistakes?",
+   "transcript": [
+    "Accenture, the consulting giant, co-wrote a report on farming policy with a Spanish business school. Some of its sources didn’t back up its claims. A line about cocoa disease in Latin America cited a study about Africa.",
+    "Accenture says people made those errors, and it found no sign of AI. The report is being corrected.",
+    "But a wrong source is wrong whoever typed it. What failed was the check before it went out.",
+    "And that check was always a person’s job. Whatever tool you use.",
+    "Follow me for more."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-06-accenture-0d19d401.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-06-accenture-584294cf.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 34
+  }
+ ]
+}

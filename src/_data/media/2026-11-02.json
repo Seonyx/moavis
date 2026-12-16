@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-02",
+ "videos": [
+  {
+   "title": "Benjamin Skuse used AI to fake two science papers. Then he sent them to a real journal. Did they get through?",
+   "transcript": [
+    "No, but look at why.",
+    "The first was written by free chatbots, about experiments that never happened. It cited a dozen studies that don’t exist.",
+    "The second came from an AI that ran its own research. Skuse never checked the results. It leaned on work nobody had reviewed.",
+    "The journal never asked who wrote them. It asked whether the work held up.",
+    "That’s the right question for anything with AI in it. A research paper, a novel, or whatever.",
+    "Follow me for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-02-skuse-ef3f74b2.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-02-skuse-13d9d5a2.jpg",
+   "width": 480,
+   "height": 832,
+   "seconds": 34
+  }
+ ]
+}

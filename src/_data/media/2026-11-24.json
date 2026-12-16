@@ -1,0 +1,26 @@
+{
+ "date": "2026-11-24",
+ "videos": [
+  {
+   "title": "What happens when your chatbot is wrong, and you don't notice",
+   "transcript": [
+    "Researchers at Wharton set out to measure it.",
+    "They gave people tricky logic puzzles, and a chatbot to help.",
+    "When the chatbot was right, scores jumped.",
+    "When it was secretly wrong, scores fell below people working alone.",
+    "And most who asked it went along with the wrong answer anyway, feeling more confident as they did.",
+    "The researchers call it cognitive surrender.",
+    "Here's the hopeful part.",
+    "A twenty cent reward and instant feedback doubled how often people pushed back.",
+    "So keep the tool.",
+    "Just never surrender the check.",
+    "Follow for more on AI and the written word."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-24-hasan-50b59bc3.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-24-hasan-c30a1a34.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 32
+  }
+ ]
+}

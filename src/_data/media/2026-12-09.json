@@ -1,17 +1,21 @@
 {
  "date": "2026-12-09",
- "title": "YouTube is cutting songs made entirely by AI out of its subscription payouts. So who decides what counts as human?",
- "transcript": [
-  "Suno wants the job. It's the app that turns a text prompt into a finished song.",
-  "Suno backs YouTube's move, so it's planning a \"human-authored\" badge for tracks with enough human input.",
-  "It hasn't said how much is enough.",
-  "Here's what bothers me. A badge for effort tells you how hard someone worked.",
-  "It can't tell you if the song is any good. And that's the part worth paying for.",
-  "Follow for more daily news on AI and creative work."
- ],
- "video": "https://media.moavis.nexus/2026-12-09-sono-99f0b60c.mp4",
- "poster": "https://media.moavis.nexus/2026-12-09-sono-a450708b.jpg",
- "width": 720,
- "height": 1280,
- "seconds": 29
+ "videos": [
+  {
+   "title": "YouTube is cutting songs made entirely by AI out of its subscription payouts. So who decides what counts as human?",
+   "transcript": [
+    "Suno wants the job. It's the app that turns a text prompt into a finished song.",
+    "Suno backs YouTube's move, so it's planning a \"human-authored\" badge for tracks with enough human input.",
+    "It hasn't said how much is enough.",
+    "Here's what bothers me. A badge for effort tells you how hard someone worked.",
+    "It can't tell you if the song is any good. And that's the part worth paying for.",
+    "Follow for more daily news on AI and creative work."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-09-sono-99f0b60c.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-09-sono-a450708b.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 29
+  }
+ ]
 }

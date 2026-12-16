@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-12",
+ "videos": [
+  {
+   "title": "Can a feature you never have to use still be too much?",
+   "transcript": [
+    "Vellum is a book design app that a lot of self-published authors rely on. Last week they added an option: authors could plug in an AI assistant to handle the boring jobs—updating the back pages of every book, fixing a typo across a whole series.Nobody had to switch it on. Within a day, enough authors complained that the company pulled it.",
+    "So who lost out? Not the critics. They lost nothing. The authors who actually wanted it lost everything it did for them.",
+    "Saying no for yourself is fair, but saying no for everyone else is something completely different."
+   ],
+   "video": "https://media.moavis.nexus/2026-11-12-vellum-7b833468.mp4",
+   "poster": "https://media.moavis.nexus/2026-11-12-vellum-76dc744f.jpg",
+   "width": 1080,
+   "height": 1920,
+   "seconds": 34
+  }
+ ]
+}
