@@ -1,0 +1,199 @@
+{
+ "date": "2026-11-10",
+ "picks": [
+  {
+   "headline": "Medium Launches TK App With Built-In AI Writing Tools",
+   "url": "https://www.techbuzz.ai/articles/medium-launches-tk-app-with-built-in-ai-writing-tools",
+   "outlet": "The Tech Buzz",
+   "published": "2026-11-09",
+   "summary": "Medium launched TK, a new writing app that embeds AI assistance directly into drafting, editing, and refinement. The move is a deliberate bet on automated writing tools even as publishers grapple with AI-generated content concerns and Google's AI search summaries cut into traffic. TK ties into Medium's publishing network, letting writers draft with AI help and publish without switching platforms."
+  },
+  {
+   "headline": "Authors Can Defend Against AI Allegations With 'Paper Trail' Tools. Is It Enough?",
+   "url": "https://www.wired.com/story/authors-can-defend-against-ai-allegations-with-paper-trail-tools/",
+   "outlet": "WIRED",
+   "published": "2026-11-09",
+   "summary": "WIRED examines the emerging \"paper trail\" tools authors can use to prove human authorship amid AI allegations. After the *Shy Girl* scandal, novelists face accusations of AI use with no agreed standard for defending themselves. Tools like Workings, Blindproof, Wintertext, Human Ink, and ObraVera track the writing process and fingerprint text or typing rhythms to create provenance records."
+  },
+  {
+   "headline": "Writers Turn to 'Paper Trail' Tools to Fight AI Authorship Claims",
+   "url": "https://www.techbuzz.ai/articles/writers-turn-to-paper-trail-tools-to-fight-ai-authorship-claims",
+   "outlet": "The Tech Buzz",
+   "published": "2026-11-09",
+   "summary": "The Tech Buzz covers the same wave of \"paper trail\" tools writers are adopting to prove human authorship amid AI-detection false positives. Publishers report surging submission volumes, with estimates that 40–60% of unsolicited manuscripts show signs of AI assistance. The tools record typing patterns and revision histories, but force authors to trade creative privacy for protection."
+  },
+  {
+   "headline": "Dr. Nolan Gasser: AI, Authorship, and the Future of Art",
+   "url": "https://www.newjerseystage.com/events/2027/03/24/dr-nolan-gasser-ai-authorship-and-the-future-of-art-at-grunin-center-main-stage-in-toms-river-nj-on-2027-03-24-600pm/",
+   "outlet": "New Jersey Stage",
+   "published": "2026-11-09",
+   "summary": "Dr. Nolan Gasser will give a talk on AI, authorship, and the future of art at the Grunin Center Main Stage in Toms River, NJ, on March 24, 2027.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI makes data ownership more important to prove",
+   "url": "https://coingeek.com/ai-makes-data-ownership-more-important-to-prove/",
+   "outlet": "CoinGeek",
+   "published": "2026-11-09",
+   "summary": "Gavin Lucas argues that AI's machine-scale consumption of copyrighted training data demands machine-readable copyright infrastructure. The UK government's 2026 report on copyright and AI notes that creators often don't know whether their work was used in training. Copyright that operates at the level of individual works sits uneasily against AI training that operates at the level of datasets, requiring new tools for ownership, licensing, and permitted use."
+  },
+  {
+   "headline": "Why Getty's appeal won't address all UK AI copyright questions",
+   "url": "https://www.pinsentmasons.com/out-law/analysis/getty-appeal-wont-address-all-uk-ai-copyright-questions",
+   "outlet": "Pinsent Masons",
+   "published": "2026-11-09",
+   "summary": "Getty Images' appeal against Stability AI reaches the Court of Appeal of England and Wales on Wednesday, but the judgment won't settle every open question on how UK copyright law applies to generative AI. Getty previously withdrew its primary infringement claims because it couldn't show Stable Diffusion's training took place in the UK, leaving continued uncertainty for rights holders. The appeal centres on secondary infringement claims."
+  },
+  {
+   "headline": "US law professors urge court to reject blanket fair-use exemption for AI training",
+   "url": "http://legal.economictimes.indiatimes.com/amp/news/international/us-law-professors-urge-court-to-reject-blanket-fair-use-exemption-for-ai-training/135671886",
+   "outlet": "ETLegalWorld",
+   "published": "2026-11-09",
+   "summary": "Seven US law professors have urged a federal court in New York to reject a blanket fair-use exemption for using copyrighted books to train AI models in the OpenAI copyright litigation."
+  },
+  {
+   "headline": "Spines raises $64m to take AI-assisted publishing beyond the US",
+   "url": "https://tomorrowspublisher.today/news/spines-raises-64m-to-take-ai-assisted-publishing-beyond-the-us-1496a4d3c8c8/index.html",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-11-10",
+   "summary": "Spines raised $64 million — a $29 million equity round led by Zeev Ventures plus a $35 million revenue-linked facility — to expand its AI-assisted hybrid publishing service into the UK, Canada, and Australia. The company reports a $50 million annual revenue run rate and more than 8,000 American authors using its platform. Founder Yehuda Niv says the aim is to give authors \"superpowers\" rather than generate their books."
+  },
+  {
+   "headline": "Spines: $64 Million Growth Financing As AI Publishing Platform Reaches $50 Million Revenue Run Rate",
+   "url": "https://pulse2.com/spines-64-million-growth-financing-as-ai-publishing-platform-reaches-50-million-revenue-run-rate/",
+   "outlet": "Pulse 2.0",
+   "published": "2026-11-09",
+   "summary": "Pulse 2.0 reports Spines secured $64 million in growth financing — a $29 million Series A-1 led by Zeev Ventures and a $35 million non-dilutive facility from Twelve — as it reached a $50 million revenue run rate. The AI-powered platform helps authors turn manuscripts into published books, combining specialized AI agents with human professionals for editing, design, distribution, and marketing across 100+ channels."
+  },
+  {
+   "headline": "Spines Lands $64 Million to Put AI Agents Behind Every Book",
+   "url": "https://finance.biggo.com/news/05147f33-6307-41a3-bd8f-483ce8eced96",
+   "outlet": "BigGo Finance",
+   "published": "2026-11-09",
+   "summary": "BigGo Finance reports Spines raised $64 million — $29 million in equity led by Zeev Ventures paired with $35 million in debt from Twelve — bringing total funding since its 2021 founding to $86 million. Founder Yehuda Niv describes the mix as deliberate, favoring debt over pure equity dilution. The hybrid publisher's AI agents handle editing, design, translation, and distribution for roughly 12,000 titles."
+  },
+  {
+   "headline": "Medium Launches AI Writing Assistant TK to Enhance Content Creation",
+   "url": "https://www.kucoin.com/news/flash/medium-launches-ai-writing-assistant-tk-to-enhance-content-creation",
+   "outlet": "KuCoin",
+   "published": "2026-11-09",
+   "summary": "Medium's new TK app lets writers type \"@TK\" plus a prompt to summon AI assistance directly in the editor, and it can retrieve previously saved content to develop ideas. It offers editorial and headline feedback aligned to publication style guides, plus optional AI-use disclosures. Medium argues \"AI makes writing more important, not less.\""
+  },
+  {
+   "headline": "Spines secures $64M to rewrite the rules of book publishing",
+   "url": "https://refreshmiami.com/news/spines-secures-64m-to-rewrite-the-rules-of-book-publishing/",
+   "outlet": "Refresh Miami",
+   "published": "2026-11-09",
+   "summary": "Refresh Miami profiles Boynton Beach-based Spines' $64 million raise — a $29 million Series A-1 led by Zeev Ventures plus a $35 million facility from Twelve — as its revenue run rate hit $50 million. Founder Yehuda Niv emphasizes AI \"giving authors superpowers\" rather than writing the books themselves."
+  },
+  {
+   "headline": "Spines raises $64 million to automate book publishing with AI",
+   "url": "https://www.calcalistech.com/ctechnews/article/h1civuyrge",
+   "outlet": "Ctech",
+   "published": "2026-11-09",
+   "summary": "Spines has raised $64 million to automate book publishing with AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "Spines Raises $64M Through Series A-1 Equity and Growth Financing",
+   "url": "https://www.unite.ai/spines-raises-64m-through-series-a-1-equity-and-growth-financing/",
+   "outlet": "Unite.AI",
+   "published": "2026-11-09",
+   "summary": "Unite.AI reports Spines' $64 million in growth capital — a $29 million Series A-1 led by Zeev Ventures and a $35 million non-dilutive facility from Twelve — to expand its AI publishing platform. Authors supply their own manuscripts; specialized AI agents handle editing, proofreading, design, formatting, translation, audiobook, and marketing, with in-house human professionals available. \"We don't believe the future of publishing is AI writing books,\" said founder Yehuda Niv."
+  },
+  {
+   "headline": "AI publishing platform Spines secures $64M in funding to expand global author reach",
+   "url": "https://www.kucoin.com/news/flash/ai-publishing-platform-spines-secures-64m-in-funding-to-expand-global-author-reach",
+   "outlet": "KuCoin",
+   "published": "2026-11-09",
+   "summary": "Spines announced $64 million in growth capital — a $29 million Series A-1 led by Zeev Ventures plus a $35 million non-dilutive facility from Twelve — as its revenue run rate reached $50 million. The agentic AI publishing platform has been used by more than 8,000 US authors, with roughly 400 joining monthly."
+  },
+  {
+   "headline": "Spines raises $29M to scale AI publishing at $50M revenue run rate",
+   "url": "https://app.dealroom.co/news/note/spines-raises-29m-to-scale-ai-publishing-at-50m-revenue-run-rate",
+   "outlet": "Dealroom.co",
+   "published": "2026-11-09",
+   "summary": "Spines has raised $29 million to scale its AI publishing platform, which has reached a $50 million revenue run rate.",
+   "headline_only": true
+  },
+  {
+   "headline": "Spines Secures $64 Million in Funding to Expand AI-Powered Publishing Platform",
+   "url": "https://www.citybiz.co/article/931091/spines-secures-64-million-in-funding-to-expand-ai-powered-publishing-platform/",
+   "outlet": "citybiz",
+   "published": "2026-11-09",
+   "summary": "Spines secured $64 million in growth capital — a $29 million Series A-1 led by Zeev Ventures plus a $35 million non-dilutive facility from Twelve — to expand its AI-powered publishing platform. Oren Zeev called Spines a potential \"category leader in the next generation of publishing.\""
+  },
+  {
+   "headline": "Spines Secures $64M to Help More Authors Publish and Reach Readers Worldwide",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261109ln92454/spines-secures-64m-to-help-more-authors-publish-and-reach-readers-worldwide",
+   "outlet": "Morningstar",
+   "published": "2026-11-09",
+   "summary": "Spines announced $64 million in growth capital — a $29 million Series A-1 led by Zeev Ventures and a $35 million non-dilutive facility from Twelve — as it hit a $50 million revenue run rate. The agentic AI publishing platform reports 400% year-over-year growth with more than 8,000 American authors publishing through it."
+  },
+  {
+   "headline": "Spines Raises $64 Million via $29 Million Series A-1, $35 Million Facility",
+   "url": "https://www.securities.io/spines-raises-64-million-via-29-million-series-a-1-35-million-facility/",
+   "outlet": "Securities.io",
+   "published": "2026-11-09",
+   "summary": "Spines secured $64 million in growth capital — a $29 million Series A-1 led by Zeev Ventures plus a $35 million non-dilutive facility from Twelve — alongside a $50 million revenue run rate. Aleph's Michael Eisenberg said the platform removes publishing friction \"without removing the author from the process.\""
+  },
+  {
+   "headline": "Spines raises $64M for AI publishing platform at $50M revenue run rate",
+   "url": "https://app.dealroom.co/news/feed/spines-raises-64m-for-ai-publishing-platform-at-50m-revenue-run-rate",
+   "outlet": "Dealroom.co",
+   "published": "2026-11-09",
+   "summary": "Spines has raised $64 million for its AI publishing platform, which is running at a $50 million revenue rate.",
+   "headline_only": true
+  },
+  {
+   "headline": "Medium launches TK, an AI-assisted writing app, amid controversy over AI in publishing",
+   "url": "https://app.dealroom.co/news/feed/medium-launches-tk-an-ai-assisted-writing-app-amid-controversy-over-ai-in-publishing",
+   "outlet": "Dealroom.co",
+   "published": "2026-11-09",
+   "summary": "Medium has launched TK, an AI-assisted writing app, amid ongoing controversy over AI in publishing.",
+   "headline_only": true
+  },
+  {
+   "headline": "How Asian newsrooms are adapting to AI and what Pakistan can learn",
+   "url": "https://www.journalismpakistan.com/how-asian-newsrooms-are-adapting-to-ai-and-what-pakistan-can-learn",
+   "outlet": "Journalism Pakistan",
+   "published": "2026-11-09",
+   "summary": "A WAN-IFRA \"State of Asian Newsrooms\" report finds about two-thirds of surveyed media professionals say their organizations allow generative AI in story production, though only 11.9% use it to produce written content. The most common uses are proofreading, transcription, research, translation, and summarization. About 77.5% agree AI helps journalists, while 65% distrust its output quality; The Hindu used LLMs to process roughly 22 million voter records for investigations."
+  },
+  {
+   "headline": "How SpaceXAI's Grok Integration Works in Google Workspace and How to Use It",
+   "url": "https://www.itechpost.com/articles/237756/20261109/how-spacexais-grok-integration-works-google-workspace-how-use-it.htm",
+   "outlet": "iTech Post",
+   "published": "2026-11-09",
+   "summary": "SpaceXAI's Grok assistant is now available in Google Workspace through a free add-on for Docs, Sheets, and Slides. The sidebar tool offers writing assistance, spreadsheet formulas, data analysis, and presentation creation as an alternative to Google's built-in Gemini."
+  },
+  {
+   "headline": "I wrote an AI book using ChatGPT — is this method really the next chapter for aspiring authors?",
+   "url": "https://nypost.com/2026/11/09/tech/what-happened-when-i-tried-writing-a-book-using-ai/",
+   "outlet": "New York Post",
+   "published": "2026-11-09",
+   "summary": "A New York Post writer uses ChatGPT to draft an 8,000-word sci-fi short story in hours and profiles Tim Boucher, the Quebec author who has produced 125 AI-assisted books in a year. The piece notes the backlash against AI books, including a debut novelist's cancelled $2 million deal under AI-use suspicions, and Boucher's clashes with critics like Michael Chabon."
+  },
+  {
+   "headline": "Reels of kittens are tolerable. But I don't want AI to be my co-writer",
+   "url": "https://indianexpress.com/article/opinion/columns/ai-generated-books-loss-of-soul-creative-writing-10956627/lite/",
+   "outlet": "The Indian Express",
+   "published": "2026-11-09",
+   "summary": "An Indian Express columnist rejects AI as a co-writer, recounting friends who now say \"we\" instead of \"I\" when describing writing a novel. He describes refusing to blurb an AI-drafted metaphysical cosmology book and defends his preference for human authorship, even as colleagues predict AI will eventually win him over."
+  },
+  {
+   "headline": "Around the Book World: Monday, November 9, 2026",
+   "url": "https://publishingperspectives.com/2026/11/around-the-book-world-monday-november-9-2026/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-11-09",
+   "summary": "Publishing Perspectives' weekly roundup highlights Google's expansion of Gemini Notebook, which now makes hundreds of textbooks available to students at no charge. The collection includes titles from OpenStax, Open Textbook Library, and S Chand Publishing, letting students use Gemini's AI to explore content, ask questions, and generate study materials with inline citations."
+  },
+  {
+   "headline": "India's 'First AI Scam': How A Library Book Purchase In TN Triggered A Political Row",
+   "url": "https://www.oneindia.com/chennai/tamil-nadus-first-ai-scam-how-a-library-book-purchase-triggered-a-political-row-between-tvk-and-8254793.html",
+   "outlet": "Oneindia",
+   "published": "2026-11-09",
+   "summary": "Oneindia covers the Tamil Nadu political row over AI-generated books purchased for public libraries. The TVK government accuses the previous DMK regime of buying over 1,800 titles with fabricated author names, calling it \"India's first AI scam.\" The DMK denies the charge and has called for the procurement documents to be made public."
+  }
+ ]
+}

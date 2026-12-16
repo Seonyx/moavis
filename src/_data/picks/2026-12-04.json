@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-04",
+ "picks": [
+  {
+   "headline": "AI detector Pangram raises $50M from a16z, months after a $9M round",
+   "url": "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection",
+   "outlet": "TNW",
+   "published": "2026-12-03",
+   "summary": "AI-detection startup Pangram has raised a $50M Series A led by Andreessen Horowitz, valuing the company at $250M — up from roughly $50M in July. The New York firm, whose software marks text as human, AI-assisted or AI-generated, will put the funds toward detection across text, images and video."
+  },
+  {
+   "headline": "Can Archives Remain Open in the Age of AI?",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "outlet": "Public Seminar",
+   "published": "2026-12-03",
+   "summary": "The New School's digital archives have been repeatedly knocked offline by AI harvesting bots scraping heritage materials to train large language models. The outages have forced researchers to book on-site appointments, raising hard questions about how archivists balance open access against aggressive automated crawling."
+  },
+  {
+   "headline": "Elsevier Journals Investigate and Retract Letters After Author Publishes 137 in Nine Months",
+   "url": "https://casrai.org/news/retraction-watch-author-137-letters-to-editor-100-journals-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-03",
+   "summary": "Two Elsevier journals have retracted letters and opened integrity reviews after a Chandigarh University professor published 137 letters to the editor across 108 journals in nine months. Pangram's AI detector scored all four letters in one journal at 100% AI-written, despite declarations that no generative AI tools were used."
+  },
+  {
+   "headline": "South Burlington Public Library begins to grapple with artificial intelligence",
+   "url": "https://www.vtcng.com/otherpapersbvt/news/local_news/south-burlington-public-library-begins-to-grapple-with-artificial-intelligence/article_f479b563-0040-4a6b-9f13-de574a66dac1.html",
+   "outlet": "vtcng.com",
+   "published": "2026-12-03",
+   "summary": "A public library in South Burlington, Vermont, is beginning to work through how to respond to artificial intelligence.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI is remaking journalism in its own image",
+   "url": "https://www.crikey.com.au/2026/12/03/ai-journalism-news-media-pink-slop/",
+   "outlet": "Crikey",
+   "published": "2026-12-03",
+   "summary": "Pew Research data suggests detection tools found signs of AI authorship in roughly a third of English-language webpages published since ChatGPT's launch. The piece argues that \"pink slop\" — AI-generated ersatz news feeds — is displacing real journalism and reshaping how information is manufactured and found."
+  },
+  {
+   "headline": "Australia's planned AI copyright shake-up in doubt as Coalition declares it's 'not convinced'",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+   "outlet": "the Guardian",
+   "published": "2026-12-03",
+   "summary": "The Coalition has said big AI \"hasn't made a convincing case\" to change Australian copyright law, casting doubt on Labor's draft legislation, which will now not be released until early 2027. Copyright is proving the thorniest plank amid strong campaigns from creative and artists' groups."
+  },
+  {
+   "headline": "'Disbelief and anger': Cartoonists rally against AI copyright changes",
+   "url": "https://thepoint.com.au/new/261204-disbelief-and-anger-cartoonists-rally-against-ai-copyright-changes",
+   "outlet": "The Point",
+   "published": "2026-12-03",
+   "summary": "More than 400 cartoonists and comic artists have signed an open letter urging the Albanese government not to weaken copyright protections for Australian creatives. Artists say they've been left in the dark about proposed changes to laws affecting their livelihoods."
+  },
+  {
+   "headline": "Government urged to appoint copyright watchdog and force AI firms to reveal training data",
+   "url": "https://www.thebookseller.com/news/government-urged-to-appoint-copyright-watchdog-and-force-ai-firms-to-reveal-training-data",
+   "outlet": "The Bookseller",
+   "published": "2026-12-03",
+   "summary": "A University of Cambridge report has called on the UK government to force AI companies to provide \"granular details\" of the data used to train their models, and to appoint a copyright watchdog."
+  },
+  {
+   "headline": "Pangram Raises $50 Million Series A Led by a16z",
+   "url": "https://wisevoter.com/world/us/2026/12/03/pangram-raises-50-million-series-a-ai-detection",
+   "outlet": "Wisevoter",
+   "published": "2026-12-03",
+   "summary": "Pangram, the AI-detection startup founded by Stanford classmates, announced a $50M Series A led by a16z with FirstMark, Menlo Ventures, Haystack and ScOp Venture Capital participating. The funding will accelerate research on more advanced detection models used by platforms like Substack and NewsGuard to separate AI-generated from human writing."
+  },
+  {
+   "headline": "LinkedIn's AI Post Problem Persists: 42% of Content Flagged as Machine-Written Despite Crackdown",
+   "url": "https://finance.biggo.com/news/7009d703-ff0e-406c-8d88-4deb4172d060",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-03",
+   "summary": "GPTZero found roughly 40% of LinkedIn posts published between May and October were entirely AI-generated, with the share climbing to 42% in July despite a new \"seems like AI slop\" reporting button. Rival detector Pangram reached a similar conclusion, while LinkedIn says it has cut views of AI-slop posts by about 40% since April."
+  },
+  {
+   "headline": "AI Detection Startup Pangram Raises $50M Series A Led by a16z",
+   "url": "https://en.wowtale.net/2026/12/04/236264/",
+   "outlet": "Wowtale",
+   "published": "2026-12-03",
+   "summary": "Pangram raised a $50M Series A led by a16z to advance its AI-detection models.",
+   "headline_only": true
+  },
+  {
+   "headline": "Pangram Raises $50M in Series A Funding",
+   "url": "https://www.finsmes.com/2026/12/pangram-raises-50m-in-series-a-funding.html",
+   "outlet": "FinSMEs",
+   "published": "2026-12-03",
+   "summary": "Pangram, a New York-based AI detection platform, raised a $50M Series A led by a16z to train more advanced detection models across text, image and video. The company says it is expanding adoption with peer-reviewed journals, book publishers and recruiting teams."
+  },
+  {
+   "headline": "AI detection start-up Pangram raises $50m in round led by A16z",
+   "url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+   "outlet": "Silicon Republic",
+   "published": "2026-12-03",
+   "summary": "Pangram Labs, founded in New York in 2023 by Max Spero and Bradley Emi, has raised $50m in a Series A led by A16z to push its AI-detection work across text, images and video. The company claims its text checker is \"ranked the most accurate AI detector by independent researchers\" and distinguishes fully AI-generated work from AI-assisted writing."
+  },
+  {
+   "headline": "Pangram Raises $50 Million Series A Led by Andreessen Horowitz",
+   "url": "https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz",
+   "outlet": "VentureBeat",
+   "published": "2026-12-03",
+   "summary": "Pangram raised a $50M Series A led by Andreessen Horowitz.",
+   "headline_only": true
+  },
+  {
+   "headline": "Literary agents need a united approach on AI detection",
+   "url": "https://www.thebookseller.com/comment/literary-agents-need-united-approach-on-ai-detection",
+   "outlet": "The Bookseller",
+   "published": "2026-12-04",
+   "summary": "A Bookseller comment piece argues that literary agents should adopt a united approach to AI detection.",
+   "headline_only": true
+  },
+  {
+   "headline": "Pangram Raises $50 Million in Series A Funding Led by Andreessen Horowitz",
+   "url": "https://www.citybiz.co/article/941586/pangram-raises-50-million-in-series-a-funding-led-by-andreessen-horowitz/",
+   "outlet": "citybiz",
+   "published": "2026-12-03",
+   "summary": "Pangram, an AI research and detection company, has raised $50M in Series A financing led by a16z to advance detection models across text, images and video. The company is expanding its work with peer-reviewed journals, book publishers and recruiting teams to evaluate submissions for AI usage."
+  },
+  {
+   "headline": "'Not fair or ethical': RMIT font protects Australian writers from AI crawlers",
+   "url": "https://www.theaustralian.com.au/business/technology/not-fair-or-ethical-rmit-font-protects-australian-writers-from-ai-crawlers/news-story/a9dbc7028b60a968ff63cc63a7c92a9a",
+   "outlet": "The Australian",
+   "published": "2026-12-03",
+   "summary": "Researchers at RMIT have developed a font designed to protect Australian writers' work from AI crawlers.",
+   "headline_only": true
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "date": "2026-11-26",
+ "picks": [
+  {
+   "headline": "AI Detector vs Plagiarism Checker: What's the Difference?",
+   "url": "https://www.analyticsinsight.net/artificial-intelligence/ai-detector-vs-plagiarism-checker-whats-the-difference",
+   "outlet": "Analytics Insight",
+   "published": "2026-11-25",
+   "summary": "An AI detector flags language patterns that suggest machine-generated text, while a plagiarism checker matches wording against existing sources. The piece explains how the two tools complement each other — a document can pass one and fail the other — and cautions that neither should be treated as final proof of who wrote something."
+  },
+  {
+   "headline": "Court gives little weight to expert evidence due to concerns about AI use",
+   "url": "https://www.hsfkramer.com/notes/litigation/2026-11/court-gives-little-weight-to-expert-evidence-due-to-concerns-about-ai-use",
+   "outlet": "HSF Kramer",
+   "published": "2026-11-25",
+   "summary": "A court has reportedly given little weight to expert evidence amid concerns that AI was used in its preparation.",
+   "headline_only": true
+  },
+  {
+   "headline": "Giving it away: authors denounce AI copyright cave-in",
+   "url": "https://www.canberratimes.com.au/story/9398083/giving-it-away-authors-denounce-ai-copyright-cave-in/",
+   "outlet": "The Canberra Times",
+   "published": "2026-11-25",
+   "summary": "Three Australian Booker Prize winners — Peter Carey, Richard Flanagan and Tom Keneally — have condemned a parliamentary committee's recommendations that would weaken copyright protections to ease AI model training. The authors say their novels and dozens of other books have already been \"slurped\" into AI training datasets, and warn the prime minister against giving away Australian culture to foreign AI firms."
+  },
+  {
+   "headline": "Giving it away: authors denounce AI copyright cave-in",
+   "url": "https://www.standard.net.au/story/9398083/giving-it-away-authors-denounce-ai-copyright-cave-in/",
+   "outlet": "The Standard",
+   "published": "2026-11-25",
+   "summary": "Three Australian Booker Prize winners — Peter Carey, Richard Flanagan and Tom Keneally — have condemned a parliamentary committee's recommendations that would weaken copyright protections to ease AI model training, saying their novels and other books have already been \"slurped\" into AI training datasets."
+  },
+  {
+   "headline": "Type – AI Writing Studio for Authors, Story Notes & Inline Editing",
+   "url": "https://quasa.io/video/type-ai-writing-studio-for-authors-story-notes-inline-editing",
+   "outlet": "Quasa.io",
+   "published": "2026-11-25",
+   "summary": "Type is an AI writing and editing studio built for long-form creative work — books, novels and screenplays. It pairs a draft with an AI chat assistant that draws on manuscript context and story notes, letting authors generate passages, revise selected text, and accept or reject edits."
+  },
+  {
+   "headline": "Kleo – LinkedIn Content Platform, AI Post Creation & Publishing Tools",
+   "url": "https://quasa.io/video/kleo-linkedin-content-platform-ai-post-creation-publishing-tools",
+   "outlet": "Quasa.io",
+   "published": "2026-11-25",
+   "summary": "Kleo is an AI content platform for professionals who publish on LinkedIn, combining a knowledge base, templates, a chat interface and scheduling to draft and refine posts. It also bundles graphic generation, analytics and weekly coaching."
+  },
+  {
+   "headline": "BYU Pulls Paris Twins' Memoir Over AI Writing Claims",
+   "url": "https://hoodline.com/2026/11/provo-twin-influencers-faith-memoir-pulled-from-byu-store-over-ai-claims/",
+   "outlet": "Hoodline",
+   "published": "2026-11-25",
+   "summary": "A memoir by French twin influencers Samuel and Ruben Paris has been pulled from BYU's campus store after podcast hosts claimed AI-detection software flagged 86% of its 80,000 words as machine-written. The authors say they used ChatGPT and Google Translate to organise and translate their journals — not to generate the book — while researchers caution that AI detectors can't reliably distinguish AI writing from human work edited with AI help."
+  },
+  {
+   "headline": "Scanner AI Introduces ScanGo 2 for AI Detection and Human-Like Content Creation",
+   "url": "https://www.openpr.com/news/4700369/scanner-ai-introduces-scango-2-for-ai-detection-and-human-like",
+   "outlet": "OpenPR",
+   "published": "2026-11-25",
+   "summary": "Scanner AI has launched ScanGo 2, the language model behind its AI Detector and Humanizer platform, aimed at content teams that need to identify AI-generated writing and refine assisted drafts for publishing. The tool recognises patterns from GPT, Claude and Gemini, then lets users polish tone and readability in the same workflow."
+  },
+  {
+   "headline": "Book cover with AI images goes unnoticed by publisher, but not by readers",
+   "url": "https://janefriedman.com/book-cover-with-ai-images-goes-unnoticed-by-publisher-but-not-by-readers/",
+   "outlet": "Jane Friedman",
+   "published": "2026-11-25",
+   "summary": "Readers spotted AI-generated images on a book cover that the publisher failed to notice, prompting the authors to thank those who flagged it and say they may ask the publisher for cover project files going forward.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI less likely to harm human creative works than many believe, argues Christopher Jon Sprigman",
+   "url": "https://www.law.nyu.edu/news/ideas/christopher-sprigman-market-dilution-science",
+   "outlet": "NYU Law",
+   "published": "2026-11-25",
+   "summary": "NYU law professor Christopher Jon Sprigman argues the \"market dilution\" theory — that AI-generated books will flood the market and devalue human writing — doesn't fit copyright law, in a Science article with co-authors Pamela Samuelson and Abhishek Nagaraj. He predicts a future of hybrid human-AI productions rather than total replacement, and says that if market dilution is a real harm, Congress, not the courts, should address it."
+  },
+  {
+   "headline": "Fake Books in Tamil Nadu Libraries Point to a Deeper Institutional Rot",
+   "url": "https://frontline.thehindu.com/books/tamil-nadu-library-scam-ai-fake-books-corruption/article71741878.ece",
+   "outlet": "Frontline",
+   "published": "2026-11-25",
+   "summary": "An exposé by Tamil writer Perumal Murugan has revealed hundreds of spurious, AI-generated books — with fictitious authors, sham translations and questionable ISBNs — procured for Tamil Nadu's public libraries at inflated prices. Nearly 1,800 books allegedly came from a single unknown publisher, and the Directorate of Public Libraries has reportedly ordered the removal of over 70,000 such books across the state while an anti-corruption investigation proceeds."
+  },
+  {
+   "headline": "Eight Books by National Bestselling Author William Elliott Hazelgrove to Be Compensated Under Anthropic Settlement",
+   "url": "https://www.24-7pressrelease.com/press-release/540814/eight-books-by-national-bestselling-author-william-elliott-hazelgrove-to-be-compensated-under-anthropic-settlement",
+   "outlet": "24-7 Press Release",
+   "published": "2026-11-25",
+   "summary": "National bestselling author William Elliott Hazelgrove expects compensation for eight of his books under the $1.5 billion Bartz v. Anthropic settlement, after finding them in the settlement's public database of works Anthropic downloaded from Library Genesis and the Pirate Library Mirror. He wants the publishing industry and AI firms to confront how much say authors should have when their work is acquired for training — and how they should be paid."
+  },
+  {
+   "headline": "IFWG and IPI Comics put their ban on AI-made work into contracts",
+   "url": "https://tomorrowspublisher.today/news/independent-speculative-fiction-presses-ban-ai-made-work-and-restrict-training-u-c0f94490c251/",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-11-25",
+   "summary": "IFWG Publishing and IPI Comics have written a ban on AI-made work into their contracts, pledging to reject text and images made or augmented by generative AI and to never knowingly supply published work to model developers. Managing director Gerry Huntman says AI-assisted submissions are consuming editors' time, while Candlemark & Gleam similarly asks authors to certify they didn't use AI to produce manuscripts."
+  },
+  {
+   "headline": "Liberal Party Confirms Jess Wilson's Tribute to Molly Meldrum Was Drafted Using AI",
+   "url": "https://news.ssbcrack.com/liberal-party-confirms-jess-wilsons-tribute-to-molly-meldrum-was-drafted-using-ai/",
+   "outlet": "SSBCrack News",
+   "published": "2026-11-25",
+   "summary": "The Victorian Liberal party has confirmed that opposition leader Jess Wilson's condolence statement for music figure Molly Meldrum was drafted with AI assistance, after a Pangram assessment rated the 177-word tribute 100% AI-authored. The party says a staff member fact-checked and edited the draft, which was assembled using search tools and AI, before Wilson approved it."
+  },
+  {
+   "headline": "Generative AI and Influencers navigating copyright in the age of synthetic content",
+   "url": "https://www.medianews4u.com/generative-ai-and-influencers-navigating-copyright-in-the-age-of-synthetic-content/",
+   "outlet": "MediaNews4U",
+   "published": "2026-11-25",
+   "summary": "A piece examines how generative AI is shaking the foundations of copyright law's human-authorship requirement, as influencers use LLMs for captions, translations and synthetic \"virtual influencer\" personas. It walks through the input and output sides of the debate — from training-data fair use to who owns AI-generated work — and how jurisdictions from India to China are diverging on AI-assisted authorship."
+  },
+  {
+   "headline": "New £11.6 million innovation cluster to grow UK publishing from the North East",
+   "url": "https://newsroom.northumbria.ac.uk/pressreleases/new-11-pounds-6-pence-million-innovation-cluster-to-grow-uk-publishing-from-the-north-east-3483891",
+   "outlet": "Northumbria University",
+   "published": "2026-11-25",
+   "summary": "UKRI has awarded £6.75 million to UK Publishing Futures, a five-year publishing innovation cluster led by Northumbria University, with total investment reaching £11.6 million. The cluster will help global publishers test how AI can support their work while better protecting creators' rights, and unlock new routes into publishing careers and funding for North East writers and creative businesses."
+  },
+  {
+   "headline": "'Keep it human': James McAvoy describes using AI for audio as 'food without calories'",
+   "url": "https://www.thebookseller.com/news/keep-it-human-james-mcavoy-describes-using-ai-for-audio-as-food-without-calories",
+   "outlet": "The Bookseller",
+   "published": "2026-11-25",
+   "summary": "Actor James McAvoy has criticised the use of AI for audiobook narration, likening it to \"food without calories\" in a call to keep audio human.",
+   "headline_only": true
+  },
+  {
+   "headline": "Society of Authors to form AI focus group to work on new charter",
+   "url": "https://www.thebookseller.com/news/society-of-authors-to-form-ai-focus-group-to-work-on-new-charter",
+   "outlet": "The Bookseller",
+   "published": "2026-11-25",
+   "summary": "The Society of Authors is forming an AI focus group to work on a new charter addressing AI's impact on writers.",
+   "headline_only": true
+  }
+ ]
+}

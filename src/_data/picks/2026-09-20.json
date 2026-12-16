@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-20",
+ "picks": [
+  {
+   "headline": "AI scraping is theft, admits a Microsoft exec",
+   "url": "https://www.techbrew.com/stories/openai-new-york-times-copyright-labor-theft",
+   "outlet": "Tech Brew",
+   "published": "2026-09-19",
+   "summary": "Unsealed filings in The New York Times' copyright suit against OpenAI and Microsoft quote Microsoft's director of applied science, Brent Hecht, describing AI training on scraped content as \"the largest theft of labor in human history.\" A separate 2024 presentation reportedly warned the strategy could trigger a \"doom loop\" that degrades both model performance and the open web. Microsoft characterized the remarks as personal views, not company policy."
+  },
+  {
+   "headline": "The largest theft of labor in human history: Court docs reveal Microsoft exec predicted AI 'doom loops' could hollow out the internet",
+   "url": "https://www.pcgamer.com/software/ai/the-largest-theft-of-labor-in-human-history-court-docs-reveal-microsoft-exec-predicted-ai-doom-loops-could-hollow-out-the-internet/",
+   "outlet": "PC Gamer",
+   "published": "2026-09-19",
+   "summary": "Court documents in the NYT–OpenAI/Microsoft case reveal a Microsoft executive's internal warnings that AI scraping constituted an \"astonishing theft of unprecedented proportions\" and that AI-generated content could set off \"doom loops\" hollowing out the internet. The piece frames the filings as undercutting the companies' fair-use defense."
+  },
+  {
+   "headline": "Good news: Half consume local news daily. Bad news: Only 14% will pay for it.",
+   "url": "https://www.editorandpublisher.com/stories/good-news-half-of-americans-consume-local-news-daily-bad-news-only-14-pay-for-it,263613",
+   "outlet": "Editor & Publisher",
+   "published": "2026-09-19",
+   "summary": "Medill's third annual Local News Initiative survey finds 54% of Chicago-area adults follow local news daily and smartphone use continues to climb, but the share who have ever paid for local news fell from 19% in 2024 to 14% this year. The findings point to a widening gap between demand for local journalism and publishers' ability to monetize it."
+  },
+  {
+   "headline": "ChatGPT comes to Microsoft Word with a major desktop expansion",
+   "url": "https://www.absolutegeeks.com/tech-news/chatgpt-comes-to-microsoft-word-with-a-major-desktop-expansion/",
+   "outlet": "Absolute Geeks",
+   "published": "2026-09-19",
+   "summary": "OpenAI has released ChatGPT as an official Office add-in in the Microsoft Marketplace, bringing the chatbot directly into Word's sidebar for drafting from notes, summarizing open documents, and rewriting passages. The add-in is available to ChatGPT Business users, with third-party reports indicating it may also be reaching free accounts."
+  },
+  {
+   "headline": "The Rise of Parasite Authors",
+   "url": "https://www.theatlantic.com/technology/2026/09/ai-authors-impersonating-writers-amazon/688709/",
+   "outlet": "The Atlantic",
+   "published": "2026-09-19",
+   "summary": "The Atlantic's AI Watchdog investigation documents how AI-generated books are being attached to real authors' Amazon profiles — sometimes in entirely different genres, sometimes near-duplicate editions of existing titles — to siphon sales and confuse readers. Authors describe removal as a complaint-driven whack-a-mole, with Amazon's largely automatic profile system leaving them to police their own pages."
+  }
+ ]
+}

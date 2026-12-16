@@ -1,0 +1,90 @@
+{
+ "date": "2026-10-03",
+ "picks": [
+  {
+   "headline": "Copyright fees to flow back to Australian creators under new CommBank AI agreement",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/10/commbank-ai-copyright-fees-creators.html",
+   "outlet": "CommBank",
+   "published": "2026-10-02",
+   "summary": "Commonwealth Bank has become the first major Australian bank to sign a Copyright Agency Business Licence covering the use of eligible Australian news content in workplace generative AI tools. Licence fees will flow back to creators and publishers, though the agreement does not permit licensed content to be used to train, create or improve an AI model."
+  },
+  {
+   "headline": "35% of Web Pages Published Since ChatGPT Show Signs of AI Writing",
+   "url": "https://whatstrending.com/35-of-web-pages-published-since-chatgpt-show-signs-of-ai-writing/",
+   "outlet": "What's Trending",
+   "published": "2026-10-02",
+   "summary": "A Pew Research Center study of 490,000 English-language webpages found signs of AI authorship across 35% of pages published after ChatGPT launched, and about 10% of the full July 2026 sample showed meaningful AI involvement. Pew cautions that detection models can misclassify both human and machine text, and that paywalled or login-only pages are underrepresented in the sample."
+  },
+  {
+   "headline": "Google tells sites to manually factcheck all AI content before publishing",
+   "url": "https://ppc.land/google-tells-sites-to-manually-factcheck-all-ai-content-before-publishing/",
+   "outlet": "PPC Land",
+   "published": "2026-10-02",
+   "summary": "Google rewrote the accuracy section of its Search Central guidance on generative AI content on October 1, adding three sentences explaining why language models produce errors. The page now says it is \"critical\" to manually factcheck and review all AI-generated content — from article text to page titles and image descriptions — before publishing."
+  },
+  {
+   "headline": "Will AI make corporate communication sound the same?",
+   "url": "https://phys.org/news/2026-10-ai-corporate-communication.html",
+   "outlet": "Phys.org",
+   "published": "2026-10-02",
+   "summary": "A Binghamton University-led study of public company earnings calls found that AI-assisted prepared presentations sound increasingly alike, while live Q&A sessions stayed distinct. The researchers linked stylistic convergence to more negative initial market reactions, since investors read boilerplate language as less informative."
+  },
+  {
+   "headline": "'Madagascar Has Nothing to Do With the Industrial Revolution': A Professor's Hidden AI Test Caught 32 of 35 Students",
+   "url": "https://dailydot.com/madagascar-has-nothing-to-do-with-the-industrial-revolution-a-professors-hidden-ai-test-caught-32-of-35-students-and-the-thread-is-not-sympathetic/",
+   "outlet": "Daily Dot",
+   "published": "2026-10-02",
+   "summary": "A professor at Alcorn State University embedded a hidden white-font instruction in a midterm prompt asking students to insert \"Madagascar\" nonsensically into their responses. 32 of 35 students submitted AI-generated essays containing the word — a prompt-injection tactic that caught students who never reread the chatbot's output."
+  },
+  {
+   "headline": "How to Make an AI Essay Sound More Human",
+   "url": "https://ventureburn.com/how-to-make-an-ai-essay-sound-more-human/",
+   "outlet": "Ventureburn",
+   "published": "2026-10-02",
+   "summary": "A guide to making AI-generated essays read as human argues that swapping synonyms isn't enough — the draft must be treated as raw material and restructured around the writer's own reasoning. It notes AI prose tends toward uniform sentence lengths and a predictable claim–example–restatement rhythm, while human writing varies emphasis and structure."
+  },
+  {
+   "headline": "Will AI Make Corporate Communication Sound the Same?",
+   "url": "https://www.newswise.com/articles/will-ai-make-corporate-communication-sound-the-same",
+   "outlet": "Newswise",
+   "published": "2026-10-02",
+   "summary": "A Binghamton University-led study of public company earnings calls found that AI-assisted prepared presentations sound increasingly alike, while live Q&A sessions stayed distinct. The researchers linked stylistic convergence to more negative initial market reactions, since investors read boilerplate language as less informative."
+  },
+  {
+   "headline": "AAP, Authors Guild Applaud Decision in ROSS Copyright Infringement Case",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101414-aap-authors-guild-applaud-decision-in-ross-copyright-infringement-case.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-02",
+   "summary": "The Association of American Publishers and the Authors Guild both applauded the Third Circuit's ruling in Thomson Reuters v. ROSS, which found ROSS's copying of Westlaw headnotes was not fair use — the first time an appeals court ruled an AI company's unauthorized copying wasn't protected. Both groups emphasized that the decision bolsters the licensing market for AI training."
+  },
+  {
+   "headline": "Human Touch Emerges as Premium in AI Age",
+   "url": "https://www.chosun.com/english/national-en/2026/10/03/XBZGWL5BC5FUJJKMVZ7F7MHWSU/",
+   "outlet": "The Chosun Daily",
+   "published": "2026-10-02",
+   "summary": "A Chosun Daily piece argues that a human touch is emerging as a premium quality as AI-generated content becomes ubiquitous.",
+   "headline_only": true
+  },
+  {
+   "headline": "Sakana AI's AI Scientist lands in Nature after peer review",
+   "url": "https://aiweekly.co/alerts/sakana-ais-ai-scientist-lands-in-nature-after-peer-review",
+   "outlet": "AI Weekly",
+   "published": "2026-10-02",
+   "summary": "Sakana AI's \"AI Scientist-v2\" system has been written up in Nature after its AI-generated paper passed blind human peer review at an ICLR 2025 workshop, scoring 6.33 — higher than 55% of human-authored papers. The system runs the full research loop from idea generation to writing the manuscript in LaTeX, though its authors acknowledge it still produces naive ideas and hallucinated citations."
+  },
+  {
+   "headline": "52% of professionals delete cold outreach unread, Firmable finds",
+   "url": "https://ppc.land/52-of-professionals-delete-cold-outreach-unread-firmable-finds/",
+   "outlet": "PPC Land",
+   "published": "2026-10-02",
+   "summary": "Firmable's survey of 1,009 professionals found 82% delete cold business messages on sight or after a skim. Notably, a third of respondents use AI to help write their own outreach even while most distrust the AI-written messages they receive; relevance and usefulness decide replies far more than whether a human typed them."
+  },
+  {
+   "headline": "9th Circuit Affirms Dismissal Of DMCA Claims Over AI-Generated Code",
+   "url": "https://www.mealeys.com/mealeys/mealeys-intellectual-property/articles/2533277/9th-circuit-affirms-dismissal-of-dmca-claims-over-ai-generated-code",
+   "outlet": "Mealey's",
+   "published": "2026-10-02",
+   "summary": "A Ninth Circuit panel affirmed a California judge's dismissal of coders' claims that Microsoft and GitHub violated the DMCA by using AI tools to generate code. The panel found that generating new code without attribution could not support a claim that the companies removed copyright management information."
+  }
+ ]
+}

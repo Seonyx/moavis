@@ -1,0 +1,100 @@
+{
+ "date": "2026-10-23",
+ "picks": [
+  {
+   "headline": "Library and Archives Canada cracking down on AI books amid copyright threats",
+   "url": "https://globalnews.ca/news/12111768/canada-artificial-intelligence-books-copyright/",
+   "outlet": "Global News",
+   "published": "2026-10-22",
+   "summary": "Library and Archives Canada has updated its ISBN policy to limit registrations for AI-generated books, requiring publishers to declare that a work was \"written by a human author.\" AI may be used only for limited support tasks such as brainstorming or grammar, and Canadian author and publisher groups applauded the change as a first step toward stronger protections."
+  },
+  {
+   "headline": "Nearly 300 authors sue Meta over AI training",
+   "url": "https://www.neoteo.com/en/nearly-300-authors-sue-meta-over-ai-training",
+   "outlet": "NeoTeo",
+   "published": "2026-10-22",
+   "summary": "Nearly 300 authors filed five individual copyright complaints against Meta on Oct. 19 in the Northern District of California. The Winspear complaint names 60 plaintiffs and lays out four counts covering alleged digital-copy use, Project Vellum book scanning, torrent distribution, and copyright-management information."
+  },
+  {
+   "headline": "Prix Pascal: New French literature prize launched for books co-written with AI",
+   "url": "https://www.euronews.com/2026/10/22/prix-pascal-new-french-literature-prize-launched-for-books-co-written-with-ai",
+   "outlet": "Euronews",
+   "published": "2026-10-22",
+   "summary": "The Prix Pascal de Littérature IA has launched in France, openly encouraging AI-assisted writing amid weeks of controversy over AI use in literary prizes. Entrants must submit a manuscript plus a technical dossier describing the algorithmic assistance used; the prize offers publication support rather than cash."
+  },
+  {
+   "headline": "FlipHTML5's AI Novel Creator Supports Prompt and File-Based Generation",
+   "url": "https://www.whatech.com/og/graphics/blog/1020921-fliphtml5-s-ai-novel-creator-supports-prompt-and-file-based-generation.html",
+   "outlet": "WhaTech",
+   "published": "2026-10-23",
+   "summary": "FlipHTML5 has introduced an AI novel creator that turns a topic description or an uploaded draft into a structured digital novel, automating chapter organization and layout. Writers can prompt or upload a file to get an outline, page-flipping design, and reader analytics, with the option to refine the result manually."
+  },
+  {
+   "headline": "Literary World Once Insisted on Human-Written Novels... Now Comes an Award for AI-Written Novels",
+   "url": "https://www.asiae.co.kr/en/article/2026102213544111031",
+   "outlet": "Asia Economy",
+   "published": "2026-10-22",
+   "summary": "A new literary award for AI-written novels has launched, a marked shift from an era when the literary world insisted on human authorship.",
+   "headline_only": true
+  },
+  {
+   "headline": "New literary prize launched for books 'written with AI'",
+   "url": "https://news.abs-cbn.com/news/world/2026/10/22/new-literary-prize-launched-for-books-written-with-ai-1147",
+   "outlet": "ABS-CBN News",
+   "published": "2026-10-22",
+   "summary": "A new literary prize has been launched for books \"written with AI,\" as awards for AI-assisted work begin to proliferate following the recent prize controversies.",
+   "headline_only": true
+  },
+  {
+   "headline": "How AI writing detectors have created a new era of literary suspicion",
+   "url": "https://www.wishtv.com/news/entertainment-news/authors-fight-back-against-ai-accusations-and-faulty-detection-tools/",
+   "outlet": "WISH-TV",
+   "published": "2026-10-22",
+   "summary": "The Caine Prize win by Zimbabwean author Simbarashe Kundizeza became the newest front in a literary war over AI writing after the detector Pangram flagged nearly his entire story as AI-generated, a claim he denied. The piece catalogs a year of suspected-AI scandals across publishing and prizes, and how detectors with erratic accuracy have come to police literary authenticity."
+  },
+  {
+   "headline": "Manuscript Partners Launches Book Writing and Publishing Service for EB-1A Visa Applicants",
+   "url": "https://www.openpr.com/news/4669337/manuscript-partners-launches-book-writing-and-publishing",
+   "outlet": "OpenPR",
+   "published": "2026-10-22",
+   "summary": "Manuscript Partners, a ghostwriting and publishing firm, has launched a service to help EB-1A extraordinary-ability visa applicants write and publish books documenting their expertise. The firm combines structured interviews with AI-assisted writing calibrated to each author's voice, handling editing, design, ISBN registration, and distribution through its Apateon Press imprint."
+  },
+  {
+   "headline": "AI traces found in manuscript files of Prix Goncourt contender",
+   "url": "https://mbiz.heraldcorp.com/article/10911375",
+   "outlet": "The Herald Business",
+   "published": "2026-10-22",
+   "summary": "Quebec publisher Les Éditions du Boréal confirmed that AI was used in the writing of Thélyson Orélien's \"C'était ça ou mourir,\" finding \"traces of AI tags\" in the metadata of certain documents. Boréal severed ties with the author, who continues to deny using AI; the novel had already been dropped from the Prix Goncourt longlist in September."
+  },
+  {
+   "headline": "Quebec Publisher Les Éditions du Boréal Drops Thélyson Orélien After Finding Evidence of AI Use",
+   "url": "https://lunch.publishersmarketplace.com/2026/10/quebec-publisher-les-editions-du-boreal-drops-thelyson-orelien-after-finding-evidence-of-ai-use/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-10-22",
+   "summary": "Les Éditions du Boréal dropped author Thélyson Orélien after finding evidence of AI use in early versions of his prize-winning novel \"C'était ça ou mourir.\" The publisher said new information confirmed AI was used in the writing process despite Orélien's repeated denials."
+  },
+  {
+   "headline": "The \"Prix Pascal\" is open for unpublished works of fiction in French, \"co-written with\" AI",
+   "url": "https://www.facebook.com/abscbnNEWS/posts/the-prix-pascal-is-open-for-unpublished-works-of-fiction-in-french-co-written-wi/1731453775696538/",
+   "outlet": "Facebook (ABS-CBN News)",
+   "published": "2026-10-22",
+   "summary": "The Prix Pascal is open for unpublished works of fiction in French co-written with AI, inviting manuscripts created in collaboration with machines.",
+   "headline_only": true
+  },
+  {
+   "headline": "Publisher drops Canadian-Haitian prize-winning author after investigation finds he used AI to write debut novel",
+   "url": "https://images.dawn.com/news/1196039/publisher-drops-canadian-haitian-prize-winning-author-after-investigation-finds-he-used-ai-to-write-debut-novel",
+   "outlet": "Images (Dawn)",
+   "published": "2026-10-22",
+   "summary": "Les Éditions du Boréal ended its relationship with Haitian-Canadian author Thélyson Orélien after an external analysis found traces of AI markers in the metadata of his debut novel \"C'était ça ou mourir.\" The publisher said it would not reprint the novel or publish future works by Orélien."
+  },
+  {
+   "headline": "Thélyson Orélien's Canadian publisher 'cuts ties' over AI allegations",
+   "url": "https://www.thebookseller.com/news/thelyson-oreliens-canadian-publisher-cuts-ties-over-ai-allegations",
+   "outlet": "The Bookseller",
+   "published": "2026-10-22",
+   "summary": "Thélyson Orélien's Canadian publisher has cut ties with the author over AI allegations involving his novel.",
+   "headline_only": true
+  }
+ ]
+}

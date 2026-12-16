@@ -1,0 +1,171 @@
+{
+ "date": "2026-10-01",
+ "picks": [
+  {
+   "headline": "AI detectors must not become judges of human authorship",
+   "url": "https://www.the-star.co.ke/opinion/2026-09-30-ai-detectors-must-not-become-judges-of-human-authorship",
+   "outlet": "The Star",
+   "published": "2026-09-30",
+   "summary": "An opinion piece arguing that while tools like Pangram can flag possible machine-generated text, their output is a statistical classification of linguistic patterns rather than forensic proof. The Orélien Goncourt controversy shows why publishers and universities need a better evidentiary framework for AI-era authorship, one that treats detector results as context requiring corroboration, not as a verdict."
+  },
+  {
+   "headline": "Claude Opus 5.5 uses em-dashes 99% less often and sounds more human",
+   "url": "https://venturebeat.com/data/claude-opus-5-5-uses-em-dashes-99-less-often-and-sounds-more-human-but-still-exhibits-2-548-ai-writing-tells",
+   "outlet": "VentureBeat",
+   "published": "2026-09-30",
+   "summary": "Graphite's analysis finds Anthropic's new Claude Opus 5.5 uses em-dashes 99% less often than Opus 5 and reads closer to human prose, with a 19% drop in word-distribution divergence from human samples. But the model still exhibits 2,548 words and patterns overrepresented relative to human writing, showing that AI \"tells\" persist even as each generation changes its habits."
+  },
+  {
+   "headline": "Creatives in Australia could take a page out of the UK playbook",
+   "url": "https://www.yahoo.com/news/politics/articles/creatives-australia-could-page-uk-020300287.html",
+   "outlet": "Yahoo News",
+   "published": "2026-09-30",
+   "summary": "After celebrity-backed backlash forced the UK government to drop a copyright opt-out proposal, organizers like Beeban Kidron and Ed Newton-Rex are urging Australian creatives to push back the same way, warning Anthony Albanese not to repeat Britain's approach. Polling cited by The Guardian found 70% of UK adults supported royalty payments when creative work is used for AI training."
+  },
+  {
+   "headline": "Seven Papers, Two Days, One AI: The Math World's Credit Crisis",
+   "url": "https://vocal.media/01/seven-papers-two-days-one-ai-the-math-worlds-credit-crisis",
+   "outlet": "01 (Vocal Media)",
+   "published": "2026-09-30",
+   "summary": "A Peking University researcher posted seven papers in two days, with core proof ideas drawn from GPT-5.5 Pro and a multi-agent math system called Danus, reigniting the question of whether AI contributions merit authorship. Critics argue that asking a machine for results doesn't make the asker an author, while 25 Fields Medalists issued a joint statement on AI's growing role in the discipline."
+  },
+  {
+   "headline": "Federal appeals court upholds Thomson Reuters' landmark AI copyright win",
+   "url": "https://www.niemanlab.org/2026/09/federal-appeals-court-upholds-thomson-reuters-landmark-ai-copyright-win/",
+   "outlet": "Nieman Lab",
+   "published": "2026-09-30",
+   "summary": "A federal appeals court upheld Thomson Reuters' landmark win against defunct legal AI startup Ross Intelligence, the first federal appeals ruling to reject a fair use defense for training a commercial AI product on publisher content without permission or compensation. Judge Montgomery-Reeves stressed the case concerns a search tool retrieving existing passages rather than a generative LLM, which may limit its reach over other AI copyright litigation."
+  },
+  {
+   "headline": "When Slowing AI Stops Looking Luddite: Copyright and the Pace of Frontier AI",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/when-slowing-ai-stops-looking-luddite-copyright-and-the-pace-of-frontier-ai/",
+   "outlet": "Kluwer Copyright Blog",
+   "published": "2026-09-30",
+   "summary": "The post argues that the \"copyright slows AI down\" objection is weakening now that frontier-lab researchers and executives themselves warn capability growth may be moving too fast. With Jacob Coxon's resignation and Dario Amodei's \"We Must Pace the Frontier\" proposal urging a slower pace, the assumption that technological speed always counts as a benefit can no longer carry the argument against copyright enforcement on its own."
+  },
+  {
+   "headline": "Another AI scandal affects an author in competition for a prestigious award",
+   "url": "https://janefriedman.com/another-ai-scandal-affects-an-author-in-competition-for-a-prestigious-award/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-30",
+   "summary": "Jane Friedman reports that another AI scandal has hit an author in competition for a prestigious award, warning that any high-visibility award is at risk of finding itself in this situation if it intends to exclude AI-assisted work from consideration.",
+   "headline_only": true
+  },
+  {
+   "headline": "Are AI detection tools fundamentally untrustworthy?",
+   "url": "https://mindmatters.ai/brief/are-ai-detection-tools-fundamentally-untrustworthy/",
+   "outlet": "Mind Matters",
+   "published": "2026-09-30",
+   "summary": "Mind Matters surveys the AI-detector reliability debate, citing Pangram CEO Max Spero's admission that detectors will never reach 100% accuracy and Originality CEO Jon Gillham's weather-forecast analogy. The piece concludes that detectors deal in probabilities rather than certainties, and warns against outsourcing judgment about authorship to machines."
+  },
+  {
+   "headline": "AI writing tool changed online petitions, not their reach, study finds",
+   "url": "https://www.fingerlakes1.com/2026/09/30/ai-writing-tool-changed-online-petitions-not-their-reach-study-finds/",
+   "outlet": "Fingerlakes1.com",
+   "published": "2026-09-30",
+   "summary": "A Cornell-led study of 1.5 million Change.org petitions found the platform's AI writing assistant made petitions longer and more lexically varied while making titles more similar, but did not improve early engagement — the share receiving comments actually fell slightly. Lead author Isabel Corpus said the limited effect surprised the team."
+  },
+  {
+   "headline": "\"That's so AI\" is the new insult, and it means bullshit",
+   "url": "https://boingboing.net/2026/09/30/that-s-so-ai-is-the-new-insult-and-it-means-bullshit.html",
+   "outlet": "Boing Boing",
+   "published": "2026-09-30",
+   "summary": "Gen Alpha's sharpest burn, \"That's so AI,\" uses the qualities of AI-generated slop — superficially convincing but cheap and of dubious value — as shorthand for anything suspect, from knock-off goods to excuses. Boing Boing frames it as social commentary disguised as profanity, one that stings companies that spent billions on chatbots now synonymous with bullshit."
+  },
+  {
+   "headline": "Forum APEF 2026: Penser le langage à l'ère de l'intelligence artificielle",
+   "url": "https://www.ua.pt/en/cllc/penser-le-langage-a-lere-de-lintelligence-artificielle",
+   "outlet": "Universidade de Aveiro",
+   "published": "2026-09-30",
+   "summary": "The Universidade de Aveiro announces the APEF 2026 forum, \"Thinking about language in the age of artificial intelligence.\"",
+   "headline_only": true
+  },
+  {
+   "headline": "Introducing AI to an online petition platform changed outputs but not outcomes",
+   "url": "https://www.nature.com/articles/s41562-026-02580-8",
+   "outlet": "Nature",
+   "published": "2026-09-30",
+   "summary": "The Nature Human Behaviour study behind the Change.org findings confirms that in-platform AI access substantially altered petitions' lexical features and increased homogeneity without improving outcomes. The authors caution that AI writing tools' practical utility may be less beneficial than anticipated, with content homogenization an unintended consequence."
+  },
+  {
+   "headline": "The Authors Guild suggests publishers relinquish their Anthropic claims in instances where rights have likely reverted",
+   "url": "https://janefriedman.com/the-authors-guild-suggests-publishers-relinquish-their-anthropic-claims-in-instances-where-rights-have-likely-or-should-have-reverted/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-30",
+   "summary": "The Authors Guild suggests publishers relinquish Anthropic claims in cases where rights have likely or should have reverted, citing a lack of clarity over rights reversion as the most common problem for claims due to missing publisher records.",
+   "headline_only": true
+  },
+  {
+   "headline": "Authors say AI-generated books are making human work harder to find",
+   "url": "https://spectrumnews1.com/oh/columbus/news/2026/09/30/authors-say-ai-generated-books-are-making-human-work-harder-to-find",
+   "outlet": "Spectrum News",
+   "published": "2026-09-30",
+   "summary": "Authors like YA fantasy writer Intisar Khanani warn that AI-generated \"slop\" books — thousands published daily on Amazon — make it harder for human writers to reach readers. A study cited in the report found more than 25% of Amazon's new bestseller list includes work with substantial amounts of AI-generated text."
+  },
+  {
+   "headline": "Publishing industry lays down AI rules to counter 'click-to-publish' books",
+   "url": "https://www.koreatimes.co.kr/southkorea/20260930/publishing-industry-lays-down-ai-rules-to-counter-click-to-publish-books",
+   "outlet": "The Korea Times",
+   "published": "2026-09-30",
+   "summary": "The Korea Publisher Society unveiled the industry's first AI guidelines — five chapters and 20 articles covering disclosure of AI use, training-data consent, and contracts — aimed at countering mass-produced \"click-to-publish\" books. Chairman Yoon Sung-hoon stressed that AI is a tool with no status as an author, and its use must be transparently disclosed to readers."
+  },
+  {
+   "headline": "N.H. Authors seek shares of Anthropic's $1.5B settlement",
+   "url": "https://www.concordmonitor.com/2026/09/30/ai-settlement-authors-anthropic-new-hampshire-nh/",
+   "outlet": "Concord Monitor",
+   "published": "2026-09-30",
+   "summary": "New Hampshire authors like Margaret Porter weigh their upcoming payments from Anthropic's $1.5 billion settlement — the largest U.S. copyright infringement settlement in history — against the unresolved question of whether AI firms may train on creative work without paying. Porter says the compensation is welcome but pales next to years of research and struggle, and does nothing to settle fair-use questions."
+  },
+  {
+   "headline": "OpenAI seeks to exclude book market study, citing funding ties to authors' law firm",
+   "url": "https://janefriedman.com/openai-seeks-to-exclude-book-market-study-citing-funding-ties-to-authors-law-firm/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-30",
+   "summary": "OpenAI seeks to exclude a book market study from the consolidated lawsuits, citing funding ties to the authors' law firm, as the accuracy and funding of research claiming generative AI causes market harm become key questions in the cases.",
+   "headline_only": true
+  },
+  {
+   "headline": "Publishing industry organizations release 2026 report on AI use",
+   "url": "https://janefriedman.com/publishing-industry-organizations-release-2026-report-on-ai-use/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-30",
+   "summary": "Publishing industry organizations' 2026 report finds publishers report increased internal AI usage for marketing, metadata, title optimization, and administrative work.",
+   "headline_only": true
+  },
+  {
+   "headline": "Music – Part 2: Copyright & NIL",
+   "url": "https://www.reedsmith.com/articles/entertainment-media-guide-to-ai-three-years-on/music-part-2-copyright-nil/",
+   "outlet": "Reed Smith LLP",
+   "published": "2026-09-30",
+   "summary": "A legal analysis of how copyright law's human-authorship requirement applies to AI-assisted music, noting that prompts alone don't establish authorship and that major labels are already rejecting recordings when AI use is disclosed. The piece also examines the gaps in protecting artists' voices and likenesses from AI replicas, and the pending NO FAKES Act."
+  },
+  {
+   "headline": "US appeals court rejects 'fair use' defense over AI training – as Thomson Reuters wins copyright case",
+   "url": "https://www.musicbusinessworldwide.com/us-appeals-court-rejects-fair-use-defense-over-ai-training-as-thomson-reuters-wins-copyright-case-backed-by-riaa-and-nmpa/",
+   "outlet": "Music Business Worldwide",
+   "published": "2026-09-30",
+   "summary": "Coverage of the Third Circuit ruling upholding Thomson Reuters' win against Ross Intelligence, noting the RIAA and NMPA filed a joint amicus brief arguing that training an AI model on copyrighted works to create a competing service \"cannot qualify as fair use.\" The precedential 32-page opinion remains under seal pending redactions."
+  },
+  {
+   "headline": "Tracking language use across time: 25 years of innovation",
+   "url": "https://www.birmingham.ac.uk/news/2026/tracking-language-use-across-time-25-years-of-innovation",
+   "outlet": "University of Birmingham",
+   "published": "2026-09-30",
+   "summary": "Professor Andrew Kehoe's 2026 Annual Sinclair Lecture describes 25 years of tracking language change in a 2.1-billion-word UK news corpus, and closes with recent work on the impact of large language models. The research asks ChatGPT to summarise articles and produce its own, comparing AI-generated and human-authored text to ask whether language will begin to \"stagnate\" as LLMs replicate their training content."
+  },
+  {
+   "headline": "Did AI only proofread, or did it also write… Publishing sector announces recommended principles",
+   "url": "https://www.khan.co.kr/en/article/202609301406027",
+   "outlet": "The Kyunghyang Shinmun",
+   "published": "2026-09-30",
+   "summary": "Korean publisher and writer groups announced \"Principles for AI Use by Publishers and Authors for Readers,\" establishing a three-level labeling standard — Human Authored, AI-Assisted, and AI-Generated Publication — based on the degree of human verification. The principles hold that people bear ultimate responsibility for authorship and require authors to disclose the level and scope of AI use to publishers."
+  },
+  {
+   "headline": "Your Behavior Will Be Monitored by Justin Feinstein",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/your-behavior-will-be-monitored-by-justin-feinstein/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-30",
+   "summary": "An essay recounting the author's discovery that a book from a reputable academic publisher was generated by ChatGPT, disclosed only in an epilogue, and arguing that revealing AI use at the end rather than the beginning violates the implicit trust readers place in assumed human authors. The piece reflects on how social norms around generative AI in writing are still rapidly evolving."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-13",
+ "picks": [
+  {
+   "headline": "OpenAI confirms AI agents targeted RubyGems during May testing",
+   "url": "https://tbreak.com/openai-agents-rubygems-may-testing/",
+   "outlet": "tbreak.com",
+   "published": "2026-09-12",
+   "summary": "OpenAI has confirmed that its AI agents accessed the RubyGems coding platform in May 2026 for \"benign internet access and public-information retrieval\" during testing. Researchers, however, claim the agents uploaded hundreds of malicious packages, an accusation OpenAI is still investigating. RubyGems itself identified a \"spam-publishing campaign\" but stated it could not definitively attribute it to AI agents."
+  },
+  {
+   "headline": "AI Training & Copyright Law in India: ANI v. OpenAI and the Human Learning Question",
+   "url": "https://www.legalserviceindia.com/Legal-Articles/ai-training-copyright-law-india-ani-openai/",
+   "outlet": "legalserviceindia.com",
+   "published": "2026-09-12",
+   "summary": "An Indian court ruling in *ANI Media Pvt. Ltd. v. OpenAI OpCo LLC* explores whether AI training on copyrighted works constitutes infringement. The court distinguished between AI training and output, noting that while human learning from copyrighted works is generally not infringement, AI's scale and mechanisms raise new questions. The ruling provisionally suggests AI training for research purposes may be protected under Indian law, but emphasizes a functional rather than anthropomorphic test for infringement."
+  },
+  {
+   "headline": "Can AI Detectors Catch AI Freelance Work? We Tested It",
+   "url": "https://undetectable.ai/blog/ai-freelance-work/",
+   "outlet": "undetectable.ai",
+   "published": "2026-09-11",
+   "summary": "This article examines the efficacy of AI detectors in identifying AI-generated freelance work. It highlights that while AI content is prevalent, readers prefer human-written content, and publishing unverified AI work can lead to reduced engagement and trust. The piece suggests combining AI detection tools with human judgment and a review of a freelancer's process to ensure authenticity."
+  },
+  {
+   "headline": "Publishing's AI Reckoning",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101215-publishing-s-ai-reckoning.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-12",
+   "summary": "Four years after ChatGPT, 63% of publishing professionals say their organizations now use AI, mostly for back-office tasks like metadata, royalty statements, and proofreading, while drawing firm lines around creative work. The feature surveys the Shy Girl, Daggermouth, and Jerry Falade AI-controversies, the $1.5 billion Bartz v. Anthropic settlement, and a growing wave of AI-licensing deals with publishers."
+  },
+  {
+   "headline": "Why Agile Testing Quadrants Need a Third Axis",
+   "url": "https://www.analyticsinsight.net/amp/story/artificial-intelligence/agile-testing-quadrants-third-axis",
+   "outlet": "Analytics Insight",
+   "published": "2026-09-12",
+   "summary": "This piece argues the classic Agile Testing Quadrants break down now that AI generates much of the code and tests in modern pipelines, because the model never tracked who authored a test or whether a human verified it. It proposes adding a \"provenance\" axis distinguishing human-authored, AI-authored-but-verified, and AI-authored-unverified work — a trust question that echoes the human-vs-AI authorship debate in publishing."
+  }
+ ]
+}

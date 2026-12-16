@@ -1,0 +1,19 @@
+{
+ "date": "2026-08-31",
+ "picks": [
+  {
+   "headline": "AI Authorship in Federal Appellate Opinions Detected Across Dozens of 2026 Rulings",
+   "url": "https://www.lawnews.co.uk/legal-news/ai-authorship-in-federal-appellate-opinions-detected-across-dozens-of-2026-rulings/",
+   "outlet": "Law News",
+   "published": "2026-08-30",
+   "summary": "Josh Morrow, a partner at Lehotsky Cohn LLP, ran the Pangram AI-detection tool across roughly 2,250 published federal appellate opinions from January through early August 2026 and found more than 50 showing signs of AI-generated prose — while every opinion in a January 2022 baseline scored 0%. He declines to name the judges involved, arguing instead that writing an opinion is itself part of the judicial function and asking whether undisclosed AI drafting undermines an opinion's persuasive weight."
+  },
+  {
+   "headline": "Schools are choosing opposite futures for AI",
+   "url": "https://aiweekly.co/issues/schools-are-choosing-opposite-futures-for-ai",
+   "outlet": "AI Weekly",
+   "published": "2026-08-30",
+   "summary": "The University of Chicago's Social Sciences Core is banning AI-assisted writing and classroom devices this coming year, while Alpha School expands its two-hours-of-adaptive-software model toward roughly 50 US campuses. AI Weekly argues the real split isn't \"AI in school\" versus \"no AI,\" but two competing definitions of learning — protecting the process by which students produce evidence of their own thinking, versus reorganizing school around software and speed."
+  }
+ ]
+}

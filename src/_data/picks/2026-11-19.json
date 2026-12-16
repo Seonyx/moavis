@@ -1,0 +1,216 @@
+{
+ "date": "2026-11-19",
+ "picks": [
+  {
+   "headline": "The Melodrama of AI Authorship",
+   "url": "https://publicseminar.org/2026/11/the-melodrama-of-ai-authorship/",
+   "outlet": "Public Seminar",
+   "published": "2026-11-18",
+   "summary": "Trinidadian author Jamir Nazir's Commonwealth Short Story win — widely accused of being AI-generated — became 2026's most explosive literary scandal. Katy Waldman's New Yorker essay argued the winning story \"The Serpent in the Grove\" reads like an LLM imitating the genre's worst tropes, and the piece unpacks how labels like \"postcolonial melodrama\" are used to dismiss both AI output and fiction by marginalized writers."
+  },
+  {
+   "headline": "Congress Faces Decisions on AI Training and Copyright Law",
+   "url": "https://legis1.com/news/ai-training-copyright-courts-leave-generative",
+   "outlet": "Legis1",
+   "published": "2026-11-18",
+   "summary": "A Congressional Research Service report examines unresolved legal questions over whether training AI on copyrighted works counts as fair use, with courts split between Bartz v. Anthropic, Kadrey v. Meta, and the Third Circuit's ROSS Intelligence ruling. The Trump administration favors letting courts settle the question rather than new legislation, while more than 150 copyright lawsuits against AI firms pile up."
+  },
+  {
+   "headline": "AI Copyright Decisions Raise Broader Questions About Institutional Governance",
+   "url": "https://natlawreview.com/article/ai-copyright-decisions-raise-broader-questions-about-institutional-governance",
+   "outlet": "The National Law Review",
+   "published": "2026-11-18",
+   "summary": "Recent rulings — ROSS Intelligence, Bartz and Kadrey — show institutions can't assume their AI providers have already settled the legal questions, and that governance should instead hinge on where training data came from and what a system produces. The piece frames AI's shift from drafting tool to decision-maker as a governance challenge, not just a copyright one."
+  },
+  {
+   "headline": "Professor Mark Green receives payout in massive AI copyright settlement",
+   "url": "https://thesimpsonian.com/38443/news/professor-mark-green-receives-payout-in-massive-ai-copyright-settlement/",
+   "outlet": "The Simpsonian",
+   "published": "2026-11-18",
+   "summary": "Simpson College professor Mark Green received a payout from Anthropic's $1.5 billion Bartz v. Anthropic settlement — the largest copyright settlement in US history — after the company trained on his marketing textbooks without permission. The piece walks through the payout process (roughly $3,000 per covered book, split with his publisher) and closes on a colleague's worry that AI firms profit from authors' work \"for nothing.\""
+  },
+  {
+   "headline": "Elton John raises AI copyright concerns at ARIA Awards as Australia weighs new laws",
+   "url": "https://www.contactmusic.com/story/467/3646956/elton-john-raises-ai-copyright-concerns-at-aria-awards-as-australia-weighs-new-laws",
+   "outlet": "Contactmusic.com",
+   "published": "2026-11-18",
+   "summary": "Elton John used a pre-recorded message at the ARIA Awards to back the \"Not AI's To Take\" campaign, urging Australian lawmakers to protect artists and reject AI using creators' work without permission or payment. Tim Minchin and other musicians joined the push as the Albanese government drafts its AI legislation package."
+  },
+  {
+   "headline": "Elton John warns Anthony Albanese amid AI copyright fight",
+   "url": "https://www.theaustralian.com.au/culture/music/elton-john-warns-anthony-albanese-amid-ai-copyright-fight/news-story/02acd9844afeb4d498182bd7f6da0397",
+   "outlet": "The Australian",
+   "published": "2026-11-18",
+   "summary": "Elton John warned Anthony Albanese over AI copyright protections for creators.",
+   "headline_only": true
+  },
+  {
+   "headline": "Australian media, music and publishing groups demand the Albanese government force AI companies to pay for copyrighted content",
+   "url": "https://7news.com.au/entertainment/australian-media-music-and-publishing-groups-demand-the-albanese-government-force-ai-companies-to-pay-for-copyrighted-content-c-23180435",
+   "outlet": "7NEWS",
+   "published": "2026-11-18",
+   "summary": "Australia's biggest media, music and publishing groups — including Seven, Nine, Foxtel and The Guardian, representing 600,000 workers in a $70 billion industry — launched the \"Not AI's To Take\" campaign at the ARIAs, calling for laws requiring AI firms to seek permission and pay for copyrighted content. Artists like Ben Lee and John Pearce voiced their frustration as the Albanese government drafts an AI package."
+  },
+  {
+   "headline": "SPA backs Not AI's to Take campaign against unauthorised AI use",
+   "url": "https://www.tvcentral.com.au/other-news/screen-producers-australia/spa-not-ais-to-take-ai-copyright-campaign/",
+   "outlet": "TV Central",
+   "published": "2026-11-18",
+   "summary": "Screen Producers Australia (SPA) backed the \"Not AI's To Take\" campaign against unauthorised AI use of creative work.",
+   "headline_only": true
+  },
+  {
+   "headline": "Scaled Content Without the Sameness: A Practical Guide for SEO Teams",
+   "url": "https://breakingthelines.com/@btl/scaled-content-without-the-sameness-a-practical-guide-for-seo-teams",
+   "outlet": "Breaking The Lines",
+   "published": "2026-11-19",
+   "summary": "A CoSchedule survey found 85% of marketing professionals use AI writing tools, and the piece argues that when everyone uses the same tools the same way, sameness becomes the default and distinctiveness the competitive advantage. It recommends stronger briefs, human editing, and tools like Phrasly AI Humanizer to vary rhythm and vocabulary — while noting no tool adds original insight on its own."
+  },
+  {
+   "headline": "Publication Integrity Week Emphasizes AI Governance",
+   "url": "https://casrai.org/news/publication-integrity-summit-ai-focus",
+   "outlet": "CASRAI",
+   "published": "2026-11-18",
+   "summary": "Recent publication integrity summits highlighted the urgent need for AI-resistant publishing standards and robust data integrity measures, per CASRAI. The piece also points to a federal judge's stay of two ICE broadcasts and GAO findings that leading chatbots produced usable attack plans in covert testing."
+  },
+  {
+   "headline": "Outrank Alternatives: 10 Tools Compared for 2026",
+   "url": "https://www.thekeyword.co/learn/outrank-alternatives",
+   "outlet": "The Keyword",
+   "published": "2026-11-18",
+   "summary": "A comparison of ten tools for AI-assisted content publishing, ranging from fully hands-off auto-publishing options to hands-on research-and-planning tools, with Outrank and RankYak cited as the closest to hands-off. The piece frames the real question as how much of the publishing pipeline should stay with a person rather than the software."
+  },
+  {
+   "headline": "How Much AI-Generated Text Is In Today's Philosophy Journals?",
+   "url": "https://dailynous.com/2026/11/18/how-much-ai-generated-text-is-in-todays-philosophy-journals/",
+   "outlet": "Daily Nous",
+   "published": "2026-11-18",
+   "summary": "Utrecht researcher Maximillian Noichl estimates around 12% of philosophy published in 2026 involved some AI assistance, using the open-source MELD detector. He notes preprint servers in philosophy are increasingly clogged with AI-generated content and argues modern detectors are far more reliable than many assume."
+  },
+  {
+   "headline": "The great AI shame game",
+   "url": "https://the-european.eu/story-69411/the-great-ai-shame-game.html",
+   "outlet": "The European Magazine",
+   "published": "2026-11-18",
+   "summary": "South Korea's top scorer in a national tax accountancy exam admitted using AI to cheat, prompting emergency security measures ahead of university entrance exams. The piece ties this to Nigerian novelist Jerry Falade, whose $2 million debut deal collapsed over AI-use allegations he denies, arguing non-native English writers are being unfairly shamed for legitimate AI-assisted writing."
+  },
+  {
+   "headline": "False citing: Paper retractions come into focus as AI hallucinations blur academia's vision",
+   "url": "https://www.koreajoongangdaily.com/korea/false-citing-paper-retractions-come-into-focus-as-ai-hallucinations-blur-academias-vision/12978055",
+   "outlet": "koreajoongangdaily",
+   "published": "2026-11-18",
+   "summary": "AI hallucinations and fabricated citations are driving a wave of paper retractions at Korean universities and journals worldwide, including a Scientific Reports retraction and a NeurIPS co-author's public apology. Retraction Watch data shows 205 Korean papers retracted since 2023 over AI-generated material, with bogus citations in PubMed up roughly tenfold since 2023."
+  },
+  {
+   "headline": "AI-Generated Books Fuel ₹1.74 Crore Library Procurement Scam",
+   "url": "https://the420.in/tamil-nadu-ai-book-scam/",
+   "outlet": "The 420.in",
+   "published": "2026-11-18",
+   "summary": "Tamil Nadu's DVAC arrested publisher R Mohan over an alleged ₹1.74 crore library procurement scam involving AI-generated books, fictitious authors and inflated prices. Mohan allegedly registered 5,316 titles across two publishing houses, with six purported authors credited for more than 100 books each and several titles attributed to fake names."
+  },
+  {
+   "headline": "Tamil Nadu Library Scam? AI-Generated Books, ₹1.74 Crore Payments Under Scanner",
+   "url": "https://www.youtube.com/watch?v=rBJMXOK_TkI",
+   "outlet": "YouTube",
+   "published": "2026-11-18",
+   "summary": "A video report on the Tamil Nadu library scam involving AI-generated books and ₹1.74 crore in payments under scrutiny.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Library Scam? AI-Generated Books, ₹1.74 Crore Payments Under Scanner",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/tamil-nadu-library-scam-ai-generated-books-rs1-74-crore-payments-under-scanner-568106-2026-11-18",
+   "outlet": "Business Today",
+   "published": "2026-11-18",
+   "summary": "Business Today reports Tamil Nadu's public library procurement controversy has escalated, with an FIR alleging 1,857 books from two publishing houses led to ₹1.74 crore in payments, publisher R Mohan arrested, five library officials suspended and thousands of books sealed for scrutiny."
+  },
+  {
+   "headline": "Publishers call for 23-month procurement process, SOP for buying library books in TN",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/18/publishers-call-for-23-month-procurement-process-sop-for-buying-library-books-in-tn",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-18",
+   "summary": "Three publishers submitted suggestions to the Madras High Court's Madurai Bench calling for a 23-month procurement process and a separate SOP for buying books for new public libraries, arguing rushed purchases of lakhs of titles compromised quality checks. They also propose publishers declare whether AI was used in writing, translating or editing a book, plus online public scrutiny of shortlisted titles."
+  },
+  {
+   "headline": "The AI-powered counterfeit book crisis is shaking India: Public libraries are discovering fake books among their shelves",
+   "url": "https://www.voiceofemirates.com/en/lifestyle/2026/11/18/the-ai-powered-counterfeit-book-crisis-is-shaking-india-public-libraries-are-discovering-fake-books-among-their-shelves/",
+   "outlet": "Voice of Emirates",
+   "published": "2026-11-18",
+   "summary": "Public libraries in India are discovering fake, AI-generated books on their shelves amid the escalating counterfeit book crisis.",
+   "headline_only": true
+  },
+  {
+   "headline": "Literary Translators Warn AI Threatens Their Livelihoods in Copyright Case",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101802-literary-translators-warn-ai-threatens-their-livelihoods-in-copyright-case.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-11-18",
+   "summary": "Literary translators are warning that AI threatens their livelihoods as part of an ongoing copyright case.",
+   "headline_only": true
+  },
+  {
+   "headline": "New analysis finds no evidence of racial bias in Pangram",
+   "url": "https://janefriedman.com/new-analysis-finds-no-evidence-of-racial-bias-in-pangram/",
+   "outlet": "Jane Friedman",
+   "published": "2026-11-18",
+   "summary": "A new analysis finds no evidence that cultural differences in writing style trigger false positives in the Pangram AI detector, though it doesn't rule out racism more generally.",
+   "headline_only": true
+  },
+  {
+   "headline": "Pangram flags 99 percent of an award-winning Peruvian novel as AI-generated, but the publisher stands by its author",
+   "url": "https://the-decoder.com/pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but-the-publisher-stands-by-its-author/",
+   "outlet": "The Decoder",
+   "published": "2026-11-18",
+   "summary": "AI detector Pangram flagged 99% of David Silva Rojas's award-winning novel \"Donde el agua trabaja\" as AI-generated, but Mexican publisher Almadía is standing by the award after reviewing the author's documents. The author's essay accuses critics of dismissing the results as racist, drawing comparisons to Jamir Nazir and other AI-use controversies, while Gallimard reportedly plans to screen manuscripts with Pangram next year."
+  },
+  {
+   "headline": "Cambridge Dictionary Names 'Human' Word of the Year 2026",
+   "url": "https://www.gktoday.in/cambridge-dictionary-names-human-word-of-the-year-2026/",
+   "outlet": "GKToday",
+   "published": "2026-11-18",
+   "summary": "Cambridge Dictionary named \"human\" its 2026 Word of the Year, reflecting global debate over what it means to be human as AI produces human-like content. The choice nods to the Authors Guild's \"Human Authored\" kitemark for books, supported by Mary Beard and Malorie Blackman, and to figures like Bill Gates advocating \"human reserved jobs.\""
+  },
+  {
+   "headline": "Cambridge Dictionary Word of the Year 2026: Why 'Human' Defines the Age of AI",
+   "url": "https://www.edexlive.com/ampstories/web-stories/cambridge-dictionary-word-of-the-year-2026-why-human-defines-the-age-of-ai",
+   "outlet": "EdexLive",
+   "published": "2026-11-18",
+   "summary": "Cambridge Dictionary chose \"human\" as its 2026 Word of the Year, framing it around AI's growing ability to imitate human creativity.",
+   "headline_only": true
+  },
+  {
+   "headline": "Why 'human' is the Cambridge Dictionary Word of the Year 2026",
+   "url": "https://www.cambridgeindependent.co.uk/news/why-human-is-the-cambridge-dictionary-word-of-the-year-202-9491575/",
+   "outlet": "Cambridge Independent",
+   "published": "2026-11-18",
+   "summary": "Cambridge Dictionary named \"human\" its 2026 Word of the Year, citing debates over what it means to be human as AI blurs the line between people and machines. The piece highlights the Authors Guild's \"Human Authored\" kitemark, Bill Gates's \"human reserved jobs,\" and Andy Weir wondering if he might be among the last \"fully human writers.\""
+  },
+  {
+   "headline": "'Human' is the Cambridge Dictionary Word of the Year 2026",
+   "url": "https://www.fenews.co.uk/edtech/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+   "outlet": "FE News",
+   "published": "2026-11-18",
+   "summary": "Another take on \"human\" as Cambridge Dictionary's Word of the Year 2026, noting public figures like Bill Gates and Geoffrey Hinton defending humanity in the age of AI, and the \"Human Authored\" kitemark for books backed by Mary Beard and Malorie Blackman."
+  },
+  {
+   "headline": "Celebrity ghostwriters are no longer secrets. Is AI a factor?",
+   "url": "https://www.artshub.com.au/news/opinions-analysis/celebrity-ghostwriters-are-no-longer-secrets-is-ai-a-factor-2880317/",
+   "outlet": "ArtsHub Australia",
+   "published": "2026-11-18",
+   "summary": "Ghostwriters — once expected to stay invisible — are increasingly becoming brands in their own right, with collaborators like JR Moehringer and Ariel Levy adding prestige to celebrity memoirs. The piece argues this shift reveals something about authorship itself in an era anxious about truth, expertise and generative AI."
+  },
+  {
+   "headline": "AI is giving writers the support publishing cannot",
+   "url": "https://www.thebookseller.com/comment/ai-giving-writers-support-publishing-cannot",
+   "outlet": "The Bookseller",
+   "published": "2026-11-18",
+   "summary": "A comment piece argues AI is giving writers support that publishing cannot, from Romanian-born writer Marian Stan, whose work explores the relationship between AI, creativity and authorship.",
+   "headline_only": true
+  },
+  {
+   "headline": "Greens back \"Not AI's to Take\" campaign",
+   "url": "https://greens.org.au/sa/news/media-release/greens-back-not-ais-take-campaign",
+   "outlet": "The Australian Greens",
+   "published": "2026-11-18",
+   "summary": "The Greens announced support for the \"Not AI's to Take\" campaign, with Arts spokesperson Sarah Hanson-Young urging the Albanese government not to undermine copyright laws to appease tech giants, warning Australia must not become \"the Cayman Islands of copyright.\" She noted backing from Paul Kelly, Anna Funder, News Corp and the Australian Society of Authors."
+  }
+ ]
+}

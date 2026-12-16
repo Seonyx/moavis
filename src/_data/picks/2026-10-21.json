@@ -1,0 +1,78 @@
+{
+ "date": "2026-10-21",
+ "picks": [
+  {
+   "headline": "AI Slop Sites Are On The Rise. Is Ad Tech Ready For Its New MFA Challenge?",
+   "url": "https://www.adexchanger.com/programmatic/ai-slop-sites-are-on-the-rise-is-ad-tech-ready-for-its-new-mfa-challenge/",
+   "outlet": "AdExchanger",
+   "published": "2026-10-20",
+   "summary": "Advertising research firm DecryptAds has identified more than 2,100 AI-generated recipe sites built on made-for-advertising tactics — crammed with ad placements, fabricated author pages, and recycled recipe content. Ads from Fortune 500 brands appear on these sites, raising concerns about malvertising and the value of programmatic inventory."
+  },
+  {
+   "headline": "Learning in the age of AI and the plundering of published works",
+   "url": "https://www.koreajoongangdaily.com/opinion/learning-in-the-age-of-ai-and-the-plundering-of-published-works/12930618",
+   "outlet": "koreajoongangdaily",
+   "published": "2026-10-20",
+   "summary": "An editorial argues that Anthropic's mass purchase of roughly 410,000 Korean books (about 160 tons) exposes gaps in Korean copyright law and a weak collective response from publishers. The piece likens it to Gutenberg-era plunder and questions whether \"purely for training\" can ever be verified under fair use."
+  },
+  {
+   "headline": "Frankfurt Book Fair 2026 draws 236,000 visitors from 137 countries",
+   "url": "https://chytomo.com/en/frankfurt-book-fair-2026-draws-236-000-visitors-from-137-countries/",
+   "outlet": "Chytomo",
+   "published": "2026-10-20",
+   "summary": "The 78th Frankfurt Book Fair drew 236,000 visitors from 137 countries and 4,000 exhibitors, with organizers highlighting debates over AI's impact on publishing and freedom of publishing as central themes. It was Juergen Boos's final edition as director after more than two decades."
+  },
+  {
+   "headline": "Australia Weighs the AI Copyright Exemption Britain Scrapped After Paul McCartney",
+   "url": "https://www.ibtimes.co.uk/australia-ai-firms-creative-work-opt-out-plan-1826606",
+   "outlet": "International Business Times UK",
+   "published": "2026-10-20",
+   "summary": "Leaked slides show Australia weighing an AI training opt-out scheme that would let AI firms train on creators' work unless owners opt out — a model Britain scrapped in March after Paul McCartney and others campaigned against it. OpenAI and Anthropic have both linked potential Australian investment to clearer copyright rules."
+  },
+  {
+   "headline": "Kyobo rejects suspicious 100,000-book order amid AI copyright fears",
+   "url": "https://m.koreaherald.com/article/10908784",
+   "outlet": "The Korea Herald",
+   "published": "2026-10-20",
+   "summary": "Kyobo Book Centre, Korea's largest bookstore, rejected a suspicious overseas order for 100,000 books after the buyer couldn't verify its end recipient, amid fears bulk purchases are feeding AI training datasets. The Korean Publishers Association plans to survey booksellers on bulk-acquisition attempts and push for stronger copyright law."
+  },
+  {
+   "headline": "Core6 Marketing Sets a Real Customer Standard for How It Uses AI in Contractor Content",
+   "url": "https://www.indystar.com/press-release/story/139960/core6-marketing-sets-a-real-customer-standard-for-how-it-uses-ai-in-contractor-content/",
+   "outlet": "indystar.com",
+   "published": "2026-10-20",
+   "summary": "A press release from Core6 Marketing describes the firm's approach to using AI in contractor content, positioning it as a customer-facing standard for how AI is applied to content creation.",
+   "headline_only": true
+  },
+  {
+   "headline": "ITSC Group Examines English Proficiency Beyond AI-Assisted Writing",
+   "url": "https://www.dispatch.com/press-release/story/256485/itsc-group-examines-english-proficiency-beyond-ai-assisted-writing/",
+   "outlet": "dispatch.com",
+   "published": "2026-10-20",
+   "summary": "A press release from ITSC Group examines how English proficiency is assessed beyond AI-assisted writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "Letters: When Machines Police Intellectual Legitimacy",
+   "url": "https://www.chronicle.com/blogs/letters/when-machines-police-intellectual-legitimacy",
+   "outlet": "The Chronicle of Higher Education",
+   "published": "2026-10-20",
+   "summary": "A letter from scholar Henry Giroux warns that AI detection tools could turn academic life into a surveillance culture, judging writers by whether their prose satisfies an algorithm rather than by the quality of their ideas. He argues the deeper danger is institutions using AI to discipline thought rather than AI merely assisting writing."
+  },
+  {
+   "headline": "Tomato Novels Announces Full Shutdown of All AI-Related Services",
+   "url": "https://eu.36kr.com/en/p/4034128921827207",
+   "outlet": "36氪",
+   "published": "2026-10-20",
+   "summary": "Chinese web fiction platform Tomato Novels changed its signing rules so new authors must finish an entire 150,000–300,000-word book before signing, a move some authors are gaming with free AI batch-generation tools. The piece describes the platform as the first to have \"its table overturned\" by AI, which cut the cost of mass-producing text while flooding it with low-quality submissions."
+  },
+  {
+   "headline": "Spanish Authors' Society expresses concern that AI will replace creators",
+   "url": "https://www.reutersconnect.com/item/spanish-authors-society-expresses-concern-that-ai-will-replace-creators/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzcwMDE2MjM1ODgwMDE",
+   "outlet": "Reuters",
+   "published": "2026-10-20",
+   "summary": "Spain's authors' society has voiced concern that AI could replace human creators, according to a Reuters report.",
+   "headline_only": true
+  }
+ ]
+}

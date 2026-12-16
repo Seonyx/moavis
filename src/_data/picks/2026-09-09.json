@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-09",
+ "picks": [
+  {
+   "headline": "Text comprehension moderates cognitive biases toward AI authorship in literary content",
+   "url": "https://www.nature.com/articles/s41598-026-65454-z",
+   "outlet": "Scientific Reports (Nature)",
+   "published": "2026-09-08",
+   "summary": "A Scientific Reports study had participants rate texts labelled Human-, AI- and Human+AI-made for prestige and pleasantness, and found comprehension was the decisive variable: only low-comprehension readers showed the familiar negative bias against AI-labelled text, while high-comprehension readers actually showed a positive bias toward AI. The authors argue anti-AI bias isn't intrinsic to the content but driven by preconceptions that understanding can either amplify or dissolve."
+  },
+  {
+   "headline": "Who uses AI to write? (It's mostly not the least confident writers)",
+   "url": "https://yougov.com/en-us/articles/55521-who-uses-ai-to-write-its-mostly-not-the-least-confident-writers",
+   "outlet": "YouGov",
+   "published": "2026-09-08",
+   "summary": "YouGov's August survey of 1,092 Americans upends the assumption that AI attracts the insecure: 60% of self-described \"very good\" writers say they write often, and more of them use AI (37%) than don't (24%). The sharpest animus comes from people who write often and never use AI — 86% of that group prefers human writing, against 68% of Americans overall."
+  },
+  {
+   "headline": "63% Of Religious Books On Amazon May Be AI-Written: What Readers Need To Know",
+   "url": "https://www.timesnownews.com/lifestyle/books/63-of-religious-books-on-amazon-may-be-ai-written-what-readers-need-to-know-article-156120308",
+   "outlet": "Times Now News",
+   "published": "2026-09-08",
+   "summary": "Originality.ai's analysis of 2,034 English-language religious paperbacks on Amazon flagged 63% as \"likely AI,\" with witchcraft (78%), Hinduism (76%) and Taoism (74%) topping the list. The flagged books averaged cheaper and shorter than their likely-human counterparts, and Amazon doesn't prohibit AI-generated books — leaving readers to do the credential-checking themselves."
+  },
+  {
+   "headline": "Kenyan Tribunal Rules AI-Generated Works Need Human Input for Copyright",
+   "url": "https://techweez.com/2026/09/08/ai-generated-content-copyright-kenya/",
+   "outlet": "Techweez",
+   "published": "2026-09-08",
+   "summary": "Kenya's Copyright Tribunal has ruled that AI-generated work can't be copyrighted on its own — a claimant must show real human creative effort beyond typing a prompt. The ruling lands Kenya closer to the US and EU \"human authorship\" standard than the UK's more generous \"computer-generated works\" provision, though the tribunal stopped short of applying the test to the specific disputed books."
+  },
+  {
+   "headline": "Are We Beginning to Sound Like the Chatbots We Talk To?",
+   "url": "https://www.psychologytoday.com/us/blog/small-talk-and-big-questions/202609/are-we-beginning-to-sound-like-the-chatbots-we-talk-to",
+   "outlet": "Psychology Today",
+   "published": "2026-09-08",
+   "summary": "Pew found 10% of webpages show \"significant signs of AI authorship\" — 35% of pages written after ChatGPT's release — and a Max Planck team found ChatGPT's favoured words (\"delve,\" \"intricate,\" \"meticulous\") surging in spontaneous human speech. The direction runs both ways: a brief chatbot interaction made participants adopt its words, yet entrainment appears to have peaked around mid-2024 as \"tainted\" words fall out of fashion."
+  }
+ ]
+}

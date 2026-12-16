@@ -1,0 +1,85 @@
+{
+ "date": "2026-10-27",
+ "picks": [
+  {
+   "headline": "Elvis Presley Rights Holders Seek $41M From Anthropic in AI Copyright Lawsuit Over 274 Songs",
+   "url": "https://www.techtimes.co.uk/elvis-presley-rights-holders-sue-anthropic-claude-1809401",
+   "outlet": "Tech Times UK",
+   "published": "2026-10-26",
+   "summary": "Rights holders for Elvis Presley's catalogue have sued Anthropic in California federal court, alleging Claude was trained on lyrics from 274 songs without a licence or payment. They seek up to $41.1m in statutory damages, arguing Claude kept producing outputs closely resembling specific songs even after copyright guardrails were added."
+  },
+  {
+   "headline": "From 'All Shook Up' to 'Return to Sender', Elvis Presley's songs at the centre of AI copyright suit",
+   "url": "https://theprint.in/feature/all-shook-up-return-to-sender-elvis-presleys-songs-ai-suit/3081988/",
+   "outlet": "ThePrint",
+   "published": "2026-10-26",
+   "summary": "The Print reports on the same Elvis Presley–Anthropic copyright suit, centred on songs including 'All Shook Up' and 'Return to Sender'.",
+   "headline_only": true
+  },
+  {
+   "headline": "Elvis rights holders sue Anthropic for $41 million over 274 songs - Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/en/news/27268/elvis-presley-rights-holders-sue-anthropic-274-songs-en",
+   "outlet": "Pasquale Pillitteri",
+   "published": "2026-10-26",
+   "summary": "Pasquale Pillitteri covers the Elvis Presley rights holders' $41 million copyright suit against Anthropic over 274 songs.",
+   "headline_only": true
+  },
+  {
+   "headline": "SA Writer Coral Hart Makes R16 Million Publishing Romance Books in Under a Year",
+   "url": "https://briefly.co.za/people/women/257136-sa-writer-coral-hart-r16-million-publishing-romance-books-a-year/",
+   "outlet": "Briefly",
+   "published": "2026-10-26",
+   "summary": "South African author Coral Hart, whose ghostwriting contracts were cut when a publisher turned to automation, built her own AI-assisted workflow and published more than 370 books under 21 pseudonyms, earning roughly a million US dollars in under a year. She describes a structured process of detailed outlines, multiple AI tools, and human editorial review, and has since launched the PlotProse training platform."
+  },
+  {
+   "headline": "Svenska Dagbladet pulls essay, exposing the new fault line over AI and trust",
+   "url": "https://tomorrowspublisher.today/news/svenska-dagbladet-pulls-essay-exposing-the-new-fault-line-over-ai-and-trust-86b188454aed/index.html",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-10-26",
+   "summary": "Swedish paper Svenska Dagbladet removed an Under strecket essay after concluding it was substantially AI-produced, with culture editor Ida Ölmedal framing the decision as a matter of trust between writer and reader. The episode has widened a European debate over how to police machine-written prose, with Ölmedal arguing AI may be used only under conditions the newsroom can oversee and explain openly."
+  },
+  {
+   "headline": "Resea AI Announces Platform Update Featuring Free AI Humanizer Access - AiThority",
+   "url": "https://aithority.com/machine-learning/resea-ai-announces-platform-update-featuring-free-ai-humanizer-access/",
+   "outlet": "AiThority",
+   "published": "2026-10-26",
+   "summary": "AI writing and research platform Resea AI announced free daily access to its Humanizer tool, which smooths AI-assisted drafts into more natural prose while preserving terminology and citations. The free tier offers ten requests a day of up to 1,000 words each, aimed at students, researchers, and writers revising AI-generated drafts."
+  },
+  {
+   "headline": "UNC ends use of AI in undergraduate admissions decisions - The Daily Tar Heel",
+   "url": "https://dailytarheel.com/488331/university/university-new-admissions-ai-policy/",
+   "outlet": "The Daily Tar Heel",
+   "published": "2026-10-26",
+   "summary": "The University of North Carolina has stopped using AI tools to rate first-year applicant essays, saying the widespread use of AI-assisted writing made the scores skew higher and no longer useful for distinguishing between applicants. The admissions office had previously used a \"Reader AI\" tool to score essays on grammar, vocabulary, sentence structure, and length."
+  },
+  {
+   "headline": "SA Author Coral Hart Slams Critics After Selling 1 Million AI-Assisted Books Despite Massive Outrage",
+   "url": "https://briefly.co.za/entertainment/celebrities/257104-sa-author-coral-hart-slams-critics-selling-1-million-ai-assisted-books-massive-outrage/",
+   "outlet": "Briefly",
+   "published": "2026-10-26",
+   "summary": "South African author Coral Hart, who has published more than 370 AI-assisted books since February 2025, is defending her process after being branded a \"grifter\" and receiving death threats. She says her workflow maps out the story concept, characters, and chapter outlines before AI generates a draft that then passes through developmental edits and a human proofreader, and she estimates she has sold over a million books across digital, print, and audio formats."
+  },
+  {
+   "headline": "Authors Guild Joins Protests Challenging Change in Australian Copyright Law",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101606-authors-guild-joins-protests-challenging-change-in-australian-copyright-law.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-26",
+   "summary": "The Authors Guild has joined protests challenging a change to Australian copyright law, according to Publishers Weekly.",
+   "headline_only": true
+  },
+  {
+   "headline": "THOMSON REUTERS WINS A.I. FAIR USE CASE By Glenn T. Litwak",
+   "url": "https://www.musicconnection.com/thomson-reuters-wins-a-i-fair-use-case/",
+   "outlet": "Music Connection Magazine",
+   "published": "2026-10-26",
+   "summary": "The US Court of Appeals for the Third Circuit upheld a ruling in favour of Thomson Reuters, rejecting Ross Intelligence's fair use defence for using Westlaw's headnotes to train a competing legal-research AI. The court held that the editorial content carried a \"creative spark\" and that Ross's use for a highly similar, competing purpose was not fair use."
+  },
+  {
+   "headline": "Interrogating Artiface [sic] – Artslink.co.za",
+   "url": "https://www.newslink.co.za/interrogating-artiface-sic/",
+   "outlet": "Artslink.co.za",
+   "published": "2026-10-26",
+   "summary": "Ashraf Johaardien meditates on the battle between AI and provenance, using the recurring character Alec Slade across a stand-up context and magazine covers to ask who can be trusted to have made a work. The essay notes that since 2 August 2026, Article 50 of the EU AI Act has required providers of generative AI systems to mark their outputs in machine-readable form."
+  }
+ ]
+}

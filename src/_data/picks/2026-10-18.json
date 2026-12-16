@@ -1,0 +1,48 @@
+{
+ "date": "2026-10-18",
+ "picks": [
+  {
+   "headline": "AI is flooding creative markets, but is it pushing humans out?",
+   "url": "https://www.earth.com/science/ai-is-flooding-creative-markets-but-is-it-pushing-humans-out/",
+   "outlet": "Earth.com",
+   "published": "2026-10-17",
+   "summary": "Three copyright scholars — Pamela Samuelson, Abhishek Nagaraj and Christopher Jon Sprigman — examine \"market dilution,\" the argument that AI flooding the market with cheap books and images harms human authors as a class. They argue the concept has no clear legal definition and that courts shouldn't accept dilution claims without proof tied to a specific AI system and market, noting it conflicts with copyright's core question of whether a copy steals sales from a specific work."
+  },
+  {
+   "headline": "Anthropic Used 'Human Acts' and 21 Other Books by Han Kang Without Permission",
+   "url": "https://www.cineplay.co.kr/en-us/articles/30280",
+   "outlet": "Cineplay",
+   "published": "2026-10-17",
+   "summary": "The Literature Translation Institute of Korea confirmed that Anthropic used English editions of 21 books by Korean authors — including Han Kang's *Human Acts* and Hwang Sok-yong's *The Guest* — without permission to train Claude. The works appear on the eligibility list for Anthropic's $1.5 billion class-action settlement over copyright infringement covering about 500,000 works, with compensation of roughly $3,000 per title."
+  },
+  {
+   "headline": "Works by Han Kang and Hwang Sok-yong also included in Anthropic copyright lawsuit",
+   "url": "https://www.mk.co.kr/en/culture/12178409",
+   "outlet": "Maeil Business Newspaper (매일경제)",
+   "published": "2026-10-17",
+   "summary": "The Literature Translation Institute of Korea identified 21 Korean titles eligible for compensation in the Anthropic class-action settlement, including *Human Acts* and *The Guest*. A US court ruled that training on the books was fair use but that downloading them from piracy sites and retaining them constituted infringement; the resulting $1.5 billion settlement covers some 500,000 titles."
+  },
+  {
+   "headline": "AI News Directory Launches to Help Readers Find AI Writers Worth Following",
+   "url": "https://www.daily-tribune.com/online_features/press_releases/ai-news-directory-launches-to-help-readers-find-ai-writers-worth-following/article_a3da80d9-4e58-5373-8810-f09df39cdd52.html",
+   "outlet": "Daily Tribune",
+   "published": "2026-10-17",
+   "summary": "A new AI news directory has launched to help readers find AI writers worth following.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Can Write Your Paper, But It Cannot Think It For You: New Framework Maps Where the Struggle Must Stay",
+   "url": "https://bioengineer.org/ai-can-write-your-paper-but-it-cannot-think-it-for-you-new-framework-maps-where-the-struggle-must-stay/",
+   "outlet": "Bioengineer.org",
+   "published": "2026-10-17",
+   "summary": "A new framework in *Frontiers in Computer Science* applies cognitive load theory to AI-assisted academic writing, distinguishing intrinsic load, extraneous load and germane processing. The authors argue AI is well suited to absorbing extraneous load — citations, formatting, bibliographies — but that germane processing, the struggle where understanding actually takes shape, must remain human, citing findings that heavy AI use reduces recall and a writer's sense of authorship."
+  },
+  {
+   "headline": "Fake Linda and me: the Agatha Christie-worthy mystery of the fraudster who stole my byline",
+   "url": "https://www.theguardian.com/technology/2026/oct/17/fake-linda-and-me-mystery-fraudster-stole-my-byline",
+   "outlet": "The Guardian",
+   "published": "2026-10-18",
+   "summary": "Science journalist Linda Geddes investigates after discovering someone was impersonating her to pitch editors at *Nature*, *Science* and the *New York Post*, even publishing an article under her byline. The impersonator lifted quotes from her past work, and many of the pitches show the hallmarks of AI-assisted writing — a cautionary tale about byline fraud and reputational risk in freelance science journalism."
+  }
+ ]
+}

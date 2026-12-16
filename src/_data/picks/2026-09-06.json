@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-06",
+ "picks": [
+  {
+   "headline": "Seattle Times and Newsday are the latest publications to sue OpenAI and Microsoft",
+   "url": "https://techcrunch.com/2026/09/05/seattle-times-and-newsday-are-the-latest-publications-to-sue-openai-and-microsoft/",
+   "outlet": "TechCrunch",
+   "published": "2026-09-05",
+   "summary": "The Seattle Times and Newsday have joined the copyright litigation against OpenAI and Microsoft, arguing generative AI is \"a snake eating its own tail\" that could break \"beyond repair\" the very journalism industry it trains on. The Seattle Times suit is particularly awkward because Microsoft and OpenAI have funded some of that paper's own journalism projects and fellowships. Microsoft said it's \"surprised\" but always happy to discuss solutions."
+  },
+  {
+   "headline": "My Adventure in AI-Assisted \"Writing\" and Detection",
+   "url": "http://opiniojuris.org/2026/09/06/my-adventure-in-ai-assisted-writing-and-ai-detection/",
+   "outlet": "Opinio Juris",
+   "published": "2026-09-06",
+   "summary": "An international law professor ran an experiment: using ChatGPT 5.6 Sol, he generated a 6,400-word, 52-footnote legal article in 19 minutes, iterated through five drafts, and found Pangram's detector flagged the text 75% AI-written — until he hand-edited one 700-word section for roughly as long as it took the model to produce five drafts, at which point Pangram called it 100% human. His conclusion: the real danger isn't the technology but the scholars who will happily submit such work and call it their own."
+  },
+  {
+   "headline": "MIKE DAVIS: The Trump DOJ should withdraw its statement of interest in the OpenAI lawsuit",
+   "url": "https://www.foxnews.com/opinion/mike-davis-trump-doj-withdraw-statement-interest-openai-lawsuit",
+   "outlet": "Fox News",
+   "published": "2026-09-05",
+   "summary": "Mike Davis of the Article III Project urges the Trump Justice Department to withdraw its \"statement of interest\" siding with OpenAI's fair-use argument, calling the position a license for Big Tech to \"scrape, copy and commercialize every creative work in America without permission or payment.\" It's a notable crack within the right's own coalition, pitting creators, conservative media and property rights against the national-security race-with-China rationale."
+  },
+  {
+   "headline": "University of Chicago bans devices, AI use in social science classes",
+   "url": "https://www.indiatoday.in/education-today/news/story/university-of-chicago-ai-ban-social-sciences-device-free-classrooms-2987555-2026-09-05",
+   "outlet": "India Today",
+   "published": "2026-09-05",
+   "summary": "From the 2026-27 year, UChicago's Social Sciences Core courses go \"analog\": laptops, phones and AI-assisted writing are out, paper texts and face-to-face discussion are in, and instructors generally can't use AI for grading. The twist is that it's not a full Luddite turn — the same university is rolling out Anthropic's Claude Enterprise for students in September, suggesting the point is deciding when to learn without AI, not rejecting it outright."
+  },
+  {
+   "headline": "New Book \"Stake Skills\" Teaches Workers to Document and Stand Behind AI-Assisted Work",
+   "url": "https://natlawreview.com/press-releases/new-book-stake-skills-teaches-workers-document-and-stand-behind-ai-assisted",
+   "outlet": "The National Law Review",
+   "published": "2026-09-05",
+   "summary": "Learning scientist Rich Carr's handbook \"Stake Skills\" argues the answer to AI-authorship anxiety is documentation rather than detection scores — a weekly ten-minute log of what AI drafted and what the human verified. It leans on striking numbers: a KPMG/University of Melbourne survey found 57% of workers conceal their AI use, and Gartner predicts half of organizations will adopt \"skills without AI\" assessments through 2026."
+  }
+ ]
+}

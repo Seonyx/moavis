@@ -1,0 +1,163 @@
+{
+ "date": "2026-10-07",
+ "picks": [
+  {
+   "headline": "OpenAI to watermark ChatGPT text in EU under AI Act rules",
+   "url": "https://www.thehindu.com/business/openai-to-watermark-chatgpt-text-in-eu-under-ai-act-rules/article71551205.ece",
+   "outlet": "The Hindu",
+   "published": "2026-10-06",
+   "summary": "OpenAI will begin adding an invisible watermark to eligible ChatGPT and Codex text in the EU, moving to comply with transparency rules under the EU AI Act. The rollout happens over the coming weeks, while API customers worldwide can opt in from October 5. The technology, called textGrain, adds a statistical signal to word choice that a detector can later analyse."
+  },
+  {
+   "headline": "OpenAI to roll out invisible text watermarks for ChatGPT and Codex in EU",
+   "url": "https://indiantelevision.com/mam/openai-to-roll-out-invisible-text-watermarks-for-chatgpt-and-codex-in-eu/",
+   "outlet": "Indian Television Dot Com",
+   "published": "2026-10-06",
+   "summary": "OpenAI announced plans to introduce invisible text watermarks for eligible ChatGPT and Codex outputs in the EU in response to the AI Act. The system, textGrain, embeds a statistical signal in word choice and will also be open-sourced. Tests show detection weakens sharply with editing, dropping from 92% to 17% when a quarter of words are replaced."
+  },
+  {
+   "headline": "OpenAI to add text watermarks to ChatGPT and Codex outputs in EU",
+   "url": "https://www.socialsamosa.com/news-2/openai-add-text-watermarks-chatgpt-codex-outputs-eu-12628283",
+   "outlet": "SocialSamosa",
+   "published": "2026-10-06",
+   "summary": "OpenAI is rolling out text watermarking for eligible ChatGPT and Codex text in the EU, with API customers globally able to opt in from today. The company is also opening applications for access to its text watermark detector, initially limited to approved researchers and expert organisations. It stressed that a watermark only indicates OpenAI generated or processed part of a passage — it does not measure human contribution or establish authorship."
+  },
+  {
+   "headline": "OpenAI to watermark AI-generated text in EU, but detection has limits",
+   "url": "https://www.medianama.com/2026/10/223-openai-watermark-ai-text-eu/",
+   "outlet": "MEDIANAMA",
+   "published": "2026-10-06",
+   "summary": "OpenAI detailed its EU text watermarking approach, using an invisible statistical signal called textGrain that avoids visible marks or hidden characters. Founder Nikhil Pahwa frames the system as \"closer to a statistical fingerprint than a label,\" and questions what problem it actually solves: \"Writing is compliance; thinking is not.\" The detector will be restricted to approved researchers at launch."
+  },
+  {
+   "headline": "OpenAI's Text Watermark Is EU-First, Not an AI Detector",
+   "url": "https://streamlinefeed.co.ke/news/openais-text-watermark-is-eu-first-not-an-ai-detector",
+   "outlet": "Streamline",
+   "published": "2026-10-06",
+   "summary": "OpenAI's textGrain watermark is an EU-specific compliance move rather than a general-purpose AI detector, and it cannot prove authorship. The piece distinguishes provider marking from deployer disclosure under Article 50 of the AI Act, which applied from 2 August 2026. OpenAI plans to open-source the technology, but detector access remains limited to approved researchers."
+  },
+  {
+   "headline": "OpenAI to Introduce Text Watermarking in the EU",
+   "url": "https://forklog.com/en/openai-to-introduce-text-watermarking-in-the-eu/",
+   "outlet": "ForkLog",
+   "published": "2026-10-06",
+   "summary": "OpenAI will implement machine-readable text watermarking in the EU to comply with the AI Act, adding invisible watermarks to eligible ChatGPT and Codex responses over the coming weeks. The company has started accepting applications from researchers and expert organisations to test the textGrain detector, while stressing that a watermark does not automatically prove AI authorship. The absence of a watermark also does not prove a human wrote the text."
+  },
+  {
+   "headline": "OpenAI to watermark ChatGPT text - here's why",
+   "url": "https://www.samaa.tv/2087357990-openai-to-watermark-chatgpt-text-here-s-why",
+   "outlet": "SAMAA TV",
+   "published": "2026-10-06",
+   "summary": "OpenAI will add an invisible watermark to ChatGPT and Codex text for EU users, subtly influencing word choices to create a hidden statistical pattern. Because the pattern is embedded in the text itself, it should remain detectable when content is copied and pasted. The company cautions that the watermark does not identify who generated the text and cannot establish how much human judgement or editing was involved."
+  },
+  {
+   "headline": "OpenAI launches 'textGrain' invisible text watermarking in EU to comply with EU AI Act",
+   "url": "https://www.adgully.com/post/21745/openai-launches-textgrain-invisible-text-watermarking-in-eu-to-comply-with-eu-ai-act",
+   "outlet": "Adgully",
+   "published": "2026-10-06",
+   "summary": "OpenAI is deploying textGrain, its invisible text-watermarking technology, for eligible ChatGPT and Codex outputs in the EU, with enterprise API clients able to opt in globally. The feature extends OpenAI's broader provenance architecture, which already includes C2PA Content Credentials and audio-visual SynthID watermarks. OpenAI cautions that the watermark is not proof of authorship, ownership or accuracy, and plans to open-source the codebase eventually."
+  },
+  {
+   "headline": "OpenAI Will Introduce Watermarks for ChatGPT Text in the EU",
+   "url": "https://incrypted.com/en/openai-will-introduce-watermarks-for-chatgpt-text-in-the-eu/",
+   "outlet": "Incrypted",
+   "published": "2026-10-06",
+   "summary": "OpenAI will add invisible text watermarks to supported ChatGPT and Codex responses in the EU over the next few weeks, with API customers globally able to opt in voluntarily. The company has opened applications for detector access to approved researchers and expert organisations, citing the risk of false positives and false negatives. It stresses that no single method can fully verify content provenance, and that the absence of a watermark does not mean a human wrote the text."
+  },
+  {
+   "headline": "\"Looks like AI-written text?\" \"That's right\"…AI developers adding 'identification labels'",
+   "url": "https://www.khan.co.kr/en/article/202610061546017",
+   "outlet": "The Kyunghyang Shinmun",
+   "published": "2026-10-06",
+   "summary": "OpenAI's textGrain watermark embeds rules in how the model chooses words, effectively leaving a \"verbal tic\" that only it can recognise — a departure from older detectors that inferred authorship by style. The piece notes Anthropic added text watermarking to Claude in August and Google has applied SynthID to Gemini since 2024. It warns that even a human draft passed to AI for grammar correction may carry a watermark, complicating authorship judgements."
+  },
+  {
+   "headline": "OpenAI textGrain watermarking for ChatGPT and Codex to roll out in EU",
+   "url": "https://www.fonearena.com/blog/494156/openai-textgrain-watermarking-chatgpt-codex-eu.html",
+   "outlet": "FoneArena.com",
+   "published": "2026-10-06",
+   "summary": "OpenAI's technical report describes textGrain as coupling token generation to keyed pseudorandomness using optimal transport, applied to vocabulary blocks rather than each token independently. The system uses an entropy budget to control how much sampling randomness the watermark removes, with detection reconstructing the keyed information from the observed text. OpenAI says it saw no meaningful performance difference with and without watermarking across its Astra benchmarks."
+  },
+  {
+   "headline": "OpenAI to roll out text watermarking in EU, opens detector access to researchers",
+   "url": "https://www.storyboard18.com/amp/digital/openai-to-roll-out-text-watermarking-in-eu-opens-detector-access-to-researchers-112039.htm",
+   "outlet": "Storyboard18",
+   "published": "2026-10-06",
+   "summary": "OpenAI is introducing an invisible watermark for AI-generated text in the EU, extending its provenance efforts beyond images and audio in response to the AI Act. The company is opening applications for detector access to approved researchers and expert organisations, while emphasising that a watermark is not proof of AI authorship. OpenAI also notes that failing to detect a watermark does not prove a person wrote the text."
+  },
+  {
+   "headline": "Australia's ABC Rejects AI Copyright Opt-Out as Scraping Debate Intensifies",
+   "url": "https://the420.in/australia-abc-ai-copyright-opt-out-scraping-openai-anthropic/",
+   "outlet": "The420.in",
+   "published": "2026-10-06",
+   "summary": "Australia's national broadcaster has rejected calls to loosen copyright rules for AI companies, warning an opt-out system would force creators to police their own work. ABC told a parliamentary inquiry that the burden should stay on AI developers to obtain permission or a licence, and believes its public content has probably already been scraped. OpenAI, Anthropic and Australia's creative industries are clashing over whether to change copyright law for AI training."
+  },
+  {
+   "headline": "BMJ Group, Sage and more to share 20m research papers with AI company Redpine",
+   "url": "https://www.thebookseller.com/news/bmj-group-sage-and-more-to-share-20m-research-papers-with-ai-company-redpine",
+   "outlet": "The Bookseller",
+   "published": "2026-10-06",
+   "summary": "Five academic publishers — BMJ Group, Sage, IOP Publishing, IGI Global Scientific Publishing and Wanfang Data — have struck a deal with AI company Redpine to give AI agents licensed access to 20 million peer-reviewed research papers. The arrangement offers a licensed route to scholarly content for AI use, rather than relying on scraping."
+  },
+  {
+   "headline": "Sega now rules out generative AI for creative content: art, writing, and design stay human",
+   "url": "https://en.softonic.com/articles/sega-now-rules-out-generative-ai-for-creative-content-art-writing-and-design-stay-human",
+   "outlet": "Softonic",
+   "published": "2026-10-06",
+   "summary": "Sega has ruled out using generative AI for its creative content, keeping art, writing and design human-made.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI in Medical Writing: Why JACC Does Not Require Disclosure",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.032",
+   "outlet": "JACC",
+   "published": "2026-10-06",
+   "summary": "The Journal of the American College of Cardiology explains why it does not require disclosure of AI use in medical writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "Chaptershift to Sponsor the Prompty Awards, the Literary Contest for AI-Assisted Fiction",
+   "url": "https://www.openpr.com/news/4652455/chaptershift-to-sponsor-the-prompty-awards-the-literary",
+   "outlet": "openPR.com",
+   "published": "2026-10-06",
+   "summary": "The Prompty Awards, a literary contest for AI-assisted fiction, announced Chaptershift as a sponsor, with winners receiving a subscription to the AI-guided novel-writing app. The contest recognises fiction across six categories, with a $1,000 grand prize and a publishing deal with Apateon Press. The early bird deadline is November 1, 2026."
+  },
+  {
+   "headline": "'Culpability' book pick sparks AI discussions at Arlington Heights library",
+   "url": "https://www.dailyherald.com/20261006/news/culpability-book-pick-sparks-ai-discussions-at-arlington-heights-library/",
+   "outlet": "Daily Herald",
+   "published": "2026-10-06",
+   "summary": "The Arlington Heights library's selection of the book \"Culpability\" has sparked discussions about AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "Fan Fiction, AI-Generated Books, and Slow US Deals Among Trends Discussed at FBF",
+   "url": "https://lunch.publishersmarketplace.com/2026/10/fan-fiction-ai-generated-books-and-slow-us-deals-among-trends-discussed-at-fbf/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-10-06",
+   "summary": "The Frankfurt Book Fair opened with continued conversations around generative AI in publishing. Outgoing director Juergen Boos highlighted publishers' conflicting feelings — adopting AI for workflows while rejecting it over copyright — while German publishers association chair Sebastian Guggolz called AI \"a dual raid\" on books."
+  },
+  {
+   "headline": "Authors First launches in New York: authors keep control of adaptations",
+   "url": "https://en.softonic.com/articles/authors-first-launches-in-new-york-authors-keep-control-of-adaptations",
+   "outlet": "Softonic",
+   "published": "2026-10-06",
+   "summary": "Authors First has launched in New York with a focus on letting authors keep control of adaptations of their work.",
+   "headline_only": true
+  },
+  {
+   "headline": "OpenAI to Add Invisible Watermarks to ChatGPT Text in EU Under AI Act Rules",
+   "url": "https://www.tekedia.com/openai-to-add-invisible-watermarks-to-chatgpt-text-in-eu-under-ai-act-rules/",
+   "outlet": "Tekedia",
+   "published": "2026-10-06",
+   "summary": "OpenAI will begin adding invisible watermarks to ChatGPT and Codex text in the EU, embedding a statistical pattern directly into the generated words rather than using visible labels. The technical report was co-written with researchers from the University of Pennsylvania and Yale. OpenAI says the watermark travels with the text even when copied and pasted, but is not designed to establish definitive authorship."
+  },
+  {
+   "headline": "ChatGPT is forging signatures of real New Yorker cartoonists on AI-generated cartoons",
+   "url": "https://news.lavx.hu/article/chatgpt-is-forging-signatures-of-real-new-yorker-cartoonists-on-ai-generated-cartoons",
+   "outlet": "Lavx",
+   "published": "2026-10-06",
+   "summary": "ChatGPT is attaching real New Yorker cartoonists' signatures to AI-generated cartoons, reproducing pen names like \"BLOPER\" and \"e. flake\" without consent. More than 15 contributors, including Brendan Loper and Emily Flake, have found their signatures on images they never drew. Cartoonists call it false impersonation rather than mere style mimicry, since signatures act as certificates of authenticity."
+  }
+ ]
+}

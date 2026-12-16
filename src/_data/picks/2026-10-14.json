@@ -1,0 +1,93 @@
+{
+ "date": "2026-10-14",
+ "picks": [
+  {
+   "headline": "Orélien Admits Past Plagiarism but Denies AI-Writing Claims",
+   "url": "https://suaragarut.id/en/orelien-plagiarism-ai-authorship-dispute",
+   "outlet": "Oduu",
+   "published": "2026-10-13",
+   "summary": "Quebec author Thélyson Orélien acknowledged plagiarizing passages in some earlier writing but denied that AI generated his debut novel *C'était ça ou mourir*, after an anonymous Pangram analysis claimed the Prix du roman Fnac winner was entirely machine-written. Orélien said he used AI only occasionally for research, called the allegation \"slander and heresy,\" and said the backlash subjected him to racist harassment."
+  },
+  {
+   "headline": "How much AI is in Spain's bestselling books?",
+   "url": "https://english.elpais.com/technology/2026-10-13/how-much-ai-is-in-spains-bestselling-books.html",
+   "outlet": "EL PAÍS English",
+   "published": "2026-10-13",
+   "summary": "EL PAÍS ran the Pangram detector over 119 Spanish bestsellers from 2025–2026 and found 35 (29%) showed some AI-generated text, with 13 scoring above 50%. Nearly all the heavily AI-generated titles were self-published romances — politician Alvise Pérez's *Devuélveme mi país* measured 97% AI-generated — while established authors and traditional publishers showed no signs of AI use."
+  },
+  {
+   "headline": "Global creative bodies launch ethical AI charter 'in the vacuum of government policy'",
+   "url": "https://www.thebookseller.com/news/global-creative-bodies-launch-ethical-ai-charter-in-the-vacuum-of-government-policy",
+   "outlet": "The Bookseller",
+   "published": "2026-10-13",
+   "summary": "Global creative bodies have launched an ethical AI charter, framed as a response to what they describe as a vacuum in government policy.",
+   "headline_only": true
+  },
+  {
+   "headline": "Albanese plunges into AI copyright fight amid claims of 'stitch-up'",
+   "url": "https://www.afr.com/politics/federal/pocock-slams-ai-inquiry-as-political-stitch-up-20261013-p6150f",
+   "outlet": "Australian Financial Review",
+   "published": "2026-10-13",
+   "summary": "Australian Prime Minister Anthony Albanese gave his strongest comments yet backing copyright law changes, saying global AI labs are already training on Australian creatives' work without payment or consent, after a bipartisan parliamentary inquiry greenlit changes to make local model training easier."
+  },
+  {
+   "headline": "Australian voters back AI copyright changes — if creators get paid",
+   "url": "https://www.politico.com/news/2026/10/13/australians-give-green-light-to-copyright-law-changes-for-local-ai-training-01116388",
+   "outlet": "Politico",
+   "published": "2026-10-13",
+   "summary": "Australian voters support changes to copyright law that would allow local AI training, provided creators are paid for their work.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Questions AI Copyright Cases Need to Answer",
+   "url": "https://www.nationalreview.com/2026/10/the-questions-ai-copyright-cases-need-to-answer/",
+   "outlet": "National Review",
+   "published": "2026-10-13",
+   "summary": "National Review examines the questions that AI copyright cases still need to answer.",
+   "headline_only": true
+  },
+  {
+   "headline": "Parliamentary committee AI copyright green-light letter created in PM's office",
+   "url": "https://www.theaustralian.com.au/nation/politics/labor-and-coalition-look-set-to-change-copyright-laws-after-ai-lobbying/news-story/0647ef7ae7b600848941a694ceedcf28",
+   "outlet": "The Australian",
+   "published": "2026-10-13",
+   "summary": "A parliamentary committee's letter giving the green light to AI copyright changes was created in the Prime Minister's office, according to The Australian.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tech Bytes: Australia moves towards AI copyright overhaul as creators clash with global tech giants",
+   "url": "https://www.proactiveinvestors.com/companies/news/1099986/tech-bytes-australia-moves-towards-ai-copyright-overhaul-as-creators-clash-with-global-tech-giants-1099986.html",
+   "outlet": "Proactiveinvestors UK",
+   "published": "2026-10-13",
+   "summary": "Australia is moving toward an overhaul of its copyright laws as pressure mounts over how books, music, journalism and images can be used to train AI models. A bipartisan parliamentary committee has urged the government to reconsider whether existing copyright settings suit generative AI, amid lobbying from OpenAI and Anthropic on one side and creative industries warning against weakened protections on the other."
+  },
+  {
+   "headline": "OpenHerald Expands Coverage of AI Explainers and AI Writing Tools",
+   "url": "https://natlawreview.com/press-releases/openherald-expands-coverage-ai-explainers-and-ai-writing-tools",
+   "outlet": "The National Law Review",
+   "published": "2026-10-13",
+   "summary": "OpenHerald, an online technology publication, has expanded its editorial coverage of AI with explainers and reviews covering AI detection, AI humanization tools and the technology behind AI-generated writing. The coverage aims to explain in accessible language how detectors work, what humanizers attempt to do, and why automated systems sometimes flag text written by people."
+  },
+  {
+   "headline": "OpenHerald Expands Coverage of AI Explainers and AI Writing Tools",
+   "url": "https://www.einpresswire.com/article/949358049/openherald-expands-coverage-of-ai-explainers-and-ai-writing-tools",
+   "outlet": "EIN Presswire",
+   "published": "2026-10-13",
+   "summary": "OpenHerald, an online technology publication, has expanded its AI coverage to include AI detection, AI humanization tools and practical explainers on AI-generated writing."
+  },
+  {
+   "headline": "7 Best AI Detector Tools in 2026",
+   "url": "https://news.ssbcrack.com/best-ai-detector-tools/",
+   "outlet": "SSBCrack News",
+   "published": "2026-10-13",
+   "summary": "A roundup compares seven AI detector tools — including Originality.ai and GPTZero — across detection workflow, false-positive handling, and whether each fits education or publishing better. Pricing was checked in October 2026, and the guide cautions that accuracy figures come from vendor documentation rather than independent lab testing."
+  },
+  {
+   "headline": "Will Books Soon Come With a Certificate Proving They Were Written By Humans",
+   "url": "https://www.timesnownews.com/lifestyle/books/will-books-soon-come-with-a-certificate-proving-they-were-written-by-humans-article-156326716",
+   "outlet": "Times Now",
+   "published": "2026-10-13",
+   "summary": "Britain's Intellectual Property Office registered a certification mark for Books By People, an \"organic literature\" initiative whose thumbprint-style symbol would distinguish human-authored books from AI-generated ones, with five publishers signed up and the first certified book expected before the end of 2026. The piece weighs how certification raises difficult questions about where assistance ends and authorship begins, including Ted Chiang's argument that a work's provenance shapes how readers experience it."
+  }
+ ]
+}

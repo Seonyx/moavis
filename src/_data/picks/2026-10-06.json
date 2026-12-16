@@ -1,0 +1,119 @@
+{
+ "date": "2026-10-06",
+ "picks": [
+  {
+   "headline": "OpenAI details new text watermarking system for ChatGPT, Codex, API",
+   "url": "https://9to5mac.com/2026/10/05/openai-details-new-text-watermarking-system-for-chatgpt-codex-and-the-api/",
+   "outlet": "9to5Mac",
+   "published": "2026-10-05",
+   "summary": "OpenAI announced its text watermarking technology, \"textGrain,\" as a phased response to the EU AI Act's requirement that AI-generated text be machine-identifiable. The system embeds an invisible statistical signal in word choices; API customers worldwide can opt in now, while ChatGPT and Codex output in the EU gets watermarked in the coming weeks. Detector access is limited to approved researchers, and OpenAI notes the watermark degrades under editing and can produce false positives."
+  },
+  {
+   "headline": "After NIH, ORI Guidance, Northwestern AI Expert Says 'Finally,' Offers Highlights",
+   "url": "https://www.jdsupra.com/legalnews/after-nih-ori-guidance-northwestern-ai-5434887/",
+   "outlet": "JD Supra / HCCA",
+   "published": "2026-10-05",
+   "summary": "Northwestern's Mohammad Hosseini reacts to NIH and ORI guidance on generative AI in research misconduct, with a focus on hallucinated citations. The guidance grapples with whether fabricated references count as data fabrication — ORI notes they may, in contexts like literature reviews where references are themselves data."
+  },
+  {
+   "headline": "OpenAI Rolls Out Text Watermarks to Meet EU AI Act Mandates",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-rolls-out-text-watermarks-meet-european-union-ai-act-mandates/",
+   "outlet": "PYMNTS.com",
+   "published": "2026-10-05",
+   "summary": "OpenAI has begun a limited rollout of text watermarking and detection for select models, with global API opt-in and EU-wide ChatGPT/Codex watermarking to follow. The company stresses the watermark's limits: it can signal AI involvement but not how much human editing occurred, nor does it establish authorship or verify accuracy."
+  },
+  {
+   "headline": "OpenAI rolls out text watermarking under EU AI Act rules",
+   "url": "https://news.lavx.hu/article/openai-rolls-out-text-watermarking-under-eu-ai-act-rules",
+   "outlet": "LavX News",
+   "published": "2026-10-05",
+   "summary": "OpenAI will add invisible watermarks to ChatGPT and Codex output in the EU and let global API users opt in, while restricting detector access to approved researchers given reliability limits. The company reports textGrain matched or beat other approaches including SynthID, though detection drops sharply under synonym substitution and in domains like math."
+  },
+  {
+   "headline": "I'm Out Of Exile: What Getting Burned By AI Taught Me",
+   "url": "https://www.mediapost.com/publications/article/418496/im-out-of-exile-what-getting-burned-by-ai-taught.html",
+   "outlet": "MediaPost",
+   "published": "2026-10-05",
+   "summary": "Author Steven Rosenbaum reflects on the fallout after The New York Times found fabricated quotations in his AI-assisted book \"The Future of Truth.\" After months of \"self-imposed exile,\" he fact-checked and corrected the book, added a chapter on AI hallucinations, and returns to the public conversation with a sharp observation: \"The line between thinking and researching and reading and outlining and drafting and writing is really blurry.\""
+  },
+  {
+   "headline": "OpenAI Begins Phased Text Watermarking Under EU AI Act Rules",
+   "url": "https://www.unite.ai/openai-begins-phased-text-watermarking-under-eu-ai-act-rules/",
+   "outlet": "Unite.AI",
+   "published": "2026-10-05",
+   "summary": "OpenAI detailed its textGrain watermarking rollout, opening opt-in API watermarking globally and planning EU-only invisible watermarks for ChatGPT and Codex. The accompanying technical report, co-authored with University of Pennsylvania and Yale researchers, describes an entropy-calibrated approach that embeds a statistical signal in word choice while capping how much sampling entropy is sacrificed."
+  },
+  {
+   "headline": "Our approach to EU text provenance rules",
+   "url": "https://openai.com/index/eu-text-provenance/",
+   "outlet": "OpenAI",
+   "published": "2026-10-05",
+   "summary": "OpenAI's own announcement laying out its approach to EU text provenance rules, describing the phased text watermarking and detection rollout for ChatGPT, Codex, and the API.",
+   "headline_only": true
+  },
+  {
+   "headline": "Pew: 1 in 3 Newer Web Pages Show AI Signs. B2B Copy Risks Blending In",
+   "url": "https://news.designrush.com/pew-finds-ai-signs-1-3-new-web-pages",
+   "outlet": "DesignRush",
+   "published": "2026-10-05",
+   "summary": "A Pew Research Center snapshot found that over a third of webpages published after ChatGPT's release show significant signs of AI authorship, versus 10% of all pages sampled. The piece argues that generic AI-assisted B2B copy — \"streamlined solutions,\" \"industry-leading expertise\" — tells buyers little, and that original evidence and specific proof remain where human judgment matters."
+  },
+  {
+   "headline": "Australia's ABC rejects AI copyright carveout, believes already been scraped",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/10/06/australia039s-abc-rejects-ai-copyright-carveout-believes-already-been-scraped",
+   "outlet": "The Star (Reuters)",
+   "published": "2026-10-06",
+   "summary": "Australian content creators pushed back against AI companies seeking relaxed copyright laws, with the ABC's Kate Gilchrist arguing the current system is \"completely adequate\" and that an opt-out scheme would unfairly burden rightsholders. Anthropic and OpenAI executives told a parliamentary inquiry they want Australia to ease copyright rules so they can train models on local content."
+  },
+  {
+   "headline": "American literary agents convene amid opportunity and controversy",
+   "url": "https://www.thebookseller.com/comment/american-literary-agents-convene-amid-opportunity-and-controversy",
+   "outlet": "The Bookseller",
+   "published": "2026-10-05",
+   "summary": "US book agents opened up about their current AI use and the guardrails they've put in place at New York's 2026 People of Publishing conference, amid broader debate over the technology's place in the book trade.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Is Making Workplace Writing Easier, But Writers Are Paying The Price",
+   "url": "https://allwork.space/2026/10/ai-is-making-workplace-writing-easier-but-writers-are-paying-the-price/",
+   "outlet": "Allwork.Space",
+   "published": "2026-10-05",
+   "summary": "AI is increasingly embraced for routine office writing — emails, marketing copy, self-evaluations — and treated as an expected skill, but professional writers face a very different calculation: for them, writing is the product, not a chore. The piece notes some companies are already banning AI-generated client communications after finding the documents grew longer without becoming more useful."
+  },
+  {
+   "headline": "OpenAI Plans EU Text Watermarks for ChatGPT and Codex",
+   "url": "https://www.citybiz.co/article/914069/openai-plans-eu-text-watermarks-for-chatgpt-and-codex/",
+   "outlet": "citybiz",
+   "published": "2026-10-05",
+   "summary": "OpenAI will add invisible textGrain watermarks to ChatGPT and Codex output in the EU, with global API opt-in off by default and detector access limited to approved researchers. The piece notes that for publishers and businesses relying on AI-assisted writing, the system offers only a limited signal of origin, not a definitive assessment of authorship."
+  },
+  {
+   "headline": "arXiv Limits Submissions To Two Per Month Amid AI-Linked Research Boom",
+   "url": "https://officechai.com/ai/arxiv-limits-submissions-to-two-per-month-amid-ai-linked-research-boom/",
+   "outlet": "OfficeChai",
+   "published": "2026-10-05",
+   "summary": "arXiv is capping authors at two submissions per month after AI-assisted writing made its old moderation approach unworkable, with September submissions hitting a record 40,363. Moderators report a rise in thin \"salami\" papers and dense AI-written submissions from a small group of authors consuming a disproportionate share of review time."
+  },
+  {
+   "headline": "Ryne AI Review 2026: Is It Really Undetectable AI?",
+   "url": "https://gisuser.com/2026/10/ryne-ai-review-2026-is-it-really-undetectable-ai/amp/",
+   "outlet": "GIS user technology news",
+   "published": "2026-10-05",
+   "summary": "A review of Ryne AI, a text-humanization tool that rewrites AI-generated prose to read more naturally, cautions that \"undetectable AI\" is a misnomer — detectors vary, change over time, and provide no universal test of authorship. The piece advises treating humanizers as a revision aid rather than a guarantee against detection."
+  },
+  {
+   "headline": "New AI Detector Spots Machine-Written Science Papers With 91.5% Accuracy",
+   "url": "https://bioengineer.org/new-ai-detector-spots-machine-written-science-papers-with-91-5-accuracy/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-10-05",
+   "summary": "Researchers at Princess Sumaya University for Technology in Jordan unveiled AISciDetector, a hybrid system that combines a BigBird transformer encoder with a deep neural network to tell human-written scientific text from LLM output. It hit 91.5% accuracy in benchmarks, outpacing classical baselines and several transformer competitors, as journals grapple with a flood of convincing machine-generated prose."
+  },
+  {
+   "headline": "Everyone Won the Ross Fair Use Appeal. Except Ross.",
+   "url": "https://copyrightlately.com/thomson-reuters-v-ross-fair-use-generative-ai/",
+   "outlet": "Copyright Lately",
+   "published": "2026-10-05",
+   "summary": "The Third Circuit's ruling in Thomson Reuters v. Ross Intelligence has both sides claiming victory: the Authors Guild says it \"vindicates copyright law,\" while tech advocates argue it \"implicitly confirms\" that transformative generative AI training is likely fair use. Ross itself lost the appeal, its business already dead years before ChatGPT arrived."
+  }
+ ]
+}

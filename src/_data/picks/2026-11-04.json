@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-04",
+ "picks": [
+  {
+   "headline": "Mike Taylor says a $50, one-hour loop can teach Claude your writing voice",
+   "url": "https://finance.biggo.com/news/cc1158b6f8002b01",
+   "outlet": "BigGo Finance",
+   "published": "2026-11-03",
+   "summary": "Mike Taylor, who runs evals at Every, argues the fix for generic AI writing isn't a cleverer prompt but a scoreboard — an automated judge that compares two Claude drafts against a real published piece and asks which is closer. Stripped to a style-free brief, a challenger skill climbs from winning about 50% of head-to-heads to roughly 90%, at a cost of around $50 in tokens. The model derives his stylistic rules from data alone, which he frames as \"AI is prompt engineering itself.\""
+  },
+  {
+   "headline": "Music industry intervenes in OpenAI's legal battle with newspapers and authors",
+   "url": "https://completemusicupdate.com/music-industry-intervenes-in-open-ais-big-legal-battle-with-newspapers-and-authors/",
+   "outlet": "CMU",
+   "published": "2026-11-03",
+   "summary": "The RIAA, NMPA and other US music bodies have filed an amicus brief in the authors-and-newspapers case against OpenAI, arguing AI training should never count as fair use. The filing pointedly rejects the Trump DOJ's earlier warning that a no-fair-use ruling would \"severely hamper\" US AI leadership. Copyright's purpose, the groups argue, is to encourage humans to create works — not to let AI companies copy them without permission."
+  },
+  {
+   "headline": "FeedHive – Social Media Management, AI Content Creation & Publishing Automation",
+   "url": "https://quasa.io/video/feedhive-social-media-management-ai-content-creation-publishing-automation",
+   "outlet": "Quasa",
+   "published": "2026-11-03",
+   "summary": "A review of FeedHive, a social media management platform founded by Simon Høiberg that pairs AI drafting tools with a visual calendar, scheduled publishing, content recycling and approval workflows. Plans range from €15 to €239 a month billed annually, with AI credits and automation quotas varying by tier. It's pitched at creators, brands and agencies managing recurring publishing across multiple accounts."
+  },
+  {
+   "headline": "Clever AI Humanizer Review: Is This Free Writing Tool Worth Trying?",
+   "url": "https://www.techloy.com/clever-ai-humanizer-review-is-this-free-writing-tool-worth-trying/",
+   "outlet": "Techloy",
+   "published": "2026-11-03",
+   "summary": "Clever AI Humanizer is a free online tool that smooths machine-assisted drafts — fixing repetitive phrasing, predictable sentence patterns and awkward transitions — with support for up to 3,000 words per request and English, Spanish and Portuguese. It bundles an AI detector, paraphraser and grammar checker alongside \"Normal\" and \"Clear & Structured\" modes. The review stresses that automated edits still need a human pass before publishing."
+  },
+  {
+   "headline": "Digital Science acquires Jenni AI to connect research sources",
+   "url": "https://www.edtechinnovationhub.com/news/digital-science-acquires-jenni-ai-bringing-8-million-users-into-its-research-portfolio",
+   "outlet": "EdTech Innovation Hub",
+   "published": "2026-11-03",
+   "summary": "Digital Science has acquired Jenni AI, an academic research and writing platform used by more than eight million students and researchers, and will connect its citation tools to the 171-million-publication Dimensions database. The point is to fix a known AI failure mode — generated references that point to papers that don't exist — by letting users trace every suggested source to the published record. Jenni AI continues as a standalone product under its existing name, team and pricing."
+  },
+  {
+   "headline": "Copyright Infringement Lawsuit Against OpenAI Draws More than 50 Amicus Briefs",
+   "url": "https://publishingperspectives.com/2026/11/copyright-infringement-lawsuit-against-openai-draws-more-than-50-very-illuminating-amicus-briefs/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-11-03",
+   "summary": "The consolidated In re OpenAI Copyright Infringement Litigation — which folds in suits from the Authors Guild and the New York Times — received 51 amicus briefs by the October 30 deadline, with 26 backing the plaintiffs, 18 the defendants and eight neutral. The cross-motions for summary judgment center on whether training on copyrighted works is fair use, with a final round of briefs due November 6 before oral arguments. Editor Andrew Albanese calls the pile \"an outstanding resource for understanding the fault lines\" in the most closely watched AI lawsuit in the world."
+  },
+  {
+   "headline": "These Are the Social Media Sites With the Most AI Slop",
+   "url": "https://www.inc.com/jessica-stillman/these-are-the-social-media-sites-with-the-most-ai-slop-according-to-a-new-analysis-of-1-million-posts/91427512",
+   "outlet": "Inc. Magazine",
+   "published": "2026-11-03",
+   "summary": "A new analysis of one million posts ranks which social media sites carry the most AI-generated slop.",
+   "headline_only": true
+  },
+  {
+   "headline": "The artificial \"hand\" on the manuscript",
+   "url": "https://en.philenews.com/opinion/the-artificial-hand-on-the-manuscript/",
+   "outlet": "PhileNews",
+   "published": "2026-11-03",
+   "summary": "A survey of recent cases where books were withdrawn or disqualified over suspected AI authorship — Hachette's recall of Mia Ballard's Shy Girl, the two-million-dollar bid pulled for Jerry Falade's crime novel, and Thélyson Orélien's Goncourt shortlist removal — all driven by doubt rather than proof. Detection tools return percentages, not certainties, and are prone to false positives, especially for non-English-language writers. A July study of 14,419 self-published Amazon titles found about 20% contained substantial AI text, none of it disclosed as required."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "date": "2026-11-09",
+ "picks": [
+  {
+   "headline": "Australians oppose copyright changes for AI training",
+   "url": "https://itbrief.com.au/story/australians-oppose-copyright-changes-for-ai-training",
+   "outlet": "IT Brief Australia",
+   "published": "2026-11-08",
+   "summary": "New polling commissioned by the Australian Recording Industry Association shows Australians overwhelmingly oppose loosening copyright law to let AI companies train on creative work without permission — 78% support keeping the current requirement and only 9% favour removing it. Support for creator control holds across every demographic and party line, with 74% saying creators should decide whether their work is used for AI training."
+  },
+  {
+   "headline": "Why Australia Cannot Afford To Give Big Tech A Free Pass On Ai Copyright",
+   "url": "https://geosirius.ifz.ru/australia-cannot-afford-give-big-tech-free-pass-ai-copyright",
+   "outlet": "Geosirius",
+   "published": "2026-11-08",
+   "summary": "An opinion piece arguing Australia can't afford to give big tech a free pass on AI copyright, warning that an opt-out framework would hand AI companies default permission while forcing creators to do the administrative legwork. The author contends a single country's weak copyright regime would become an international backdoor for scraping music, journalism, and books worldwide."
+  },
+  {
+   "headline": "Weakening AI copyright law will spell 'disaster for creativity', global music body warns Albanese",
+   "url": "https://www.theguardian.com/technology/2026/nov/09/weakening-ai-copyright-law-will-spell-disaster-for-creativity-australia",
+   "outlet": "the Guardian",
+   "published": "2026-11-08",
+   "summary": "IFPI chief executive Victoria Oakley has warned that weakening Australia's copyright protections to aid AI companies would be \"ridiculous and dangerous\" and a \"disaster for creativity,\" as Labor weighs an Anthropic-proposed opt-out model. Oakley says a single safe harbour would let AI firms train on music and culture from anywhere in the world."
+  },
+  {
+   "headline": "AI Copyright and International Law: Training Data Under Berne and TRIPS",
+   "url": "https://www.diplomacyandlaw.com/post/ai-copyright-international-law",
+   "outlet": "Diplomacy and Law",
+   "published": "2026-11-08",
+   "summary": "An explainer on how international copyright treaties — the Berne Convention and TRIPS — apply to AI training data, finding that neither treaty expressly authorizes AI training on copyrighted works. The legality of any given training operation depends on national law, with the EU relying on text-and-data-mining exceptions, the US on fair use, and Japan and Singapore on provisions accommodating computational analysis."
+  },
+  {
+   "headline": "Stanford STORM AI: What It Is and How It Drafts Wikipedia-Style Articles",
+   "url": "https://casrai.org/guides/storm-ai",
+   "outlet": "CASRAI",
+   "published": "2026-11-08",
+   "summary": "Stanford STORM is a research writing system that does the pre-writing work for a Wikipedia-style article — researching a topic online, asking questions from multiple perspectives, and producing an outline and a cited draft. Built on a large language model combined with search, it is a tool for gathering and structuring material rather than a source to cite in place of the ones it found."
+  },
+  {
+   "headline": "Compilatio: Plans, Sources and vs iThenticate",
+   "url": "https://casrai.org/guides/compilatio",
+   "outlet": "CASRAI",
+   "published": "2026-11-08",
+   "summary": "Compilatio is a French similarity-detection and AI-writing-detection service sold mainly to universities, reporting four kinds of similarity — verbatim text, translated text, syntactic rewording, and semantic paraphrase. The vendor's guidance treats scores below 10% as normal, 10–25% as warranting verification, and above 25% as needing careful review, while stressing that AI-detection flags alone never prove anything."
+  },
+  {
+   "headline": "New Open-Source Tool Aims to Make AI Paper Writing Transparent",
+   "url": "https://bioengineer.org/new-open-source-tool-aims-to-make-ai-paper-writing-transparent/",
+   "outlet": "Bioengineer.org",
+   "published": "2026-11-08",
+   "summary": "A report in Genomics & Informatics introduces a structured, human-in-the-loop approach to AI-assisted academic writing that captures an author's core perspective and section-specific key points rather than requiring disclosure of complex AI prompts. The open-source tool walks authors through perspective defining, outlining, and drafting, aiming to preserve scientific integrity while helping non-native English speakers."
+  },
+  {
+   "headline": "AI Is Part of My Editorial Team. It Is Not the Author.",
+   "url": "http://www.blackengineer.com/api/amp/leading-voices/ai-is-part-of-my-editorial-team-it-is-not-the-author/",
+   "outlet": "Black Engineer",
+   "published": "2026-11-08",
+   "summary": "A veteran publishing figure argues that AI should be treated as another member of the editorial team — assistance, not authorship. The line that matters is whether a human originates the idea, argument, and direction and simply uses AI to refine it, versus letting AI originate and write the finished product without meaningful human involvement."
+  },
+  {
+   "headline": "AI-Generated Books in Tamil Nadu Library? 1,800+ Books Under Scanner as Probe Begins",
+   "url": "https://www.ndtv.com/video/ai-generated-books-in-tamil-nadu-library-1-800-books-under-scanner-as-probe-begins-1187648",
+   "outlet": "NDTV",
+   "published": "2026-11-08",
+   "summary": "Report that more than 1,800 books are under scanner as a probe begins into AI-generated books in Tamil Nadu libraries.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu AI Scam: TVK Accuses DMK of Book Fraud",
+   "url": "https://newskarnataka.com/india/tamil-nadu-ai-scam-tvk-accuses-dmk-of-book-fraud/08112026/",
+   "outlet": "News Karnataka",
+   "published": "2026-11-08",
+   "summary": "Tamil Nadu School Education Minister A. Rajmohan has accused the previous DMK government of orchestrating what he called India's first AI scam, alleging thousands of AI-generated books with fabricated author names were bought for the Periyar Arivulagam library in Coimbatore from a single publisher, Agal Vilakku Pathippagam. The DMK has rejected the accusations, and the state has announced a vigilance complaint and further investigations."
+  },
+  {
+   "headline": "Tamil Nadu Minister Alleges AI-Generated Book Fraud in ₹50 Crore Library Procurement Row",
+   "url": "https://the420.in/tamil-nadu-ai-library-procurement-fraud/",
+   "outlet": "The 420.in",
+   "published": "2026-11-08",
+   "summary": "Coverage of the same row, detailing how writer Perumal Murugan, a member of the book recommendation committee, questioned the purchase of nearly 1,800 books from Agal Vilakku Pathippagam — some priced at ₹1,400 or more — with fabricated author names and factual errors in established Tamil works. Rajmohan alleges similar AI-generated book purchases were planned for libraries in Tiruchirappalli, Salem, Cuddalore, and Tirunelveli."
+  },
+  {
+   "headline": "AI-Generated Books in Tamil Nadu Library? 1,800+ Books Under Scanner as Probe Begins",
+   "url": "https://www.youtube.com/watch?v=PdTztH58PT4",
+   "outlet": "YouTube",
+   "published": "2026-11-08",
+   "summary": "Video report on the widening Tamil Nadu library controversy, with more than 1,800 books under scanner as a probe begins into AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "Vijay And DMK Face Questions Over Fake Authors And AI Generated Books In Library Controversy",
+   "url": "https://www.cinejosh.com/news/1/131196/vijay-and-dmk-face-questions-over-fake-authors-and-ai-generated-books-in-library-controversy.html",
+   "outlet": "cinejosh.com",
+   "published": "2026-11-08",
+   "summary": "Report on the political confrontation between Chief Minister Vijay's TVK government and the DMK over allegedly AI-generated books with fake author names — including \"Trisha Vijay\" — bought for the Periyar Arivulagam library. Writer Perumal Murugan first raised questions, alleging books normally costing ₹200–300 were bought for ₹1,200–1,500."
+  },
+  {
+   "headline": "India's first AI scam: TVK minister jabs DMK over multi-crore Periyar library fraud",
+   "url": "https://www.indiatoday.in/india/south/story/tamil-nadu-library-scam-rajmohan-dmk-ai-generated-books-periyar-arivulagam-3034804-2026-11-08",
+   "outlet": "India Today",
+   "published": "2026-11-08",
+   "summary": "India Today's account of the press conference where Rajmohan labelled the Periyar Arivulagam procurement \"India's first AI scam,\" alleging AI-generated books with fabricated author names — including 'Thamarai Murali', 'Kamalambal Karunanidhi' and 'Trisha Vijay' — were bought from Agal Vilakku Pathippagam. He claims similar purchases were planned for libraries in Tiruchirappalli, Salem, Cuddalore and Tirunelveli at ₹50 crore each."
+  },
+  {
+   "headline": "DMK govt orchestrated country's first AI scam: Minister A Rajmohan",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/08/dmk-govt-orchestrated-countrys-first-ai-scam-minister-a-rajmohan",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-08",
+   "summary": "Rajmohan accused the DMK of \"orchestrating the country's first AI scam,\" saying AI-generated books from Agalvilakku Publications and other publishers were found in several libraries including Connemara, Anna Centenary, and Kalaignar Centenary. He said a special committee would inspect libraries and cancel such purchases, while the administration at Periyar Arivulagam removed the publishers' books from its shelves."
+  }
+ ]
+}

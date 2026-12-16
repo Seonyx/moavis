@@ -1,0 +1,113 @@
+{
+ "date": "2026-11-06",
+ "picks": [
+  {
+   "headline": "Accenture's AI Report Contained 31 Fake Citations: The Company Blames Human Error",
+   "url": "https://www.techtimes.co.uk/gptzero-flags-citations-accenture-linked-papers-1809742",
+   "outlet": "Tech Times UK",
+   "published": "2026-11-05",
+   "summary": "GPTZero says it flagged 31 citations as hallucinated across three papers linked to Accenture, including an agriculture policy report co-produced with IE University and two arXiv papers by Accenture researchers. Accenture attributed the errors in the agriculture report to human error and said it found no evidence AI caused them, though the available coverage doesn't show it examined the other two papers. GPTZero's definition covers citations that don't match any real source or combine details from different sources, so the 31 are flagged rather than proven nonexistent studies."
+  },
+  {
+   "headline": "Herald Press writers could benefit from AI copyright settlement",
+   "url": "https://anabaptistworld.org/herald-press-writers-could-benefit-from-ai-copyright-settlement/",
+   "outlet": "Anabaptist World",
+   "published": "2026-11-05",
+   "summary": "Nearly 200 Herald Press titles are included in the Bartz v. Anthropic class-action settlement, under which Anthropic agreed to pay $1.5 billion after training Claude on more than 7 million books from pirated \"shadow\" libraries. MennoMedia, Herald Press's parent, filed on behalf of all authors and tracked down heirs so they could claim their share, with estimates around $3,100 per work after fees. It also finalized a statement for copyright pages declaring its titles human-generated, along with new AI guidelines for writers."
+  },
+  {
+   "headline": "Swiss newsrooms adopt AI, but productivity gains remain unproven",
+   "url": "https://tomorrowspublisher.today/news/swiss-newsrooms-adopt-ai-but-productivity-gains-remain-unproven-c7c064719b90/index.html",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-11-06",
+   "summary": "Swiss publishers including Tamedia, NZZ and Ringier are using AI for transcription, summaries and headline suggestions, but its productivity gains remain unproven. A University of Zurich survey found 53.6% of respondents would read journalism written with AI assistance, versus 23.8% for fully AI-generated articles. Researchers found disclosure shaped immediate responses without shifting broader preferences, and transparency around AI use remains uncommon across the industry."
+  },
+  {
+   "headline": "NYT Demands Brave Shut Down Its Paywall Blocker and End Deals With AI Firms",
+   "url": "https://techstory.in/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/",
+   "outlet": "TechStory",
+   "published": "2026-11-05",
+   "summary": "The New York Times is demanding that Brave shut down its paywall blocker and end its deals with AI firms.",
+   "headline_only": true
+  },
+  {
+   "headline": "Meet Smooli AI: Writing Tools That Speed Up Everyday Content Work",
+   "url": "https://www.financialcontent.com/article/worldnewswire-2026-11-5-meet-smooli-ai-writing-tools-that-speed-up-everyday-content-work",
+   "outlet": "FinancialContent",
+   "published": "2026-11-05",
+   "summary": "Smooli AI is a web-based platform that bundles AI-assisted writing tools alongside website analysis, file conversion, content evaluation and security utilities into a single interface. The pitch is consolidation: writers, marketers and students can handle routine digital tasks without jumping between separate tools. The copy frames the AI writing category as a starting point for drafts rather than a replacement for human review."
+  },
+  {
+   "headline": "AI Blog Generator Tools Compared: 10 Options for 2026",
+   "url": "https://www.thekeyword.co/learn/ai-blog-generator",
+   "outlet": "The Keyword",
+   "published": "2026-11-05",
+   "summary": "Ahrefs' The Keyword compares ten AI blog generators for 2026, arguing the right pick depends on a team's publishing bottleneck — keyword research, rewriting client copy, or slow CMS handoffs — rather than on the flashiest demo. It cites an Ahrefs survey of 879 marketers finding AI-assisted teams published 42% more content per month. The recommendations are workflow-based, with platforms like Outrank (SEO-led production) and Jasper (brand-voice consistency) evaluated on what they automate versus the editorial review they leave behind."
+  },
+  {
+   "headline": "Literary prizes are for writers, not machines",
+   "url": "https://www.prospectmagazine.co.uk/culture/the-culture-newsletter/75541/literary-prizes-are-for-writers-not-machines-france-ai-writing",
+   "outlet": "Prospect Magazine",
+   "published": "2026-11-05",
+   "summary": "Prospect Magazine examines France's new Prix Pascal de Littérature IA, a prize for fiction written by a large language model, with the human entrant required to submit their prompts and process to prove the machine did the writing. It arrives after scandals in which Thélyson Orélien and Jamir Nazir were accused of AI-assisted work, and alongside the Society of Authors' \"Human Authored\" logo scheme. The SoA also launched an ethical AI charter with international writers' groups in mid-October, only to withdraw it a week later after member backlash."
+  },
+  {
+   "headline": "Norton Revamp News Engine brings cited web search into professional reputation management",
+   "url": "https://www.remio.ai/post/norton-revamp-news-engine-brings-cited-web-search-into-professional-reputation-m",
+   "outlet": "Remio",
+   "published": "2026-11-05",
+   "summary": "Gen Digital's Norton Revamp News Engine connects professional content suggestions with cited web search, grounding recommendations in current sources rather than model knowledge alone. The AWS case study describes an existing product, launched in March 2026, that shifts the product decision upstream from drafting to selecting which developments deserve attention and what evidence supports them. The piece argues this distinction matters because an inaccurate recommendation can move from a private interface into a public professional statement."
+  },
+  {
+   "headline": "AI's role in book publishing raises questions about quality, transparency",
+   "url": "https://www.facebook.com/WLOXTV/posts/roy-howard-community-journalism-center-state-ais-role-in-book-publishing-raises-/1575447877946211/",
+   "outlet": "WLOX TV via Facebook",
+   "published": "2026-11-05",
+   "summary": "WLOX TV shares a Roy Howard Community Journalism Center report on how AI's role in book publishing is raising questions about quality and transparency.",
+   "headline_only": true
+  },
+  {
+   "headline": "How Smooli AI Helps Freelancers and Students Stay Productive",
+   "url": "https://pctechmag.com/2026/11/how-smooli-ai-helps-freelancers-and-students-stay-productive/",
+   "outlet": "PC Tech Magazine",
+   "published": "2026-11-05",
+   "summary": "PC Tech Magazine profiles Smooli AI, a free, no-account-required platform bundling AI-assisted writing, file conversion and website utilities aimed at freelancers and students. The piece positions the writing tools as support for drafting emails, proposals and content, with users expected to personalize and review output rather than publish it raw."
+  },
+  {
+   "headline": "Quietly feeling unimpactful: How to kill common AI darlings in your writing",
+   "url": "https://www.prdaily.com/quietly-feeling-unimpactful-how-to-kill-common-ai-darlings-in-your-writing/",
+   "outlet": "PR Daily",
+   "published": "2026-11-05",
+   "summary": "PR Daily rounds up the AI \"tells\" that have worn out their welcome in workplace writing, drawn from a LinkedIn call for tired words and phrases. It singles out filler like \"quietly,\" \"feel/feels,\" and \"impact/impactful,\" arguing they're imprecise enough to fit any context while adding no substance. The fix is to cut them and rework sentences around clear actors, actions and evidence."
+  },
+  {
+   "headline": "tabla! talks: Can Human Writers Survive the Age of AI?",
+   "url": "https://www.tabla.com.sg/community/tabla-talks-can-human-writers-survive-age-ai?ref=home-community",
+   "outlet": "Tabla",
+   "published": "2026-11-05",
+   "summary": "Singapore's tabla! Talks gathered three authors — Sunanda Verma, Push Sharma and Rahul Singh — to ask whether human writers can survive the age of AI. The conversation ranges from publishers favouring commercial appeal over literary merit to the ethics of AI-assisted writing and whether authors should disclose their reliance on tools like ChatGPT. It closes on the question of whether, twenty years from now, great storytelling will depend on human imagination or machines."
+  },
+  {
+   "headline": "Théâtre D'opéra Spatial: Reconsidering the Allen Case and the \"Prompts Alone\" Interpretation",
+   "url": "https://www.seyfarth.com/news-insights/theatre-dopera-spatialreconsidering-the-allen-case-and-the-prompts-alone-interpretation.html",
+   "outlet": "Seyfarth Shaw",
+   "published": "2026-11-06",
+   "summary": "Seyfarth Shaw revisits Allen v. Perlmutter, the case over Jason Allen's AI-assisted Théâtre D'opéra Spatial, as the Colorado district court weighs summary judgment on the Copyright Office's \"Human Authorship Rule.\" The Office treats the Midjourney output and Allen's later edits as separate works, excluding the AI-generated portion from copyright regardless of the 624 prompts used. Allen counters that the piece is a single work he authored with assistive tools, and the post weighs likely outcomes and implications."
+  },
+  {
+   "headline": "AI is pushing writers to make mistakes to prove they are human",
+   "url": "https://www.jordannews.jo/Section-120/All/AI-is-pushing-writers-to-make-mistakes-to-prove-they-are-human-58538",
+   "outlet": "Jordan News",
+   "published": "2026-11-05",
+   "summary": "Jordan News reports that AI detection pressure is pushing writers to deliberately introduce mistakes to prove they are human.",
+   "headline_only": true
+  },
+  {
+   "headline": "News for emerging authors: October",
+   "url": "https://www.thebookseller.com/comment/news-for-emerging-authors-october-2026",
+   "outlet": "The Bookseller",
+   "published": "2026-11-05",
+   "summary": "The Bookseller's October digest for emerging authors leads with AI's continuing disruption of publishing, covering the Caine Prize's \"human-centred process\" after a Zimbabwean winner was accused of AI use. It argues such accusations increasingly read as envy aimed at writers of colour winning prizes. It also reports on ghostwriters facing falling commissions as machine-written manuscripts rise."
+  }
+ ]
+}

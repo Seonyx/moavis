@@ -1,0 +1,31 @@
+---
+pagination:
+  data: pickDays
+  size: 1
+  alias: day
+permalink: "/picks/{{ day.date }}/"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "Mo's Newsletter Picks: {{ day.dateObj | readableDate }}"
+  description: "AI, writing and publishing news picked for Maureen Avis's newsletter on {{ day.dateObj | readableDate }}."
+---
+{% extends "layouts/base.njk" %}
+
+{% block head %}
+<link rel="stylesheet" href="{{ '/assets/css/picks.css' | assetUrl }}">
+{% endblock %}
+
+{% block content %}
+<main class="picks-container">
+    <p class="picks-back"><a href="/picks/">All picks</a></p>
+    <h2 class="picks-heading">Mo's Newsletter Picks</h2>
+    <p class="picks-date"><time datetime="{{ day.date }}">{{ day.dateObj | readableDate }}</time></p>
+
+    {% include "partials/pick-list.njk" %}
+
+    <nav class="picks-nav" aria-label="Other days">
+        {% if day.older %}<a href="{{ day.older.url }}" rel="prev">&larr; {{ day.older.dateObj | readableDate }}</a>{% else %}<span></span>{% endif %}
+        {% if day.newer %}<a href="{{ day.newer.url }}" rel="next">{{ day.newer.dateObj | readableDate }} &rarr;</a>{% endif %}
+    </nav>
+</main>
+{% endblock %}

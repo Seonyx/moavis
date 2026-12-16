@@ -1,0 +1,93 @@
+{
+ "date": "2026-11-16",
+ "picks": [
+  {
+   "headline": "AI Writing Shifts Across 1.8M Engineering Papers - CASRAI",
+   "url": "https://casrai.org/news/engineering-writing-changes-generative-ai-1-8m-articles-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-15",
+   "summary": "An arXiv preprint from Texas A&M researcher Taner Cokyasar analyzed 1.8 million engineering-journal articles from 2015–2025 and found language-model marker words surged 81.8% above trend after ChatGPT's release, while formal AI-disclosure statements remained scarce. The study offers empirical benchmarks for journal editors and research-integrity officers."
+  },
+  {
+   "headline": "AI copyright opt-out 'devastating' for creators: Ex-ACCC Rod Sims",
+   "url": "https://www.theaustralian.com.au/business/media/labors-proposed-ai-copyright-changes-will-devastate-australian-creative-industries-warms-exaccc-chair-rod-sims/news-story/b9ad85d4b6fedf9feeb13502cec12f5c",
+   "outlet": "The Australian",
+   "published": "2026-11-15",
+   "summary": "Former ACCC chair Rod Sims warns that Labor's proposed AI copyright opt-out changes would be devastating for Australian creative industries.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Daily 51 puts a human publisher at the end of its AI newsroom",
+   "url": "https://tomorrowspublisher.today/news/the-daily-51-puts-a-human-publisher-at-the-end-of-its-ai-newsroom-61389ff9d73a/index.html",
+   "outlet": "Tomorrow's Publisher",
+   "published": "2026-11-16",
+   "summary": "The Daily 51 is positioning itself as a human-led publishing experiment where AI drafts and develops stories, but publisher Jason Olbourne retains final say over what runs. Its planned output includes a daily news edition and books released in instalments, though its safeguards remain unverified."
+  },
+  {
+   "headline": "Chatham Draft AI Policy: Honor Code Misconduct - CASRAI",
+   "url": "https://casrai.org/news/chatham-university-draft-generative-ai-policy-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-15",
+   "summary": "Chatham University's faculty senate is drafting its first university-wide generative AI policy, which would treat unauthorized or unacknowledged student AI use as Honor Code misconduct. The draft, reported by the student paper The Communiqué, allows AI only when instructors permit it, with a campus comment period expected in January 2027."
+  },
+  {
+   "headline": "Citation Habits Linked to AI Writing in Science - CASRAI",
+   "url": "https://casrai.org/news/citation-practices-linked-ai-scientific-writing-openalex-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-15",
+   "summary": "A Peking University preprint tracked 71,133 first-authors across 565,602 papers and found that researchers who resist AI in their scientific writing tend to cite older, familiar literature. The share of \"resistant\" authors shrank from 52.9% in 2023–24 to 37.2% by September 2026, with disciplinary and collaborator networks driving adoption more than individual career factors."
+  },
+  {
+   "headline": "Students and colleges adapt as AI reshapes applications",
+   "url": "https://mezha.net/eng/news/mezha-bd8c30a3d5275fe9ff48450b_students_and_colleges/",
+   "outlet": "Межа",
+   "published": "2026-11-15",
+   "summary": "High schoolers are increasingly turning to chatbots for college application essays and school research, while admissions offices revise their rules and test AI tools to review applications. Caltech calls it unethical to replace a student's voice with AI-generated content, while UNC-Chapel Hill dropped automatic AI essay scoring because AI-assisted writing made the ratings unreliable."
+  },
+  {
+   "headline": "TN suspends five library officials over procurement of AI-generated books",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/tn-suspends-five-library-officials-over-procurement-of-ai-generated-books/articleshow/135861968.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-15",
+   "summary": "Tamil Nadu has suspended five library officials over the procurement of AI-generated books, the latest fallout from the state's fake-author and stolen-ISBN scandal.",
+   "headline_only": true
+  },
+  {
+   "headline": "1063 books sealed away in 162 Chennai libraries amid probe into alleged AI book scam",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/1063-books-sealed-away-in-162-chennai-libraries-amid-probe-into-alleged-ai-book-scam/articleshow/135861539.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-15",
+   "summary": "Authorities have sealed 1,063 books across 162 Chennai libraries as part of the probe into the alleged AI-generated book scam.",
+   "headline_only": true
+  },
+  {
+   "headline": "Author Says the Hundreds of Full-Length Romance Novels She Publishes Every Year Are AI",
+   "url": "https://futurism.com/artificial-intelligence/author-hundreds-romance-novels-ai",
+   "outlet": "Futurism",
+   "published": "2026-11-15",
+   "summary": "South African writer Coral Hart says she has generated nearly 400 romance novels since February 2025 — roughly a book every other day — using a mix of ChatGPT, Claude and Grok under more than ten pen names. She claims ChatGPT is \"really good at dialogue, terrible at prose,\" while Grok handles the \"spicy scenes.\""
+  },
+  {
+   "headline": "Coimbatore Library Officials Suspended Amidst Irregularities in Book Procurement",
+   "url": "https://thechenabtimes.com/2026/11/15/coimbatore-library-officials-suspended-amidst-irregularities-in-book-procurement/",
+   "outlet": "The Chenab Times",
+   "published": "2026-11-15",
+   "summary": "Five officials from Tamil Nadu's Directorate of Public Libraries were suspended after the Madras High Court ordered disciplinary proceedings and a DVAC FIR over procurement irregularities involving AI-generated books, fake authors and inflated prices. The department has reportedly identified around 71,000 questionable books across state libraries."
+  },
+  {
+   "headline": "Tamil Nadu suspends 5 library officials over AI-generated books, fake authors and inflated prices",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-suspends-5-library-officials-over-ai-generated-books-fake-authors-and-inflated-prices/articleshow/135847091.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-15",
+   "summary": "Tamil Nadu has suspended five library officials over the procurement of AI-generated books, fake authors and inflated prices.",
+   "headline_only": true
+  },
+  {
+   "headline": "Scammers have turned flattery into a five-minute sales funnel",
+   "url": "https://b2bnews.co.nz/news/ai-author-scams-target-nz-writers-with-150-invitations/",
+   "outlet": "B2B News",
+   "published": "2026-11-15",
+   "summary": "AI-powered scammers are targeting authors with personalized flattery and \"$150 invitations,\" using tools that cut a phishing email's production time from sixteen hours to about five minutes. A Karachi-based scammer's spreadsheet tracked 403 named authors sorted into categories like cookbook, poetry and NYT bestselling, part of a wave the Australian Society of Authors calls \"far more sophisticated.\""
+  }
+ ]
+}

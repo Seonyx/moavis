@@ -1,0 +1,41 @@
+{
+ "date": "2026-10-02",
+ "picks": [
+  {
+   "headline": "AI Learning or AI Copying? Ninth Circuit Weighs In",
+   "url": "https://www.jdsupra.com/legalnews/ai-learning-or-ai-copying-ninth-circuit-8063070/",
+   "outlet": "JD Supra",
+   "published": "2026-10-01",
+   "summary": "The Ninth Circuit held in *Doe v. GitHub* that programmers could not state a DMCA claim for removal of copyright management information, treating Copilot's output as newly generated code rather than a copy stripped of its metadata. The ruling turns on whether an AI system retrieves an existing work or generates something new to which the original CMI was never attached."
+  },
+  {
+   "headline": "How to Humanize AI Text: A 2026 Guide for Businesses",
+   "url": "https://www.otsnews.co.uk/how-to-humanize-ai-text-a-2026-guide-for-businesses/",
+   "outlet": "OTS News - Southport",
+   "published": "2026-10-01",
+   "summary": "A guide arguing that businesses should treat AI as a starting point rather than the whole publishing process. Humanizing AI text means refining vocabulary, sentence rhythm, tone and context so content reads naturally and stays on-brand instead of feeling repetitive or generic."
+  },
+  {
+   "headline": "Will AI make corporate communication sound the same?",
+   "url": "https://www.binghamton.edu/news/story/6493/will-ai-make-corporate-communication-the-same",
+   "outlet": "Binghamton University",
+   "published": "2026-10-01",
+   "summary": "New research finds that AI-assisted writing makes corporate earnings-call presentations converge stylistically, while live Q&A stays distinctive. Investors react more negatively to boilerplate-sounding disclosures, which they read as containing less firm-specific information."
+  },
+  {
+   "headline": "Publishers Hit the AI Jackpot",
+   "url": "https://www.vulture.com/article/publishers-hit-the-ai-jackpot.html",
+   "outlet": "Vulture",
+   "published": "2026-10-01",
+   "summary": "Anthropic's $1.5 billion settlement means a windfall for publishers — Bloomsbury alone stands to collect over $21 million — but authors are discovering their publishers filed for 100 percent of their claims, or never registered their copyrights at all. Co-claimants have 60 days to resolve the discrepancies before a court-appointed special master steps in."
+  },
+  {
+   "headline": "Taking a Stance: Scholar-Written and ChatGPT-Generated Academic Blogs",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ijal.70382",
+   "outlet": "Wiley",
+   "published": "2026-10-01",
+   "summary": "A study comparing stance-taking language in scholar-written and ChatGPT-generated academic blogs.",
+   "headline_only": true
+  }
+ ]
+}

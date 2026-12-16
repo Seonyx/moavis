@@ -1,0 +1,132 @@
+{
+ "date": "2026-10-30",
+ "picks": [
+  {
+   "headline": "Who wrote that paper? AI use spurs debate over scientific authorship",
+   "url": "https://www.science.org/content/article/ai-generates-findings-authorship-and-disclosure-rules-draw-fresh-scrutiny",
+   "outlet": "Science",
+   "published": "2026-10-29",
+   "summary": "Science examines how AI's growing role in generating research findings is reigniting debate over who counts as an author and how AI use should be disclosed in scientific papers.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-written books are outselling human authors in some cases",
+   "url": "https://www.wpxi.com/news/local/ai-written-books-are-outselling-human-authors-some-cases/O7FYZEAKVZEZZIWWFSG7IRHZ5I/",
+   "outlet": "WPXI",
+   "published": "2026-10-29",
+   "summary": "WPXI reports that AI-written books are now outselling human-authored titles in some cases, the latest sign of generative AI's growing footprint in commercial publishing.",
+   "headline_only": true
+  },
+  {
+   "headline": "Governing the hybrid writer: ethics-washing discourse and algorithmic governmentality in higher education",
+   "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.1953367",
+   "outlet": "Frontiers",
+   "published": "2026-10-29",
+   "summary": "A study in Frontiers in Education analyses the ethics and governance documents of nine major AI platforms, arguing they construct students as \"hybrid\" cognitive agents and advance an \"ethics-washing\" discourse that reshapes academic authorship through algorithmic governmentality."
+  },
+  {
+   "headline": "US Authors Guild — AI Copyright Lawsuits and South Korea Partnership",
+   "url": "https://en.koreadaily.com/us-authors-guild-ai-copyright-south-korea/",
+   "outlet": "Korea Daily",
+   "published": "2026-10-29",
+   "summary": "Korea Daily covers the US Authors Guild's ongoing AI copyright lawsuits alongside a newly announced partnership with South Korea.",
+   "headline_only": true
+  },
+  {
+   "headline": "Richard Charkin: On the Changing World of Publishing",
+   "url": "https://publishingperspectives.com/2026/10/richard-charkin-on-the-changing-world-of-publishing/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-10-29",
+   "summary": "Veteran publisher Richard Charkin argues that publishers are, at core, rights-trading platforms, and that copyright now faces its biggest challenge yet in the unlicensed use of protected works to train large language models — a fight he frames as asymmetric warfare against big tech."
+  },
+  {
+   "headline": "IFRRO Releases New Study on AI, Copyright Issues",
+   "url": "https://publishingperspectives.com/2026/10/ifrro-releases-new-study-on-ai-copyright-issues/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-10-29",
+   "summary": "IFRRO's new study, developed with IP law professor Eleonora Rosati, combines legal and market analysis with a survey of nearly 2,000 respondents to argue that large-scale unauthorized use of protected content for AI training is neither legally nor economically sustainable, and lays out three conditions for responsible generative AI."
+  },
+  {
+   "headline": "Dartmouth College Provost Steps Down Over AI Writing and Disclosure Violations",
+   "url": "https://www.universityherald.com/articles/80594/20261029/dartmouth-college-provost-steps-down-over-ai-writing-disclosure-violations.htm",
+   "outlet": "University Herald",
+   "published": "2026-10-29",
+   "summary": "Dartmouth provost Santiago Schnell has resigned after a faculty investigation found he used AI to substantially revise academic and opinion writing without proper disclosure, including a Washington Post op-ed prepared with ChatGPT that did not meet the newspaper's standards."
+  },
+  {
+   "headline": "Blaze AI Review: Pricing, Features & Can It Beat GPTZero?",
+   "url": "https://gptzero.me/news/blaze-ai-review",
+   "outlet": "GPTZero",
+   "published": "2026-10-29",
+   "summary": "GPTZero reviews Blaze AI, a marketing-automation platform that uses AI to plan, write, design, schedule, and publish on-brand content across more than 70 formats, and weighs whether its output can evade AI detectors like GPTZero."
+  },
+  {
+   "headline": "Does AI Make Us More Creative — or Just Our Work? The Making of the New Part 9",
+   "url": "https://medium.com/@adnanmasood/does-ai-make-us-more-creative-or-just-our-work-the-making-of-the-new-part-9-b579b838a781",
+   "outlet": "Medium",
+   "published": "2026-10-29",
+   "summary": "Adnan Masood continues \"The Making of the New\" series, asking whether AI makes us more creative or merely changes the work we produce.",
+   "headline_only": true
+  },
+  {
+   "headline": "UNC-Chapel Hill to Stop Using AI to Rate Admissions Essays",
+   "url": "https://www.govtech.com/education/higher-ed/unc-chapel-hill-to-stop-using-ai-to-rate-admissions-essays",
+   "outlet": "GovTech",
+   "published": "2026-10-29",
+   "summary": "GovTech reports that UNC-Chapel Hill will stop using AI to rate admissions essays, following the university's broader retreat from AI in undergraduate admissions decisions.",
+   "headline_only": true
+  },
+  {
+   "headline": "GPTHuman Launches Origin 5.0: the most advanced AI humanizer",
+   "url": "https://www.courier-journal.com/press-release/story/248443/gpthuman-launches-origin-5-0-the-most-advanced-ai-humanizer/",
+   "outlet": "Courier-Journal",
+   "published": "2026-10-29",
+   "summary": "GPTHuman announces Origin 5.0, which it bills as the most advanced AI humanizer for making AI-generated text read more naturally.",
+   "headline_only": true
+  },
+  {
+   "headline": "Digital Science Acquires Jenni AI, Expanding Research Tools to 8 Million Users",
+   "url": "https://www.citybiz.co/article/926385/digital-science-acquires-jenni-ai-expanding-research-tools-to-8-million-users/",
+   "outlet": "citybiz",
+   "published": "2026-10-29",
+   "summary": "Digital Science has acquired Jenni AI, an AI research-and-writing platform used by more than 8 million students and researchers, and plans to integrate it with its Dimensions database so users can verify citations against published research."
+  },
+  {
+   "headline": "Publishers urge US court to reject OpenAI's fair use defence in copyright case",
+   "url": "https://www.thebookseller.com/news/publishers-urge-us-court-to-reject-openais-fair-use-defence-in-copyright-case",
+   "outlet": "The Bookseller",
+   "published": "2026-10-29",
+   "summary": "The Bookseller reports that publishers are urging a US court to reject OpenAI's fair use defence in an ongoing copyright case.",
+   "headline_only": true
+  },
+  {
+   "headline": "Publishers File Amicus Brief in OpenAI Copyright Case",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101650-publishers-file-amicus-brief-in-openai-copyright-case.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-29",
+   "summary": "The Association of American Publishers, IBPA, STM, and Copyright Clearance Center have filed an amicus brief urging a New York federal court to reject OpenAI and Microsoft's fair use defence, arguing that training on copyrighted works such as George R.R. Martin's A Song of Ice and Fire dilutes the market for original books."
+  },
+  {
+   "headline": "Experts warn that over half of recent e-books contain AI content",
+   "url": "https://www.facebook.com/wpxi/posts/experts-warn-that-over-half-of-recent-e-books-contain-ai-content-sometimes-sprea/1543994997764625/",
+   "outlet": "WPXI",
+   "published": "2026-10-29",
+   "summary": "Experts warn that over half of recent e-books contain AI content, sometimes spreading misinformation.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Fact-Checks Read Better Than They Argue, and Readers Prefer Them Anyway",
+   "url": "https://bioengineer.org/ai-fact-checks-read-better-than-they-argue-and-readers-prefer-them-anyway/",
+   "outlet": "Bioengineer",
+   "published": "2026-10-29",
+   "summary": "A BMC Artificial Intelligence study finds that LLM-written COVID-19 fact-checks are preferred by readers over human originals, even though the AI versions score worse on nearly every traditional measure of health communication quality — shorter, less certain, and weaker on persuasive strategies."
+  },
+  {
+   "headline": "A New Prize for Books Co-Written with AI Launches in France",
+   "url": "https://brittlepaper.com/2026/10/a-new-prize-for-books-co-written-with-ai-launches-in-france-open-to-writers-across-the-french-speaking-world/",
+   "outlet": "Brittle Paper",
+   "published": "2026-10-29",
+   "summary": "A new French literary prize, the Prix Pascal de Littérature IA, will reward books co-written with AI, asking entrants to submit an anonymised manuscript plus a technical file declaring which language models, agents, or prompts were used. Open to any French-language writer with no publisher requirement, it lands amid ongoing controversy over AI use in literary prizes."
+  }
+ ]
+}

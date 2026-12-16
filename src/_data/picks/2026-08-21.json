@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-21",
+ "picks": [
+  {
+   "headline": "A third of webpages published since ChatGPT's launch show signs of AI authorship, study finds",
+   "url": "https://techcrunch.com/2026/08/20/a-third-of-webpages-published-since-chatgpts-launch-show-signs-of-ai-authorship-study-finds/",
+   "outlet": "TechCrunch",
+   "published": "2026-08-20",
+   "summary": "A new Pew Research Center study found that while only about 10% of a random sample of July 2026 webpages showed significant signs of AI authorship, that figure jumps to 35% when looking only at pages published after ChatGPT's launch. Commercial .com domains showed AI signs at roughly ten times the rate of .edu or .gov pages. The report lands just after Cloudflare announced bot traffic had overtaken human web traffic."
+  },
+  {
+   "headline": "U.S. Textbook Authors Sue OpenAI for Copyright Infringement",
+   "url": "https://publishingperspectives.com/2026/08/u-s-textbook-authors-sue-openai-for-copyright-infringement/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-08-20",
+   "summary": "A new class action filed in New York — with Microsoft also named — alleges OpenAI copied thousands of textbooks, including from pirate sites, to train its LLMs and stripped identifying copyright information. The authors argue the textbook market is uniquely vulnerable because adopters (schools and instructors) choose the books, not the end readers, making free \"good enough\" LLM substitutes especially corrosive. It follows a similar July suit against Meta."
+  },
+  {
+   "headline": "Staggering 90% of biomedical papers now show signs of AI help",
+   "url": "https://www.nature.com/articles/d41586-026-02551-z",
+   "outlet": "Nature",
+   "published": "2026-08-20",
+   "summary": "A preprint estimates that nearly nine in ten biomedical papers published in December 2025 show signs of AI-assisted writing, far higher than prior estimates, with rates climbing from 52% in 2024 to 77% across all of 2025. The method is more sensitive than earlier abstract-only analyses. AI use clusters in introductions and discussions, raising concerns about hallucinated data and LLM bias quietly permeating an entire field."
+  },
+  {
+   "headline": "UC Berkeley professor who criticized student math abilities admits to using AI to write viral op-ed",
+   "url": "https://nypost.com/2026/08/20/tech/uc-berkeley-professor-who-slammed-admissions-admits-to-using-ai/",
+   "outlet": "New York Post",
+   "published": "2026-08-20",
+   "summary": "Professor Zvezdelina Stankova's viral op-ed blasting underprepared students was flagged by Pangram as 33% AI-generated, and she admitted AI helped edit it — while insisting roughly 80 hours of her own work went in. The revelation undercuts her critique of declining standards, and a colleague called the undisclosed use \"dishonest.\""
+  },
+  {
+   "headline": "Your Next Favorite Bestseller May Have Been Written by AI. Here's Why You Should Worry",
+   "url": "https://www.ebony.com/next-favorite-bestseller-maybe-written-by-ai-why-should-worry/",
+   "outlet": "EBONY",
+   "published": "2026-08-20",
+   "summary": "EBONY examines how the AI-generated book flood and unreliable AI detectors are landing hardest on Black authors, pointing to the withdrawn *Shy Girl* and Jerry Falade's collapsed $2 million Minotaur deal. The piece notes no fully reliable detection signal exists, fueling fears that authors of color face disproportionate scrutiny when accusations fly."
+  }
+ ]
+}

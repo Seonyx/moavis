@@ -1,0 +1,131 @@
+{
+ "date": "2026-10-15",
+ "picks": [
+  {
+   "headline": "Links of Interest: Oct. 14, 2026",
+   "url": "https://janefriedman.com/links-of-interest-oct-14-2026/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-14",
+   "summary": "This article provides a summary of recent news relevant to authors, including the rise of no-advance deals in publishing and another instance of an allegedly AI-generated story winning a prestigious prize.",
+   "headline_only": true
+  },
+  {
+   "headline": "SocialBlaze Adds AI Post Grading to Help Users Publish With More Confidence",
+   "url": "https://www.prlog.org/13176745-socialblaze-adds-ai-post-grading-to-help-users-publish-with-more-confidence.html",
+   "outlet": "PRLog",
+   "published": "2026-10-14",
+   "summary": "SocialBlaze has introduced an AI post grading feature to help users evaluate and improve their social media drafts before publishing. The tool offers practical suggestions on clarity, hooks, calls to action, and formatting, aiming to boost user confidence in their posts."
+  },
+  {
+   "headline": "SocialBlaze Connects AI Assistants With Social Media Publishing",
+   "url": "https://www.prlog.org/13176743-socialblaze-connects-ai-assistants-with-social-media-publishing.html",
+   "outlet": "PRLog",
+   "published": "2026-10-14",
+   "summary": "SocialBlaze is enhancing its platform with API and Model Context Protocol (MCP) capabilities, allowing users to connect AI assistants directly for content preparation and publishing. This integration aims to streamline the process of moving from an AI-generated idea to a ready-to-publish social media post, offering interactive previews and publishing controls."
+  },
+  {
+   "headline": "New AI detector examines ideas rather than writing style to identify machine-generated research",
+   "url": "https://www.techedt.com/new-ai-detector-examines-ideas-rather-than-writing-style-to-identify-machine-generated-research",
+   "outlet": "Tech Edition",
+   "published": "2026-10-14",
+   "summary": "IdeaLens, a new AI detection tool, aims to identify machine-generated research by analyzing core ideas rather than writing style. Developed by researchers from the University of Maryland, Google DeepMind, and Simon Fraser University, it was trained on one million documents and identified 91% of AI-generated work in tests."
+  },
+  {
+   "headline": "Real Estate Is About to Get Its Own Flood of AI Slop",
+   "url": "https://propmodo.com/real-estate-is-about-to-get-its-own-flood-of-ai-slop/",
+   "outlet": "Propmodo",
+   "published": "2026-10-14",
+   "summary": "Real estate agents are poised to flood the market with AI-generated video and written content. Ryan Serhant has partnered with HeyGen to launch an AI-avatar channel publishing daily, and NAR data shows most agents already lean on AI for listing descriptions and social posts. The piece cites broader figures suggesting roughly half of new English-language articles are now AI-generated, even as search engines demote \"scaled content abuse\" and consumer trust in heavy AI use declines."
+  },
+  {
+   "headline": "Canadian news publishers sue Anthropic over AI copyright infringement",
+   "url": "https://broadcastdialogue.com/canadian-news-publishers-sue-anthropic-over-ai-copyright-infringement/",
+   "outlet": "Broadcast Dialogue",
+   "published": "2026-10-14",
+   "summary": "A coalition of Canadian media organizations — including the Toronto Star, The Globe and Mail, Postmedia and The Canadian Press — has sued Anthropic in Ontario Superior Court, alleging it scraped millions of copyrighted articles without permission to train Claude. The suit seeks billions in damages and argues Anthropic used the ClaudeBot crawler to bypass paywalls and login protections, and that unlike OpenAI it has yet to strike public licensing deals with major publishers."
+  },
+  {
+   "headline": "PayAuthors.com: Are your books in pirate libraries?",
+   "url": "https://janefriedman.com/payauthors-com-are-your-books-in-pirate-libraries/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-14",
+   "summary": "A new service, PayAuthors.com, makes it easy for authors to find out if their books are being distributed in pirate libraries.",
+   "headline_only": true
+  },
+  {
+   "headline": "Major media groups join AI copyright coalition",
+   "url": "https://www.dawn.com/news/2037045",
+   "outlet": "Dawn",
+   "published": "2026-10-14",
+   "summary": "Forty major media groups — including The New York Times, The Economist and AFP — have joined SPUR, a global coalition working to stop AI companies from using their journalism without permission. The coalition, which already counted the BBC, Financial Times and Associated Press among members, has now doubled in size and aims to track content use, flag copyright theft, and negotiate licensing deals with AI firms."
+  },
+  {
+   "headline": "Petition style changes with AI writing support but outcomes do not improve",
+   "url": "https://www.nature.com/articles/s41562-026-02579-1",
+   "outlet": "Nature",
+   "published": "2026-10-14",
+   "summary": "A study in Nature Human Behaviour examined Change.org's AI-supported petition-drafting tool, introduced in 2023. With access to the tool, users' petitions changed substantially and their texts became more similar to one another, yet overall petition outcomes did not improve — a finding the authors read as evidence of the limits of AI integration into online advocacy communities."
+  },
+  {
+   "headline": "Revise Launches AI Document Editor With Reviewable, Tracked Changes",
+   "url": "https://www.lohud.com/press-release/story/213307/revise-launches-ai-document-editor-with-reviewable-tracked-changes/",
+   "outlet": "Lohud",
+   "published": "2026-10-14",
+   "summary": "Revise has launched an AI document editor featuring reviewable, tracked changes.",
+   "headline_only": true
+  },
+  {
+   "headline": "China is now producing 1500 AI short dramas a day. Almost nobody is making money.",
+   "url": "https://thelowdown.momentum.asia/china-is-now-producing-1500-ai-short-dramas-a-day-almost-nobody-is-making-money/",
+   "outlet": "The Low Down",
+   "published": "2026-10-14",
+   "summary": "China's AI short-drama industry is now turning out more than 1,500 titles a day, with AI cutting production costs to under RMB 50,000 — a fraction of a live-action shoot. But writers, directors and studio founders interviewed by Leiphone say almost nobody is earning a living: only around 0.4% of dramas become hits, platforms keep changing payment rules, and screenwriters are pushed to deliver four AI-assisted scripts a month rather than one excellent one."
+  },
+  {
+   "headline": "How to Save the Take-Home Essay by Making the Writing Process Visible",
+   "url": "https://www.insidehighered.com/opinion/career-advice/teaching/2026/10/14/save-take-home-essay-making-process-visible-opinion",
+   "outlet": "Inside Higher Ed",
+   "published": "2026-10-14",
+   "summary": "An instructor argues the take-home essay can survive AI not by policing with black-box detectors but by making the writing process visible. Using Process Feedback, a free browser extension that analyzes drafting and revision patterns in Google Docs, teachers can set enforceable AI-use policies and turn process review into a genuine teaching opportunity."
+  },
+  {
+   "headline": "Authors' organizations launch ethical AI charter",
+   "url": "https://quillandquire.com/omni/authors-organizations-launch-ethical-ai-charter/",
+   "outlet": "Quill and Quire",
+   "published": "2026-10-14",
+   "summary": "Authors' organizations have launched an ethical AI charter.",
+   "headline_only": true
+  },
+  {
+   "headline": "About that Wired article on book publishers \"quietly\" using AI",
+   "url": "https://janefriedman.com/about-that-wired-article-on-book-publishers-quietly-using-ai/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-14",
+   "summary": "Commenting on the recent Wired article about book publishers quietly using AI, Jane Friedman flags an under-reported detail: publishers say the number of authors using LLMs to write their books is much higher than reported.",
+   "headline_only": true
+  },
+  {
+   "headline": "New human-certified label in UK",
+   "url": "https://janefriedman.com/new-human-certified-label-in-uk/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-14",
+   "summary": "Jane Friedman reports on a new human-certified label in the UK, where — rather than relying on an honor system — a service examines work-process materials supplied by the author and editor for \"indicators of humanity.\"",
+   "headline_only": true
+  },
+  {
+   "headline": "AI copyright green-light letter throws Labor-led AI committee's integrity into question",
+   "url": "https://www.theaustralian.com.au/nation/politics/ai-copyright-greenlight-letter-throws-laborled-ai-committees-integrity-into-question/news-story/3cc61ec50454a0ec0b04ce6c39a2da8e",
+   "outlet": "The Australian",
+   "published": "2026-10-14",
+   "summary": "A green-light letter on AI copyright has thrown the integrity of the Labor-led AI committee into question.",
+   "headline_only": true
+  },
+  {
+   "headline": "Australian Publishers Association raises concerns over AI committee recommendations",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/10/14/342401/australian-publishers-association-raises-concerns-over-ai-committee-recommendations/",
+   "outlet": "Books+Publishing",
+   "published": "2026-10-14",
+   "summary": "The Australian Publishers Association has raised concerns over copyright recommendations made by the Joint Select Committee on Artificial Intelligence in a letter to the committee."
+  }
+ ]
+}

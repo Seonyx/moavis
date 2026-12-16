@@ -1,0 +1,40 @@
+{
+ "date": "2026-10-19",
+ "picks": [
+  {
+   "headline": "Anthropic bought Korean, Japanese and Taiwanese books for AI training",
+   "url": "https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754",
+   "outlet": "Korea JoongAng Daily",
+   "published": "2026-10-18",
+   "summary": "Shipping and court records from Bartz v. Anthropic show the company bought 165.69 metric tons of Korean books — roughly 414,000 volumes — plus large shipments of Japanese and Taiwanese books for AI training under \"Project Panama.\" ImportKey and Panjiva data trace the shipments to Better World Books via distributors Woongjin Booxen, Nippan IPS, and United Distribution Co."
+  },
+  {
+   "headline": "This weird legal case could change how we think of copyright forever",
+   "url": "https://www.creativebloq.com/news/this-weird-legal-case-could-change-how-we-think-of-copyright-forever",
+   "outlet": "Creative Bloq",
+   "published": "2026-10-18",
+   "summary": "An Indonesian teenager, \"Noxa,\" created the character \"Tung Tung Tung Sahur\" with OpenAI's image generator, and it ballooned into a global meme franchise spanning trading cards, toys, and a Roblox game. A dispute over the character's use in \"Steal a Brainrot\" is now before a California federal court, testing whether AI-generated works can hold copyright at all."
+  },
+  {
+   "headline": "Harry Potter Publisher Wins $21 Million From Anthropic, Shares Proceeds With Authors",
+   "url": "https://en.sedaily.com/international/2026/10/18/overseas-publishers-earn-100-million-from-ai-licensing-deals",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-18",
+   "summary": "In Bartz v. Anthropic, Bloomsbury — U.S. publisher of the Harry Potter series — is expected to receive more than $21 million after harm to 14,087 books was recognized. The piece also surveys licensing deals, including Wiley's subscription model (over $100 million in cumulative AI revenue) and HarperCollins's three-year Microsoft agreement offering authors a 50-50 split of a roughly $5,000-per-book fee."
+  },
+  {
+   "headline": "AI Copyright Bills Stall as Google Buys Up Korean Books",
+   "url": "https://en.sedaily.com/international/2026/10/18/google-seeks-korean-book-deals-as-ai-copyright-bills-stall",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-18",
+   "summary": "Google has been negotiating to buy Korean books for AI training since early this year, with some contracts reportedly already complete, following Anthropic's bulk purchase of Korean books. Industry officials warn that Anthropic's roughly $3,000-per-book settlement — damages for piracy, not a training fee — risks hardening into a de facto market price, and that Korea's small publishers have little bargaining power against global tech giants."
+  },
+  {
+   "headline": "Kirschenbaum lectures at Bodleian on 'textpocalypse' and AI",
+   "url": "https://aiweekly.co/alerts/kirschenbaum-lectures-at-bodleian-on-textpocalypse-and-ai",
+   "outlet": "AI Weekly",
+   "published": "2026-10-18",
+   "summary": "Matthew Kirschenbaum will argue in a Bodleian lecture that the open internet is no longer primarily written by humans but by computers for computers, an \"epistemic shift\" he calls the \"textpocalypse.\" The talk examines whether this signals the internet's end or merely fulfils its underlying commercial logic, and what libraries and universities can do about it."
+  }
+ ]
+}

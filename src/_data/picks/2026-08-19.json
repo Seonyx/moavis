@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-19",
+ "picks": [
+  {
+   "headline": "Round Hill Music Sues Suno and Anthropic: No Deal, No Settlement, Just Jury Trials",
+   "url": "https://www.techtimes.com/articles/324835/20260818/round-hill-music-sues-suno-anthropic-no-deal-no-settlement-just-jury-trials.htm",
+   "outlet": "TechTimes",
+   "published": "2026-08-18",
+   "summary": "Nashville independent music publisher Round Hill Music filed two copyright suits — against Suno and Anthropic — alleging both scraped more than 500 of its songs (James Brown, Bonnie Tyler, Goo Goo Dolls) to train models without license or payment, and says it will take both to a jury rather than settle. The Suno case targets master recordings; the narrower Anthropic case targets lyrics, hitting the weakest corner of the fair-use defense. With damages that could conceivably exceed $1 billion per suit, it's the clearest sign yet that some rights holders won't accept a licensing deal as a substitute for payment."
+  },
+  {
+   "headline": "ByteDance signs AI copyright pact with Hollywood trade group",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/bytedance-signs-ai-copyright-pact-with-hollywood-trade-group/articleshow/133313837.cms",
+   "outlet": "Economic Times",
+   "published": "2026-08-18",
+   "summary": "ByteDance and the Motion Picture Association signed an agreement to strengthen copyright safeguards on ByteDance's Seedance video and Seedream image models, months after the MPA's February cease-and-desist over tools that could generate copyrighted characters and celebrity likenesses. Disney and other studios had raised concerns that the models, offered through TikTok, CapCut, and Dreamina, could reproduce protected content without authorization. ByteDance says newer versions carry stronger IP protections, and both sides agreed to keep collaborating as the technology evolves."
+  },
+  {
+   "headline": "A.I. Detectors Are Supposed to Make Our Writing Better. It Might Be Doing the Opposite.",
+   "url": "https://slate.com/technology/2026/08/ai-detector-pangram-writing-process.html",
+   "outlet": "Slate",
+   "published": "2026-08-18",
+   "summary": "Alex Kirshner writes that the fight to avoid \"sounding like AI\" is warping his own prose — he's caught himself cutting em dashes and antithetical framing, and running his drafts through Pangram before filing. His em-dash use has dropped roughly 50% in a year, yet the \"not X but Y\" tic went up even as he swore it off. His conclusion is resigned: this isn't a problem to work out in an article, but in therapy."
+  },
+  {
+   "headline": "Stop assuming US fair use rulings apply in New Zealand",
+   "url": "https://b2bnews.co.nz/news/nz-ai-copyright-review-targets-fair-dealing-gap/",
+   "outlet": "B2B News",
+   "published": "2026-08-19",
+   "summary": "New Zealand's copyright review has walked into the AI-training fight from a very different legal position than the US — the country has \"fair dealing,\" not \"fair use,\" so the defense that shielded Anthropic in Bartz v Anthropic is largely unavailable there already. Cabinet has asked Commerce Minister Cameron Brewer to report back by 31 March 2027 on a generative-AI framework, while a separate track extends copyright to 70 years under UK/EU trade obligations. The real question, commentators argue, is whether the government holds its pro-creator line against lobbying before a licensing market can form."
+  }
+ ]
+}

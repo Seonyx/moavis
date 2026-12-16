@@ -1,0 +1,41 @@
+{
+ "date": "2026-10-20",
+ "picks": [
+  {
+   "headline": "AI content risks losing copyright protection",
+   "url": "https://www.bangkokpost.com/business/general/3340123/ai-content-risks-losing-copyright-protection",
+   "outlet": "Bangkok Post",
+   "published": "2026-10-20",
+   "summary": "A Thai legal expert warns that entertainment companies relying solely on AI to generate films, music, and images risk losing copyright protection, since existing law recognises human originality and authorship. He cites the US Copyright Office's rejection of registration for the AI-generated elements of Jason Allen's \"Théâtre d'Opéra Spatial,\" and advises creators to ground their work in human-authored material, using AI only to develop or enhance it while documenting their own creative contributions."
+  },
+  {
+   "headline": "Google Is Buying Korean Books for AI Training, Paper Says",
+   "url": "https://fourweekmba.com/ai-google-is-buying-korean-books-for-ai-training-paper-says/",
+   "outlet": "FourWeekMBA",
+   "published": "2026-10-19",
+   "summary": "A new report says Google is buying Korean books to use as AI training material.",
+   "headline_only": true
+  },
+  {
+   "headline": "How to Review AI-Assisted Writing Before Submitting an Assignment",
+   "url": "https://tech-insider.org/review-ai-assisted-writing-before-submitting-assignment/",
+   "outlet": "Tech Insider",
+   "published": "2026-10-19",
+   "summary": "A guide for students on reviewing AI-assisted writing before submitting work, urging them to verify facts against reliable sources and confirm that AI-generated citations are real, since systems can fabricate references and misattribute quotations. The piece also stresses following institutional academic-integrity rules and distinguishing between using AI to refine an existing draft versus submitting fully generated text as one's own."
+  },
+  {
+   "headline": "The Delegated Author: Generative AI and the Fragmentation of Authorship",
+   "url": "https://vocal.media/critique/the-delegated-author-generative-ai-and-the-fragmentation-of-authorship",
+   "outlet": "Critique",
+   "published": "2026-10-19",
+   "summary": "A theoretical essay proposing the \"Delegated Author\" to describe how generative AI fragments authorship, splitting conception, composition, and judgement across human and machine rather than collapsing them into a single figure. Drawing on Barthes and Foucault, it argues authorship becomes a divisible process in which the decisive human contribution shifts from producing every sentence to determining intent, selecting and refusing machine output, and answering for what is published."
+  },
+  {
+   "headline": "Use AI to heterogenize science",
+   "url": "https://www.nature.com/articles/s41562-026-02618-x",
+   "outlet": "Nature Human Behaviour",
+   "published": "2026-10-19",
+   "summary": "A commentary arguing that large language models pull writing toward the statistical centre, rewarding the probable and smoothing away the improbable, which risks dissolving the cognitive friction from which unexpected ideas emerge. It warns that AI-assisted writing is intensifying an already-mounting publication crisis, and calls for using AI to heterogenize science rather than homogenize it."
+  }
+ ]
+}

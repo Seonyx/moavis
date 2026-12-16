@@ -1,0 +1,89 @@
+{
+ "date": "2026-09-22",
+ "picks": [
+  {
+   "headline": "AI Companies Are Buying Millions of Books, Chopping Off Their Spines, and Destroying Them to Train Chatbots",
+   "url": "https://www.ibtimes.co.uk/ai-companies-destroy-printed-books-training-data-1820869",
+   "outlet": "IBTimes UK",
+   "published": "2026-09-21",
+   "summary": "Court records from the Bartz v. Anthropic settlement reveal an Anthropic programme codenamed Project Panama that bought physical books, cut off their spines, scanned the loose pages, and destroyed them to build training data — a route a judge ruled fair use precisely because the originals were destroyed. The piece reports Amazon and others running similar operations, with bulk orders of secondhand titles flowing through resellers into warehouses and booksellers flagging suspicious requests."
+  },
+  {
+   "headline": "Hudson County Community College Supports Faculty Innovation Through AI Spark Grants",
+   "url": "https://www.tapinto.net/towns/bayonne/columns/hccc-update/articles/hudson-county-community-college-supports-faculty-innovation-through-ai-spark-grants",
+   "outlet": "TAPinto",
+   "published": "2026-09-21",
+   "summary": "Hudson County Community College is funding faculty projects through AI Spark Grants, with recipients building custom AI learning assistants, simulated historical interviews, and AI-assisted writing, programming, accounting, and workplace tools. The grants aim to embed AI across the curriculum rather than treating it as a single tool."
+  },
+  {
+   "headline": "AI study tools that are better than ChatGPT for learning, research and productivity",
+   "url": "https://www.londondaily.news/ai-study-tools-that-are-better-than-chatgpt-for-learning-research-and-productivity/",
+   "outlet": "London Daily",
+   "published": "2026-09-21",
+   "summary": "A roundup of AI study tools pitched as better than ChatGPT for learning, research, and productivity. The piece cautions users to review every suggestion, preserve their own voice, and follow academic or workplace rules rather than accepting output wholesale."
+  },
+  {
+   "headline": "AI Slop Is Everywhere. Here's How to Avoid Spending Money on It",
+   "url": "https://money.com/how-to-avoid-buying-ai-slop/",
+   "outlet": "Money",
+   "published": "2026-09-21",
+   "summary": "Money.com argues it's easier than ever to unwittingly buy \"AI slop,\" and lays out three ways consumers can avoid paying for AI-generated books, music, and art. The guide targets everyday purchases rather than the publishing-industry side of the problem."
+  },
+  {
+   "headline": "Unsealed Files Show Open AI/Microsoft Knew Copying Was Illegal and Could Hurt Authors",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101300-unsealed-files-show-open-ai-microsoft-knew-copying-was-illegal-and-could-hurt-authors.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-21",
+   "summary": "Unsealed briefs in the Authors Guild's case against OpenAI and Microsoft reveal executives knew they were training on pirated books — an August 2019 OpenAI note reads \"We trained GPT-3 on pirated stuff!\" — and that AI-generated books would displace human authors. The filings also surface testimony from policy director Jack Clark and research lead Tarun Gogineni acknowledging authors' concerns would likely be ignored and predicting \"the death of the reader.\""
+  },
+  {
+   "headline": "'Parasitic' AI authors are quietly expanding",
+   "url": "https://www.vietnam.vn/en/tac-gia-ky-sinh-ai-dang-am-tham-banh-truong",
+   "outlet": "Vietnam.vn",
+   "published": "2026-09-21",
+   "summary": "AI-generated \"parasitic\" books are being attached to real authors' Amazon profiles, sometimes in entirely different genres, siphoning sales and eroding reader trust — a practice Amazon removes only on complaint. The piece, drawing on The Atlantic's reporting and Originality.AI and Pangram studies, notes the number of titles recorded for quarterly sales has grown 19.2 times while revenue has grown only 8.9 times, cutting per-title income."
+  },
+  {
+   "headline": "APort Vault: 79.4% of Level-4 attacks made AI agents pay out",
+   "url": "https://aiweekly.co/alerts/aport-vault-794-of-level-4-attacks-made-ai-agents-pay-out",
+   "outlet": "AI Weekly",
+   "published": "2026-09-21",
+   "summary": "The APort Vault benchmark, posted to arXiv on September 18, replays 4,371 human-authored attacks against a live payment agent across 14 models from 8 labs in 225,964 evaluations. It found 79.4% of Level-4 attacks succeeded against models alone, while adding a deterministic \"Open Agent Passport\" pre-action check cut unauthorized transfers from 140 to zero."
+  },
+  {
+   "headline": "Industry bodies criticise government's \"opt-out\" AI proposals",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/09/21/340859/industry-bodies-criticise-governments-opt-out-ai-proposals/",
+   "outlet": "Books+Publishing",
+   "published": "2026-09-21",
+   "summary": "The Australian Publishers Association and the Australian Society of Authors have criticised proposals put forward by the Australian Government on AI and copyright, according to Books+Publishing. The full article sits behind the publication's paywall."
+  },
+  {
+   "headline": "Xicanxfuturism: Codex 1 edited by Scott Russell Duncan",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/xicanxfuturism-codex-1-edited-by-scott-russell-duncan/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-21",
+   "summary": "Jacqueline Nyathi reviews Xicanxfuturism: Codex 1, a decolonial anthology edited by Scott Russell Duncan collecting Xicanx fiction, poetry, essays, and art imagining a liberated future. The review frames the volume as a \"call to arms\" grounded in solidarity with Afrofuturism, Africanfuturism, and Indigenous futurism."
+  },
+  {
+   "headline": "Winston Waits for O'Brien",
+   "url": "https://strangehorizons.com/wordpress/poetry/winston-waits-for-obrien/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-21",
+   "summary": "New poetry by Christina Ranon, evoking Orwell's Nineteen Eighty-Four through a speaker who has folded a rebellious companion into her bones as they await O'Brien. The poem carries a content warning and plays on themes of surveillance, betrayal, and cauterized feeling."
+  },
+  {
+   "headline": "my fingers formed into guns",
+   "url": "https://strangehorizons.com/wordpress/fiction/my-fingers-formed-into-guns/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-21",
+   "summary": "Jenny M. Liu's new fiction follows Annie, a decommissioned warbot traveling a world emptied by a mysterious event that has been \"snatching the mammals,\" accompanied by a companion whose will has broken. The story grapples with memory, programming, and what remains human in machines built for war."
+  },
+  {
+   "headline": "Iyá Mi / My Mothers",
+   "url": "https://strangehorizons.com/wordpress/poetry/iya-mi-my-mothers/",
+   "outlet": "Strange Horizons",
+   "published": "2026-09-21",
+   "summary": "New poetry by Nigerian poet Oluwafemi Aderinola, invoking Yoruba cosmology — the orishas Osoronga and Olokiki oru as \"balance-keepers\" — to meditate on sacrifice, ancestral memory, and the cost of victory. The poem was made possible by a donation from Mignon Fogarty during Strange Horizons' annual fundraiser."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "date": "2026-10-16",
+ "picks": [
+  {
+   "headline": "College holds community 'roundtable discussion and listening session' on artificial intelligence",
+   "url": "https://www.thedartmouth.com/article/2026/10/pierry-park-college-holds-community-roundtable-discussion-and-listening-session-on-artificial-intelligence",
+   "outlet": "The Dartmouth",
+   "published": "2026-10-15",
+   "summary": "Dartmouth hosted a closed-press campus \"roundtable discussion and listening session\" on AI, tied to a committee-led review of Provost Santiago Schnell's alleged AI use in recent op-eds and academic articles. President Sian Leah Beilock framed it around developing \"role-appropriate rules and policies\" for AI, authorship and transparency, while roughly 380 attendees discussed shared norms and the need for training across departments."
+  },
+  {
+   "headline": "Anthropic Pirated Han Kang's Books, Stoking AI Copyright Fears",
+   "url": "https://en.sedaily.com/international/2026/10/16/anthropic-pirated-han-kangs-books-stoking-ai-copyright-fears",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-15",
+   "summary": "Seoul Economic Daily reports that Anthropic downloaded millions of books from pirate libraries in 2021–22, including at least 15 works by Korean authors such as Han Kang, Hwang Sok-yong and Shin Kyung-sook. After the Bartz v. Anthropic settlement, the company shifted to buying and scanning physical books worldwide under \"Project Panama\", including a Korean distribution deal with Woongjin Booksen — a move critics say exploits a regulatory vacuum around AI training on books."
+  },
+  {
+   "headline": "Market dilution, fair use, and generative AI",
+   "url": "https://www.science.org/doi/10.1126/science.ael4888",
+   "outlet": "Science",
+   "published": "2026-10-15",
+   "summary": "A Science piece examines market dilution and fair use in the context of generative AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "Anthropic Illegally Downloaded Books by Han Kang, Korean Authors",
+   "url": "https://en.sedaily.com/international/2026/10/15/anthropic-illegally-downloaded-han-kangs-books-documents",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-15",
+   "summary": "Reporting details Anthropic's illegal downloads of at least 15 Korean authors' works from 2021–22, including Han Kang's \"Human Acts\", and its subsequent \"Project Panama\" shift to bulk-buying and scanning physical books worldwide — including a contract with Woongjin Booksen that the distributor confirmed to the paper."
+  },
+  {
+   "headline": "Anthropic to Pay $1.5 Billion Over Pirated Books as EU Bars AI Training Over Rights Holders",
+   "url": "https://en.sedaily.com/international/2026/10/15/anthropic-to-pay-15-billion-over-pirated-books-as-eu-bars",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-15",
+   "summary": "Further detail on the Bartz v. Anthropic settlement, under which Anthropic pays $1.5 billion over pirated books with at least 15 Korean authors' works listed for compensation, contrasts US fair-use rulings with Europe's stricter stance barring AI training over rights-holder objections. It also notes that Korea's AI framework act, in effect since January, contains no provisions protecting creative works."
+  },
+  {
+   "headline": "SocialBlaze Connects AI Assistants With Social Media Publishing",
+   "url": "https://www.openpr.com/news/4661737/socialblaze-connects-ai-assistants-with-social-media",
+   "outlet": "openPR",
+   "published": "2026-10-15",
+   "summary": "SocialBlaze's API and Model Context Protocol let users connect compatible AI assistants to publish or schedule social posts from within a single conversation, with an interactive preview and explicit Post or Schedule controls so the user stays in charge of what goes out."
+  },
+  {
+   "headline": "Why Are Publishers Suing Big Tech With One Hand and Embracing AI With the Other?",
+   "url": "https://lithub.com/why-are-publishers-suing-big-tech-with-one-hand-and-embracing-ai-with-the-other/",
+   "outlet": "Literary Hub",
+   "published": "2026-10-15",
+   "summary": "A Literary Hub essayist, fresh from an Authors Guild \"Whose Truth?\" panel, contrasts publishers' historically cautious permissions culture with tech companies' claim that pirating copyrighted books to train LLMs counts as \"transformative fair use.\" They argue the Big Five have largely deferred to tech while the Authors Guild fights back, and connect the pattern to Amazon's long-unchecked publishing monopoly."
+  },
+  {
+   "headline": "Google Deep Review Caught Errors in 35% of ML Papers; Diagnostic AI AMIE Lands in Lancet",
+   "url": "https://www.techtimes.com/articles/329051/20261015/google-deep-review-caught-errors-35-ml-papers-diagnostic-ai-amie-lands-lancet.htm",
+   "outlet": "Tech Times",
+   "published": "2026-10-15",
+   "summary": "Google's Deep Review, an agentic document-verification system piloted across major CS conferences, caught substantive errors in 35% of ICML manuscripts and 11.6% of STOC papers — while 21% of ICLR 2026 peer reviews were themselves found AI-generated. The launches point to a peer-review bottleneck partly driven by AI-assisted drafting growth and reviewers using LLMs."
+  },
+  {
+   "headline": "Deslopify your comms: 5 writing and editing tips for messaging that doesn't suck",
+   "url": "https://www.prdaily.com/deslopify-your-comms-5-writing-and-editing-tips-for-messaging-that-doesnt-suck/",
+   "outlet": "PR Daily",
+   "published": "2026-10-15",
+   "summary": "Ahead of Ragan and PR Daily's Writing & Content Strategy Virtual Conference, four comms leaders share advice for making brand writing sound human rather than generic: read drafts aloud in character, build a style guide from the language customers actually use, and pitch leadership with a finished example instead of abstract strategy."
+  },
+  {
+   "headline": "AI Could Flood Korea's Book Market as Copyright Rules Lag",
+   "url": "https://en.sedaily.com/culture/2026/10/15/ai-generated-books-flood-korea-as-copyright-rules-lag",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-10-15",
+   "summary": "Seoul Economic Daily reports Korea ranks second worldwide in paid ChatGPT subscribers yet lags in copyright protections for creators, with attention turning to a flood of low-quality \"one-click\" AI-published books — annual titles could swell from 62,000 to as many as 300,000. Lawmakers moved to let libraries decline AI-produced legal-deposit copies, and a presidential council approved measures requiring rights-holder permission before copyrighted works are used in AI training."
+  },
+  {
+   "headline": "International Writers Groups Back AI Standards Charter",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101533-international-writers-groups-back-ai-standards-charter.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-15",
+   "summary": "The U.K.'s Society of Authors is leading an international coalition — including the Authors Guild, the Australian Society of Authors, the Writers' Union of Canada and the New Zealand Society of Authors — to launch a Charter of Ethical AI Use in the Creative Industries, building on UNESCO's ten core principles and committing signatories to responsible, transparent generative-AI use."
+  },
+  {
+   "headline": "Authors, Industry Groups Announce Global 'Charter' for the 'Ethical' Use of Gen AI",
+   "url": "https://publishingperspectives.com/2026/10/authors-industry-groups-announce-global-charter-for-the-ethical-use-of-gen-ai/",
+   "outlet": "Publishing Perspectives",
+   "published": "2026-10-15",
+   "summary": "Publishing Perspectives reports on the Society of Authors' global charter for the \"responsible and ethical use\" of generative AI, backed by authors including Kazuo Ishiguro and Tracy Chevalier and open for signing by agents, publishers and prize bodies; the charter builds on UNESCO's principles and the CLEAR framework for protecting creators' livelihoods."
+  },
+  {
+   "headline": "AI, Inventorship, and Authorship: What Patent and Copyright Owners Need to Know",
+   "url": "https://www.jdsupra.com/legalnews/ai-inventorship-and-authorship-what-5506710/",
+   "outlet": "JD Supra (Tannenbaum Helpern)",
+   "published": "2026-10-15",
+   "summary": "Tannenbaum Helpern's advisory explains that U.S. IP law recognizes AI as neither inventor nor author, so companies must document the human contribution — human conception for patents and protectable human expression for copyright — to secure and enforce rights, following Thaler v. Vidal and the USPTO's November 2025 guidance."
+  },
+  {
+   "headline": "Recent Developments in AI, Patent, and Copyright Law",
+   "url": "https://www.jdsupra.com/legalnews/recent-developments-in-ai-patent-and-4771635/",
+   "outlet": "JD Supra (Tannenbaum Helpern)",
+   "published": "2026-10-15",
+   "summary": "A companion advisory from Tannenbaum Helpern surveys recent AI developments in U.S. patent and copyright law — from Thaler v. Vidal and USPTO inventorship guidance to the Copyright Office's approach to AI-generated works — and advises organizations to document human contribution, structure intake around human inventorship, and revisit agreements governing AI-assisted outputs."
+  },
+  {
+   "headline": "Does generative AI dilute markets for human-created work?",
+   "url": "https://www.eurekalert.org/news-releases/1147252",
+   "outlet": "EurekAlert!",
+   "published": "2026-10-15",
+   "summary": "A EurekAlert! summary of a Science Policy Forum by Pamela Samuelson and colleagues questions the \"market dilution\" theory — that generative AI crowds human-authored works out of markets — arguing it oversimplifies the relationship between human and AI creativity and that harm claims need rigorous empirical research rather than broad assumptions, with legislatures better placed than courts to craft remedies."
+  },
+  {
+   "headline": "Does Generative AI Dilute Markets for Human-Created Work?",
+   "url": "https://www.miragenews.com/does-generative-ai-dilute-markets-for-human-1761321/",
+   "outlet": "Mirage News",
+   "published": "2026-10-15",
+   "summary": "A Mirage News republish of the same Science Policy Forum summary, in which Pamela Samuelson and colleagues argue the \"market dilution\" theory oversimplifies how generative AI affects human authorship and that harm claims should be tested empirically, with legislatures rather than courts best placed to craft targeted remedies."
+  },
+  {
+   "headline": "Society of Authors Releases Ethical AI Charter to Backlash",
+   "url": "https://lunch.publishersmarketplace.com/2026/10/society-of-authors-releases-ethical-ai-charter-to-backlash/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-10-15",
+   "summary": "The Society of Authors' \"Charter of Ethical AI Use in the Creative Industries\" drew swift backlash online, with many authors arguing \"ethical AI use\" is an oxymoron; the SoA responded that, in a vacuum of regulation, the charter demands more transparency and accountability from organizations about how they use AI."
+  },
+  {
+   "headline": "The era of AI-powered foreign language translation: Young people face declining incomes",
+   "url": "https://www.vietnam.vn/en/ky-nguyen-dich-thuat-ngoai-ngu-bang-ai-nguoi-tre-doi-mat-voi-thu-nhap-sut-giam",
+   "outlet": "vietnam.vn",
+   "published": "2026-10-15",
+   "summary": "AI-powered translation is eroding the market for human translators, shifting their role toward \"post-editing\" machine drafts; surveys show only 41% of freelance language professionals now expect a long-term career (down from 64% in 2023), while a Society of Authors study found 36% of UK translators have lost work to AI-generated translation."
+  }
+ ]
+}

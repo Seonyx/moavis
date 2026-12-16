@@ -1,0 +1,164 @@
+{
+ "date": "2026-11-11",
+ "picks": [
+  {
+   "headline": "Medium Unveils TK, a Free AI-Powered Writing Assistant",
+   "url": "https://newztodays.com/medium-unveils-tk-a-free-ai-powered-writing-assistant/",
+   "outlet": "newztodays",
+   "published": "2026-11-10",
+   "summary": "Medium has launched TK, a free AI writing assistant embedded in its editor that users summon by typing '@TK'. It offers quick research, recall of previous drafts, headline suggestions and style-guide feedback, plus optional links to external AI agents via an MCP server or Claude skill. The app also includes transparency features that let authors disclose how AI contributed to a piece."
+  },
+  {
+   "headline": "When AI Invents Facts, Whose Fault Is It?",
+   "url": "https://www.supplychainbrain.com/technology/artificial-intelligence/blog/15883273/when-ai-invents-facts-whose-fault-is-it",
+   "outlet": "SupplyChainBrain",
+   "published": "2026-11-10",
+   "summary": "SupplyChainBrain examines where responsibility falls when an AI fabricates facts rather than reporting them.",
+   "headline_only": true
+  },
+  {
+   "headline": "Medium Launches TK, a Free AI Writing App",
+   "url": "https://www.techjuice.pk/medium-launches-tk-ai-writing-app/",
+   "outlet": "TechJuice",
+   "published": "2026-11-10",
+   "summary": "Medium's new TK app places an AI assistant directly inside the writing editor, summoned with '@TK' and free to anyone with a Medium account. It handles research, draft recall, headline feedback and style matching, and can connect to a user's own AI agent through an MCP server or Claude skill. TK also adds a transparency feature so authors can note exactly how AI contributed to their work."
+  },
+  {
+   "headline": "The unsettling rise of AI-assisted writing",
+   "url": "https://www.koreajoongangdaily.com/opinion/the-unsettling-rise-of-aiassisted-writing/12965564",
+   "outlet": "Korea JoongAng Daily",
+   "published": "2026-11-10",
+   "summary": "An editorial writer for the JoongAng Ilbo examines what France's Prix Goncourt AI controversy means for Korean writers, translators and universities. Winner Philippe Jaenada admitted using AI three times in his prize-winning novel, while shortlisted writer Thélyson Orélien was removed from the list over AI allegations. The piece also notes a new \"Pascal Prize\" for AI-collaborated works and a publisher label certifying books as entirely human-authored."
+  },
+  {
+   "headline": "Nursing Students Using Generative AI for Theses Report Benefits and Concerns",
+   "url": "https://bioengineer.org/nursing-students-using-generative-ai-for-theses-report-benefits-and-concerns/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-11-10",
+   "summary": "A qualitative study of 19 undergraduate nursing students in China found all of them used generative AI while completing their graduation theses. Researchers identified 38 themes across student emotions, operational pain points, and the cognitive and evaluative aspects of AI-assisted academic writing. Students valued AI for efficiency and structure but raised concerns about stiff language, fabricated literature and the risk of academic misconduct."
+  },
+  {
+   "headline": "Madras HC Orders FIR on Fraudulent AI-Generated Books in Public Libraries",
+   "url": "https://news.vaquill.com/item/50142d05-aaff-408d-ae32-c38e47e6f2d4",
+   "outlet": "Vaquill News",
+   "published": "2026-11-10",
+   "summary": "The Madras High Court has ordered Tamil Nadu's Directorate of Vigilance and Anti-Corruption to file a First Information Report over fake, AI-generated books found in public libraries. The directive came during the Ramasubbu Vs Gop case, concerning fraudulent procurement practices. The court's intervention aims to protect the integrity of public educational resources."
+  },
+  {
+   "headline": "AI startup Spines raises $64m., challenging traditional publishing industry",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-914450",
+   "outlet": "The Jerusalem Post",
+   "published": "2026-11-10",
+   "summary": "Israeli AI publishing startup Spines has raised $64 million — $29 million in a Series A-1 led by Zeev Ventures plus $35 million in debt — bringing its total funding to $86 million. Its platform uses AI agents to handle editing, proofreading, layout, cover design, translation and distribution, compressing publication to three to four weeks. Spines takes a 20% royalty share, far below traditional publishers."
+  },
+  {
+   "headline": "DVAC Inquiry into Alleged Book Procurement Irregularities at Periyar Arivulagam",
+   "url": "https://afternoonnews.in/article/dvac-inquiry-into-alleged-book-procurement-irregularities-at-periyar-arivulagam/",
+   "outlet": "Afternoon News",
+   "published": "2026-11-10",
+   "summary": "Tamil Nadu's Directorate of Vigilance and Anti-Corruption has opened an inquiry into alleged irregularities in book procurement at the Periyar Arivulagam library in Coimbatore. Around 1,800 to 2,000 books are suspected to contain factual errors, questionable authorship and AI-generated content. School Education Minister A. Rajmohan said more than 3,000 suspected AI-generated books have been identified and sealed for investigation."
+  },
+  {
+   "headline": "South African Author Says She Has Published 370 AI-Assisted Novels and Earned $1m This Year",
+   "url": "https://iafrica.com/south-african-author-says-she-has-published-370-ai-assisted-novels-and-earned-1m-this-year/",
+   "outlet": "iAfrica",
+   "published": "2026-11-10",
+   "summary": "South African author Coral Hart, writing under a pen name, says she has published more than 370 AI-assisted novels since February 2025, selling over a million copies and earning more than $1 million this year — figures that have not been independently verified. She develops each book's concept, style and chapter outlines before drafting with models including Claude, then runs several rounds of model-based editing and a human proofread. Her approach has drawn sharp criticism from detractors who call the output \"AI slop.\""
+  },
+  {
+   "headline": "AI-Generated Books in Tamil Nadu Library (Telugu report)",
+   "url": "https://www.youtube.com/watch?v=95cYCuPMkMQ",
+   "outlet": "YouTube",
+   "published": "2026-11-10",
+   "summary": "A Telugu-language video report examines AI-generated books found in a Tamil Nadu library, allegedly published under the names of authors who don't exist.",
+   "headline_only": true
+  },
+  {
+   "headline": "Book purchase order for Kamarajar Grand Library cancelled",
+   "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/book-purchase-order-for-kamarajar-grand-library-cancelled/article71686227.ece",
+   "outlet": "The Hindu",
+   "published": "2026-11-10",
+   "summary": "Tamil Nadu has cancelled the procurement order for books for the under-construction Kamarajar Grand Library and Intellectual Centre in Tiruchi, following the alleged irregularities in procurement of fake and AI-generated books for Coimbatore's Periyar Arivulagam. The roughly ₹30 crore order was cancelled on November 6, with 136 publishers asked to take back their submissions. No expenditure had yet been incurred under the head."
+  },
+  {
+   "headline": "Madras High Court orders FIR over fake, AI-generated books in public libraries",
+   "url": "https://www.barandbench.com/news/litigation/madras-high-court-orders-fir-over-fake-ai-generated-books-in-public-libraries",
+   "outlet": "Bar and Bench",
+   "published": "2026-11-10",
+   "summary": "The Madras High Court directed Tamil Nadu's DVAC to immediately register an FIR over the alleged fraudulent procurement of books for public libraries, flagging fake and AI-generated titles. Justices Swaminathan and Sumathi also ordered removal of such books, freezing of the bank accounts of Agal Vilakku Publication and its proprietor, and disciplinary action against responsible officials. The court said \"crores of rupees\" had left the public exchequer and that the Prevention of Corruption Act stood attracted."
+  },
+  {
+   "headline": "Tamil Nadu Cancels Rs 30 Crore Book Tender Amid Corruption Allegations",
+   "url": "https://newsable.asianetnews.com/india/tamil-nadu-cancels-rs-30-crore-book-tender-amid-corruption-allegations-articleshow-tirpebk",
+   "outlet": "Asianet Newsable",
+   "published": "2026-11-10",
+   "summary": "Tamil Nadu has cancelled book procurement tenders worth ₹30 crore for the Kamarajar Grand Library and Intellectual Centre in Tiruchirappalli following allegations of irregularities in public library book purchases. The cancellation, ordered on November 6, comes amid claims that fake and AI-generated books were supplied to Coimbatore's Periyar Grand Library. Procurement has also been put on hold for several other new libraries, with a DVAC investigation ordered."
+  },
+  {
+   "headline": "DMK moves Madras high court seeking DVAC probe into book purchase scam",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/dmk-moves-madras-high-court-seeking-dvac-probe-into-book-purchase-scam/articleshow/135713153.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-10",
+   "summary": "The DMK has moved the Madras High Court seeking a DVAC probe into the alleged book purchase scam involving AI-generated books in Tamil Nadu libraries.",
+   "headline_only": true
+  },
+  {
+   "headline": "DVAC launches probe into book purchase 'irregularities' at Tamil Nadu's Periyar Arivulagam",
+   "url": "https://ground.news/article/dvac-launches-probe-into-book-purchase-irregularities-at-tamil-nadus-periyar-arivulagam-anna-centenary-library",
+   "outlet": "Ground News",
+   "published": "2026-11-10",
+   "summary": "Tamil Nadu's DVAC has begun a probe into alleged irregularities in library acquisitions after novelist Perumal Murugan flagged questionable authorship, suspicious publishers and inflated prices at Coimbatore's Periyar Arivulagam library. Officials are examining procurement records from the previous DMK regime, while the matter has also returned to the Madras High Court via a contempt petition."
+  },
+  {
+   "headline": "Tamil Nadu library book scam: DVAC inspects records in Chennai and Coimbatore",
+   "url": "https://www.thehindubusinessline.com/news/national/tamil-nadu-library-book-scam-dvac-inspects-records-in-chennai-and-coimbatore/article71686365.ece",
+   "outlet": "BusinessLine",
+   "published": "2026-11-10",
+   "summary": "DVAC officials on Tuesday launched a detailed inquiry into the alleged scam in procuring books for Tamil Nadu government libraries, inspecting records at the Anna Centenary Library in Chennai and Periyar Arivulagam in Coimbatore. School Education Minister A. Rajmohan alleged a syndicate colluded with officials to procure low-quality \"trash\" books from unknown publishers, siphoning public funds. About 3,000 books have been sealed in Coimbatore and 523 problematic books identified at Connemara Public Library."
+  },
+  {
+   "headline": "AI-Generated Books For Public Libraries? Madras High Court Directs DVAC To Register FIR",
+   "url": "https://www.livelaw.in/amp/high-court/madras-high-court/madras-high-court-book-procurement-scam-dvac-directed-register-fir-freeze-bank-account-558026",
+   "outlet": "Live Law",
+   "published": "2026-11-10",
+   "summary": "The Madras High Court directed the DVAC to register an FIR over the alleged scam in procuring AI-generated books for public libraries, and to freeze the bank accounts of the alleged fraudulent publishers. Justices Swaminathan and Sumathi passed the interim orders on a contempt petition by advocate Ramasubbu, also directing the Director of Public Libraries to submit a list of officials responsible for the fraudulent procurement."
+  },
+  {
+   "headline": "Nainar Nagendran Accuses TVK Government of Corruption via AI Technology",
+   "url": "https://newsable.asianetnews.com/india/nainar-nagendran-accuses-tvk-government-of-corruption-via-ai-technology-articleshow-ntfft2f",
+   "outlet": "Asianet Newsable",
+   "published": "2026-11-10",
+   "summary": "BJP Tamil Nadu president Nainar Nagendran has accused certain people of corruption through the writing and sale of books using AI technology, and said the TVK government and Chief Minister Joseph Vijay are responsible for investigating the alleged irregularities. His remarks came amid the ongoing Periyar Intellectual World book controversy."
+  },
+  {
+   "headline": "Books procurement scam: Madras HC directs DVAC to register FIR, freeze bank accounts of fraudulent publishers",
+   "url": "https://timesofindia.indiatimes.com/city/madurai/books-procurement-scam-madras-hc-directs-dvac-to-register-fir-freeze-bank-accounts-of-fraudulent-publishers/articleshow/135707430.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-10",
+   "summary": "The Madras High Court has directed the DVAC to register an FIR and freeze the bank accounts of fraudulent publishers in the books procurement scam.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-generated books, fake authors, inflated prices: DVAC probes Tamil Nadu library procurement scam",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/ai-generated-books-fake-authors-inflated-prices-dvac-probes-tamil-nadu-library-procurement-scam/articleshow/135705340.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-10",
+   "summary": "The DVAC is probing the Tamil Nadu library procurement scam, which allegedly involved AI-generated books, fake authors and inflated prices.",
+   "headline_only": true
+  },
+  {
+   "headline": "TN to cancel library book procurement orders; new transparent policy soon: Minister A Rajmohan",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/10/tn-to-cancel-library-book-procurement-orders-new-transparent-policy-soon-minister-a-rajmohan",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-10",
+   "summary": "School Education Minister A. Rajmohan said Tamil Nadu would cancel all book procurement orders placed so far, including those for the yet-to-be-inaugurated Kamarajar Grand Library in Tiruchy, and frame a transparent procurement policy. DVAC has begun an inquiry, with 523 books from Agal Vilakku Publications identified at Connemara Library alone and over 3,000 suspected AI-generated books at Periyar Arivulagam. Libraries statewide have been asked to identify and seal such books."
+  },
+  {
+   "headline": "Exclusive: Adobe pushes for global AI creator protections",
+   "url": "https://itbrief.asia/story/exclusive-adobe-pushes-for-global-ai-creator-protections",
+   "outlet": "IT Brief Asia",
+   "published": "2026-11-10",
+   "summary": "Adobe is pressing regulators worldwide to close gaps in creators' rights, with Chief Legal Officer Louise Pentland calling for protection against commercial AI imitation of artists' styles and safeguards for licensing creative work. The company is backing the US Creator Act, which proposes a federal intellectual property right distinct from copyright covering stylistic impersonation. Pentland also emphasised keeping creators in control of which AI models and inputs they use."
+  }
+ ]
+}

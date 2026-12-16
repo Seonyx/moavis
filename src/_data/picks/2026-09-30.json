@@ -1,0 +1,96 @@
+{
+ "date": "2026-09-30",
+ "picks": [
+  {
+   "headline": "Your model is easy to buy. Your data pipeline is not.",
+   "url": "https://gradientflow.substack.com/p/your-model-is-easy-to-buy-your-data",
+   "outlet": "Gradient Flow",
+   "published": "2026-09-29",
+   "summary": "The article argues the real bottleneck in AI is no longer acquiring models but assembling usable data pipelines, and that \"AI access\" is splitting into separate permissions for training, retrieval, and inference. It notes an academic publisher recently made selected books retrievable by AI research tools while withholding model-training rights, and warns that retrieval is becoming a security boundary rather than just a search-quality problem."
+  },
+  {
+   "headline": "Artificial Intelligence Reshapes Estonian Publishing Landscape",
+   "url": "https://shortl.ee/en/estonia/story/artificial-intelligence-reshapes-estonian-publishing-landscape",
+   "outlet": "shortl.ee",
+   "published": "2026-09-29",
+   "summary": "Estonian publishing houses are increasingly using AI for book translation and cover design, producing initial translation drafts and generating illustrations faster and cheaper than traditional methods. While AI-generated original manuscripts remain rare, concerns linger over superficial review of AI translations, and translation and illustration are expected to be the first areas profoundly reshaped."
+  },
+  {
+   "headline": "Why AI-authorship debates miss a deeper shift in how scholarly knowledge is produced",
+   "url": "https://www.nature.com/articles/d41586-026-03055-6",
+   "outlet": "Nature",
+   "published": "2026-09-29",
+   "summary": "A Nature correspondence argues that authorship-contribution taxonomies may be too coarse to capture a growing form of AI use in science — sustained intellectual interaction. It suggests the AI-authorship debate overlooks a deeper shift in how scholarly knowledge is being produced."
+  },
+  {
+   "headline": "Major AI Lawsuit 2026: Settlements, Deadlines, Payouts",
+   "url": "https://lawfold.com/major-ai-lawsuit-2026/",
+   "outlet": "LawFold",
+   "published": "2026-09-29",
+   "summary": "LawFold's roundup of the 2026 AI litigation wave covers more than 40 active cases against OpenAI, Meta, and Google, with The New York Times v. OpenAI and Authors Guild v. OpenAI among the flagship copyright battles. It reports courts are split on the fair-use defense and that OpenAI faces over $20 billion in combined potential liability."
+  },
+  {
+   "headline": "News Outlets Ask Court to Ignore DOJ View in AI Copyright Suit",
+   "url": "https://news.bloomberglaw.com/ip-law/news-outlets-ask-court-to-ignore-doj-view-in-ai-copyright-suit",
+   "outlet": "Bloomberg Law",
+   "published": "2026-09-29",
+   "summary": "News publishers including The New York Times Co. asked a federal judge to disregard the Justice Department's brief supporting OpenAI's fair-use argument in the AI copyright multidistrict litigation. The publishers argue the DOJ's position rests on policy favoring AI development rather than the copyright issues, and that licensing fees are \"barely a footnote\" for new industry entrants."
+  },
+  {
+   "headline": "Stop asking writers if they used AI. Just ask them how much",
+   "url": "https://fortune.com/2026/09/29/ai-writing-witch-hunt-new-spectrum-ghostwriting/",
+   "outlet": "Fortune",
+   "published": "2026-09-29",
+   "summary": "Jack Brewster argues the question \"did you use AI?\" is the wrong one, since writers use AI in vastly different ways, from reworking a sentence to generating a full op-ed. He proposes a self-reported AI-usage label printed with the byline, noting existing scales like the AI Usage Scale and The Datatech Times' per-byline AI level."
+  },
+  {
+   "headline": "The headache facing the global book industry",
+   "url": "https://www.vietnam.vn/en/con-dau-dau-cua-nganh-sach-the-gioi",
+   "outlet": "Vietnam.vn",
+   "published": "2026-09-29",
+   "summary": "Publishers are struggling to detect AI-generated content as detection tools remain unreliable, in the wake of Thélyson Orélien's novel being dropped from the Prix Goncourt shortlist. Experts caution that scanning software rarely offers definitive conclusions, especially for non-English texts, even as tools like Pangram and GPTZero claim AI involvement across the book."
+  },
+  {
+   "headline": "The platforms' new fight against \"AI slop\"",
+   "url": "https://isarta.com/news/the-platforms-new-fight-against-ai-slop/",
+   "outlet": "Isarta",
+   "published": "2026-09-29",
+   "summary": "Platforms that once encouraged AI-generated content are now backpedaling, with LinkedIn adding a \"Looks like AI slop\" flag, Meta and TikTok adding AI-content labels, and Reddit banning AI-generated content outright. The moves follow a study estimating 41% of long LinkedIn posts were AI-generated."
+  },
+  {
+   "headline": "MindStir Media is betting on professional self-publishing in the age of AI",
+   "url": "https://techcrunch.com/contributor-content/mindstir-media-is-betting-on-professional-self-publishing-in-the-age-of-ai/",
+   "outlet": "TechCrunch",
+   "published": "2026-09-29",
+   "summary": "MindStir Media founder J.J. Hebert argues that while DIY and AI tools let authors handle more of the publishing process themselves, having the tools isn't the same as knowing how to use them well. The company continues to grow by selling professional editing, design, distribution, and marketing to authors who want independence without sacrificing production quality."
+  },
+  {
+   "headline": "As Publishers Ramp Up AI Implementation, Employees Slow Down",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/101377-as-publishers-speed-up-ai-implementation-employees-slow-down.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-29",
+   "summary": "A BISG and BookNet Canada survey of 771 industry professionals found organizational AI use at publishers jumped to 63% from 48% last year, while individual use fell from 46% to 38%. The report shows an industry splitting between institutional adoption through governed workflows and individuals pulling back, with 79% favoring cautious vigilance over wider implementation."
+  },
+  {
+   "headline": "As AI-Generated Books Flood Amazon, Lynote's AI Detector And Note Generator Give Readers Two Different Kinds Of Control",
+   "url": "https://goodereader.com/blog/e-book-news/as-ai-generated-books-flood-amazon-lynotes-ai-detector-and-note-generator-give-readers-two-different-kinds-of-control",
+   "outlet": "Good e-Reader",
+   "published": "2026-09-29",
+   "summary": "A tracking study suggests AI-assisted titles now account for up to 31% of new entrants to Amazon's Top 25 bestseller lists, with hundreds of accounts publishing hundreds of AI-assisted books in 2026 alone. The piece profiles Lynote's sentence-by-sentence AI detector as a way for readers to sanity-check a book's \"Look Inside\" preview before buying."
+  },
+  {
+   "headline": "The Mount to host 'Whose Truth?' forum exploring ethics and craft of writing on Oct. 4",
+   "url": "https://theberkshireedge.com/the-mount-to-host-whose-truth-forum-exploring-ethics-and-craft-of-writing-on-oct-4/",
+   "outlet": "The Berkshire Edge",
+   "published": "2026-09-29",
+   "summary": "The Authors Guild Foundation and The Mount are co-sponsoring \"Whose Truth?\", an Oct. 4 forum featuring three conversations on the ethics and craft of writing, including \"Authorship in the Age of A.I.\" moderated by Authors Guild CEO Mary Rasenberger with Jia Tolentino and Maris Kreizman."
+  },
+  {
+   "headline": "The risk of overprotecting human content creators",
+   "url": "https://www.straitstimes.com/opinion/the-risk-of-overprotecting-human-content-creators",
+   "outlet": "The Straits Times",
+   "published": "2026-09-29",
+   "summary": "An opinion piece cautions that laws protecting human-authored works could become overly protectionist, costing society some of AI's benefits. It argues any legal changes should weigh factors such as how much human effort went into a work."
+  }
+ ]
+}

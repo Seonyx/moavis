@@ -1,0 +1,33 @@
+{
+ "date": "2026-09-11",
+ "picks": [
+  {
+   "headline": "Disagreements in the Anthropic Settlement Were Inevitable, But It Feels Worse Than Expected",
+   "url": "https://janefriedman.com/disagreements-in-the-anthropic-settlement-were-inevitable-but-it-feels-worse-than-expected/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-10",
+   "summary": "Jane Friedman's analysis frames the Anthropic settlement disputes as inevitable but worse in practice than expected, reporting that the firms administering the claims merged data from multiple databases — producing confusion over who counts as a legitimate claimant."
+  },
+  {
+   "headline": "Press Gazette launches newsroom tool to stop AI fakes before publication",
+   "url": "https://pressgazette.co.uk/news/press-gazette-launches-newsroom-tool-to-stop-ai-fakes-before-publication/",
+   "outlet": "Press Gazette",
+   "published": "2026-09-10",
+   "summary": "Press Gazette launched \"Made by Humans,\" a newsroom tool built with Flip-Pay that combines AI-detection systems — including Pangram and Identifai — in a single dashboard to check text, images, video and audio for signs of AI manipulation before publication. It plugs into CMS platforms like WordPress, supports four languages with sentence-level checks, and grows out of the title's \"Reality Wars\" investigations into fake experts, with editor Dominic Ponsford stressing it supports rather than replaces editorial judgment."
+  },
+  {
+   "headline": "What Admissions Experts Say About Using AI On College Essays",
+   "url": "https://www.forbes.com/sites/lizdoestone/article/ai-in-college-application-essays/",
+   "outlet": "Forbes",
+   "published": "2026-09-10",
+   "summary": "Forbes' admissions experts draw a bright line on AI in college essays: the final essay must be written in the student's own words, and pasting AI-generated material into an application is out — though policies vary by school, with some banning AI outright and others allowing narrow uses like brainstorming or basic grammar checks. The recurring advice is to preserve the student's own voice and treat AI as a limited support tool, not a co-author."
+  },
+  {
+   "headline": "Leveraging Research-Dedicated AI to Secure the Next-Generation Scientific Innovation Edge",
+   "url": "https://eu.36kr.com/en/p/3977449594033798",
+   "outlet": "36Kr",
+   "published": "2026-09-10",
+   "summary": "36Kr unpacks a Nature-reported study finding that by December 2025 nearly 90% of biomedical papers in PubMed Central showed traces of AI-assisted writing — up from about 20% in 2023 — while cautioning the stat tracks word-frequency shifts, not verified AI authorship. The piece argues research-AI startups are pivoting away from \"paper writing\" toward verifiable, traceable agents, since general models like ChatGPT have absorbed the once-sellable basics."
+  }
+ ]
+}

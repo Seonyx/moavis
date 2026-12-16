@@ -1,0 +1,35 @@
+---
+title: "Mo's Newsletter Picks"
+description: "A daily archive of AI, writing and publishing news picked for Maureen Avis's newsletter."
+permalink: /picks/
+eleventyExcludeFromCollections: true
+---
+{% extends "layouts/base.njk" %}
+
+{% block head %}
+<link rel="stylesheet" href="{{ '/assets/css/picks.css' | assetUrl }}">
+{% endblock %}
+
+{% block content %}
+<main class="picks-container">
+    {% set day = pickDays[0] %}
+    <h2 class="picks-heading">Mo's Newsletter Picks</h2>
+    <p class="picks-date">Latest: <a href="{{ day.url }}"><time datetime="{{ day.date }}">{{ day.dateObj | readableDate }}</time></a></p>
+
+    {% include "partials/pick-list.njk" %}
+
+    <section class="picks-archive">
+        <h2 class="picks-subheading">Earlier days</h2>
+        {% for month in pickMonths %}
+        <details{% if loop.first %} open{% endif %}>
+            <summary>{{ month.dateObj | monthName }} {{ month.dateObj | year }} <span class="picks-count">({{ month.count }} stories)</span></summary>
+            <ul>
+                {% for d in month.days %}
+                <li><a href="{{ d.url }}">{{ d.dateObj | readableDate }}</a> <span class="picks-count">({{ d.picks.length }})</span></li>
+                {% endfor %}
+            </ul>
+        </details>
+        {% endfor %}
+    </section>
+</main>
+{% endblock %}

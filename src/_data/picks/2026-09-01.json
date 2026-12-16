@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-01",
+ "picks": [
+  {
+   "headline": "Pangram flags four of ten Commonwealth Prize winners as AI",
+   "url": "https://aiweekly.co/alerts/pangram-flags-four-of-ten-commonwealth-prize-winners-as-ai",
+   "outlet": "AI Weekly",
+   "published": "2026-08-31",
+   "summary": "Pangram's AI detector has flagged four of the ten 2025 and 2026 Commonwealth Short Story Prize regional winners as machine-generated, including Caribbean winner Jamir Nazir's \"The Serpent in the Grove,\" which it scored 100% AI. The Commonwealth Foundation is reviewing its selection process but hasn't withdrawn any prizes, insisting it must \"operate on the principle of trust.\" Pangram is the same tool that led Hachette to pull Mia Ballard's horror novel \"Shy Girl\" this spring after flagging it 78% AI-generated."
+  },
+  {
+   "headline": "If You Prompt a Movie or Song Into Existence With AI, You Shouldn't Be Able to Profit From It",
+   "url": "https://www.hollywoodreporter.com/business/business-news/ai-movies-prompts-songs-legislation-1236680256/",
+   "outlet": "The Hollywood Reporter",
+   "published": "2026-08-31",
+   "summary": "Motion Picture Sound Editors president David Barber argues prompt-driven generative AI outputs shouldn't be copyrightable and should carry clear labeling, because the machines are \"inherently derivative\" and produce \"math,\" not the \"spark\" of creativity copyright law requires. He wants legislation to close loopholes like \"significant human editing,\" which already let Invoke AI's \"A Single Piece of American Cheese\" win copyright registration on appeal."
+  },
+  {
+   "headline": "Magnifica Humanitas by Pope Leo XIV",
+   "url": "https://strangehorizons.com/wordpress/non-fiction/magnifica-humanitas-by-pope-leo-xiv/",
+   "outlet": "Strange Horizons",
+   "published": "2026-08-31",
+   "summary": "Duncan Lawie reviews Pope Leo XIV's encyclical Magnifica Humanitas on AI, reading it against SF from Sierra Greer's Annie Bot to Silvia Park's Luminous. The document insists AI can never have a soul and condemns TESCREAL transhumanism and the \"digital servitude\" underpinning the tech economy. Lawie finds it surprisingly sympathetic to social-justice concerns — and quotes Gandalf on doing what we can about the wickedness we can act upon."
+  },
+  {
+   "headline": "When AI Eats the Books: The Machine That Learned Everything Except Why We Loved Them",
+   "url": "https://newswav.com/article/when-ai-eats-the-books-the-machine-that-learned-everything-except-why-we-lo-A2608_EIELyv",
+   "outlet": "Newswav",
+   "published": "2026-08-31",
+   "summary": "Mihar Dias reflects on reports of tech companies buying physical books, slicing off the bindings, scanning the pages, and discarding the remains — \"the machine wants the words; it has no use for the book.\" He argues the hunt for pre-2022 \"clean\" human text could spawn a market for certified human-authored material. The deeper question, he writes, isn't whether the practice is legal but whether it's wise."
+  },
+  {
+   "headline": "Alarming Study Suggests That Using AI Is Turning Humans More Robotic",
+   "url": "https://futurism.com/artificial-intelligence/alarming-ai-humans-more-robotic",
+   "outlet": "Futurism",
+   "published": "2026-08-31",
+   "summary": "A new paper in AI & Society coins \"robotoid humanness\" for the drift in which people interacting with customer-service chatbots come to feel most fluent and \"socially viable\" by aligning with machine pacing and logic. The framework, still untested, posits a \"bidirectional influence\" — bots get more human as humans get more robotic. Researchers warn the human instinct to mirror could reshape self-perception and self-worth as chatbots grow commonplace."
+  }
+ ]
+}

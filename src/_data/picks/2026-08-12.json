@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-12",
+ "picks": [
+  {
+   "headline": "Anthropic rolled out a fix to try to stop undetected AI-generated writing",
+   "url": "https://www.businessinsider.com/anthropic-watermarking-feature-stops-undetected-ai-generated-writing-2026-8",
+   "outlet": "Business Insider",
+   "published": "2026-08-11",
+   "summary": "Anthropic announced that new Claude models will embed an imperceptible watermark directly into AI-generated text — a pattern that persists through copying and some editing, though heavy rewriting or translation can erase it. The move, prompted by the EU AI Act's transparency requirements, arrives amid high-profile publishing scandals: the withdrawn crime novel *Call Me, I'll Hide the Body* and Hachette pulling Mia Ballard's *Shy Girl* over AI allegations. Anthropic cautions that detecting a watermark doesn't prove AI authorship, since even proofreading with Claude can leave a mark."
+  },
+  {
+   "headline": "Meta Fails to Block Zuckerberg Deposition in AI, Copyright Suit",
+   "url": "https://news.bloomberglaw.com/ip-law/meta-fails-to-block-zuckerberg-deposition-in-ai-copyright-suit-1",
+   "outlet": "Bloomberg Law",
+   "published": "2026-08-11",
+   "summary": "A California federal judge rejected Meta's bid to shield CEO Mark Zuckerberg from deposition in a copyright lawsuit accusing the company of \"industrial-scale piracy\" to train AI models. Judge Vince Chhabria sided with plaintiffs including Entrepreneur Media, who argued Zuckerberg has personal knowledge of Meta's AI initiatives — specifically Project Vellum, a program to purchase and scan physical books for AI training. The ruling clears the way for Zuckerberg to be questioned under oath about Meta's data acquisition practices."
+  },
+  {
+   "headline": "Chatbots are changing who wins research grants, study finds",
+   "url": "https://news.northwestern.edu/stories/2026/08-2/chatbots-are-changing-who-wins-research-grants-study-finds",
+   "outlet": "Northwestern University News",
+   "published": "2026-08-11",
+   "summary": "A Kellogg School of Management study published in PNAS found that NIH grant proposals showing stronger signs of AI-assisted writing were four percentage points more likely to receive funding — but those same proposals tended to cluster closer to ideas the agency had already backed, raising concerns about reduced scientific exploration. The effect was not observed at the NSF, where AI involvement showed no significant relationship with funding success. The researchers warn that AI may steer federal research portfolios toward safer, more conventional science rather than the high-variance discovery that public funders are meant to support."
+  },
+  {
+   "headline": "The AI Detection False Economy: Fueling FOW (Fear of Writing)",
+   "url": "https://www.searchenginejournal.com/the-ai-detection-false-economy-fueling-fear-of-writing/584967/",
+   "outlet": "Search Engine Journal",
+   "published": "2026-08-11",
+   "summary": "An SEJ contributor tested multiple AI detectors on their own entirely human-written articles — including work from 2014, years before ChatGPT existed — and got wildly contradictory results, with scores ranging from 0% to 100% AI-generated on the same text. One detector flagged traces of GPT in an article from 2019, before the model existed. The piece argues that AI detection has become a fear-based \"false economy\": tools that can't agree on what's human nonetheless fuel suspicion, cost writers their jobs, and monetize anxiety through paid scans and humanizer upsells — sometimes offering to \"humanize\" writing that was already entirely human."
+  },
+  {
+   "headline": "The mystery is missing",
+   "url": "https://college.unc.edu/2026/08/the-mystery-is-missing/",
+   "outlet": "UNC-Chapel Hill",
+   "published": "2026-08-11",
+   "summary": "UNC computer scientists developed CASPER, an automated framework that evaluated thousands of AI-generated stories against human-written fiction across eight dimensions of character portrayal. Their findings: AI models \"play it safe,\" wrapping up storylines neatly and leaning on recognizable archetypes, while human writers are more willing to leave questions unanswered and characters unresolved. Surprisingly, larger AI models didn't produce more varied characters than smaller ones — suggesting the challenge isn't scale but how models fundamentally understand storytelling, and that the most compelling fiction may still require a distinctly human comfort with ambiguity."
+  }
+ ]
+}

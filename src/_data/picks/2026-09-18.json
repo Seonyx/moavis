@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-18",
+ "picks": [
+  {
+   "headline": "AI raising questions about who writes the rules",
+   "url": "https://capitol-beat.org/2026/09/ai-raising-questions-about-who-writes-the-rules/",
+   "outlet": "Capitol Beat",
+   "published": "2026-09-17",
+   "summary": "A Fulton County commissioner ran colleagues' proposed legislation through GPTZero and found four ordinances and resolutions were likely AI-written, including two that would change ethics policies, touching off a public clash over machine-drafted lawmaking. The two commissioners behind the bills defended their use of AI \"tools,\" with one comparing AI assistance to using a computer instead of a typewriter."
+  },
+  {
+   "headline": "Find Your Memoir Voice Before AI Flattens It",
+   "url": "https://janefriedman.com/find-your-memoir-voice-before-ai-flattens-it/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-17",
+   "summary": "Writing coach Lisa Cooper Ellison argues that AI's ubiquity is flattening writers' voices so everyone sounds alike, and offers a \"T.U.N.E.\" process for memoirists to identify and protect what is uniquely theirs before engaging AI revision tools. She urges writers to build AI competence and ownership of their work rather than cede their style to the machine."
+  },
+  {
+   "headline": "Invisible Watermarks, Uncertain Ownership: Know the Rules of AI Content",
+   "url": "https://www.jdsupra.com/legalnews/invisible-watermarks-uncertain-4829979/",
+   "outlet": "JD Supra",
+   "published": "2026-09-17",
+   "summary": "A law firm explainer notes the US Copyright Office and courts hold that AI-generated content is not protected by copyright, and that only the human-authored elements of mixed work are protectable. It flags Anthropic's new invisible text watermarking, driven by EU transparency rules, which travels with text even when copied or edited — meaning AI-assisted authorship is becoming verifiable by clients, courts, or competitors."
+  },
+  {
+   "headline": "Union softens its language on AI copyright",
+   "url": "https://www.senatorpaterson.com.au/news/union-softens-its-language-on-ai-copyright",
+   "outlet": "The Australian",
+   "published": "2026-09-17",
+   "summary": "The MEAA creatives union softened its earlier opposition and declined to say whether it supports Labor's leaked copyright options, as the Coalition, crossbench and Greens attacked the proposals. Senator James Paterson said he is \"open-minded,\" warning that holding out for a better deal risks missing the investment window for sovereign AI training."
+  },
+  {
+   "headline": "The Next Three Years Will Define The Future Of NZ Books And Publishing",
+   "url": "https://www.scoop.co.nz/stories/CU2609/S00131/the-next-three-years-will-define-the-future-of-nz-books-and-publishing.htm",
+   "outlet": "Scoop",
+   "published": "2026-09-17",
+   "summary": "New Zealand's Coalition for Books has issued an election manifesto calling for targeted government funding, a New Zealand Year of Reading, Copyright Act and Public Lending Right reform, and new AI legislation. Chair Melanie Laville-Moore says the next government has a defining opportunity to back a thriving local literature ecosystem."
+  }
+ ]
+}

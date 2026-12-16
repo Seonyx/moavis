@@ -1,0 +1,47 @@
+{
+ "date": "2026-10-26",
+ "picks": [
+  {
+   "headline": "Copyright Protection Of AI-Generated Works In India: Legal Challenges",
+   "url": "https://www.legalserviceindia.com/Legal-Articles/ai-copyright-law-india-ai-generated-content/",
+   "outlet": "Legal Service India",
+   "published": "2026-10-25",
+   "summary": "India's Copyright Act, 1957 identifies the author of computer-generated works in Section 2(d)(vi), but a new doctrinal analysis argues the law doesn't clearly resolve authorship when a user supplies prompts, a developer builds the system and a model generates the output. The paper examines the Copyright Office's 2026 DABUS decision and recommends a contribution-sensitive approach with proportionate transparency and careful contractual drafting."
+  },
+  {
+   "headline": "Majority of Australians Oppose AI Copyright Law Changes, New ARIA Poll Finds",
+   "url": "https://themusicnetwork.com/news/majority-of-australians-oppose-ai-copyright-law-changes-new-aria-poll-finds",
+   "outlet": "The Music Network",
+   "published": "2026-10-25",
+   "summary": "A RedBridge poll of 1,524 Australians commissioned by ARIA found 78% want AI companies to keep needing permission before using copyrighted creative works, and 74% believe creators should control whether their work trains AI models. Support held across all demographics, with ARIA's CEO calling the result a rejection of the AI industry's arguments."
+  },
+  {
+   "headline": "Poll finds Australians have picked a side in AI copyright fight",
+   "url": "https://www.afr.com/technology/poll-finds-australians-have-picked-a-side-in-ai-copyright-fight-20261026-p618dj",
+   "outlet": "Australian Financial Review",
+   "published": "2026-10-25",
+   "summary": "A new poll shows most Australians don't want the Albanese government to give AI companies free rein to train models on Australian-made books, movies, music and other content. The government is weighing a new copyright framework that would set rules for how Australian content can be used to train AI models."
+  },
+  {
+   "headline": "Publisher says novelist Orelien used AI to write novel",
+   "url": "https://www.philstar.com/lifestyle/arts-and-culture/2026/10/26/2565809/publisher-says-novelist-orelien-used-ai-write-novel",
+   "outlet": "Philstar.com",
+   "published": "2026-10-26",
+   "summary": "Canadian publisher Boreal said it confirmed Haitian-Canadian writer Thelyson Orelien used AI in his novel \"It Was Either That or Die\" after metadata analysis of working drafts revealed AI tags, and is ending the professional relationship. The book had already been withdrawn from France's Goncourt shortlist after AI detector Pangram flagged a 100% probability of computer-generated text."
+  },
+  {
+   "headline": "370 books in 20 months: Author defends her use of AI",
+   "url": "https://www.philstar.com/lifestyle/arts-and-culture/2026/10/25/2565622/370-books-20-months-author-defends-her-use-ai",
+   "outlet": "Philstar.com",
+   "published": "2026-10-25",
+   "summary": "South African writer Coral Hart has published more than 370 books since February 2025 using AI, a practice she defends despite death threats, saying she has sold over a million books and earned more than $1 million this year. She describes juggling ChatGPT, Claude and Grok to draft, edit and polish manuscripts, and is launching software for AI authors called Authorythm."
+  },
+  {
+   "headline": "A Brave New World?",
+   "url": "https://litopia.com/claire-gallagher/a-brave-new-world/",
+   "outlet": "Litopia",
+   "published": "2026-10-25",
+   "summary": "Litopia's Claire Gallagher reflects on the Prix Pascal, a new French prize for AI co-written fiction, and on arguments that a knowingly AI-collaborated manuscript remains \"human-authored\" so long as the human decides what it says. She questions whether AI collaboration can fairly be compared to ordinary literary influence, and what farming out creativity means for the craft."
+  }
+ ]
+}

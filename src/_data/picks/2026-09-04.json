@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-04",
+ "picks": [
+  {
+   "headline": "Pangram's biggest flaw is users turning its scores into public shaming",
+   "url": "https://the-decoder.com/pangrams-biggest-flaw-is-users-turning-its-scores-into-public-shaming/",
+   "outlet": "The Decoder",
+   "published": "2026-09-03",
+   "summary": "The Decoder argues Pangram's real problem isn't its accuracy but how its scores get weaponised into public shaming. It reports Pangram hired journalist Rod Breslau as an \"attack dog\" to call out suspected AI users on social media, and that CEO Max Spero continues to publicly score and shame people even after the startup dropped him. The core critique: a detection score only measures whether AI was involved, not how — so a high score can hit a writer who used AI to smooth a second-language draft just as hard as someone who prompted a text into existence."
+  },
+  {
+   "headline": "The Infinite Monkey problem: what AI means for the future of the book",
+   "url": "https://indianexpress.com/article/books-and-literature/infinite-monkey-problem-ai-writing-book-publishing-10861453/",
+   "outlet": "The Indian Express",
+   "published": "2026-09-03",
+   "summary": "Reporting from a Bhashavaad 3.0 panel on \"Writing and Publishing in the Age of AI,\" Shreyoshee Palit captures the industry's central anxiety: if AI makes producing a book nearly effortless, what is a book worth? Panellists predicted a market split between abundant, cheap automated content and a small pool of highly valued human work, while translator Arunava Sinha invoked the Infinite Monkey Theorem to argue AI will someday produce a great novel — but only by chance. The deeper question, he posed, is whether a work counts as great art if it never emerged from a human creative process."
+  },
+  {
+   "headline": "How Good Are AI Custom-Written Novels?",
+   "url": "https://janefriedman.com/how-good-are-ai-custom-written-novels/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-03",
+   "summary": "Jane Friedman examines Ember Novels, a service producing custom-written fiction, and finds AI is increasingly able to develop and carry plot through roughly 300 pages with fewer continuity errors than most AI-generated or AI-assisted books currently on the market. She situates the service within the wider evolution of AI writing tools and what it signals for authors."
+  },
+  {
+   "headline": "CEOs are reading fewer books because of AI—and it's starting to worry them",
+   "url": "https://fortune.com/2026/09/03/ai-slop-ceos-reading-books-worries/",
+   "outlet": "Fortune",
+   "published": "2026-09-03",
+   "summary": "Fortune's CEO Daily reports that business leaders say they're reading fewer books and reports because of AI — and that this worries them, with one financial-services CEO resolving to return to slower, deeper reading because \"I'm paid to think.\" Bookshop.org CEO Andy Hunter says he worries less about AI slop than fraud, citing AI-generated books created on the spot to chase search trends, and argues the real solution is human curation."
+  },
+  {
+   "headline": "NYC Mayor Mamdani Bans AI For Nearly 600,000 Students Through Eighth Grade In Nation's Strictest Policy",
+   "url": "https://www.ibtimes.com.au/nyc-ai-moratorium-schools-2026-1874919",
+   "outlet": "IBTimes AU",
+   "published": "2026-09-03",
+   "summary": "New York City has imposed a one-year moratorium on students' use of generative AI in public elementary and middle schools, barring tools through eighth grade for nearly 600,000 students — the strictest such policy adopted by any major US district. Mayor Zohran Mamdani framed it as a \"deliberate pause,\" disabling AI components in roughly 40 ed-tech programs and capping screen time by grade, while carving out exceptions for students with disabilities and English-language learners."
+  }
+ ]
+}

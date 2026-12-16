@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-01",
+ "picks": [
+  {
+   "headline": "Seniors Are Buying Up AI Slop and Gifting It to the Youth",
+   "url": "https://tech.yahoo.com/ai/articles/seniors-buying-ai-slop-gifting-130000389.html",
+   "outlet": "Yahoo Tech / ExtremeTech",
+   "published": "2026-07-31",
+   "summary": "Parents are dealing with an influx of AI-generated children's books, and while many can tell the difference, grandparents seem to be struggling — buying AI slop books filled with clumsy prose, nonsensical plots, and uncanny illustrations to gift to younger family members. Some of these books can be customized to include real photos of the child, making parents uncomfortable; one parent told Wired a grandparent tried to generate a personalized book despite repeated objections. The problem is compounded by online marketplaces: a year ago, Indicator found hundreds of AI-generated children's nonfiction books on Amazon, and fewer than 40% were removed after being flagged."
+  },
+  {
+   "headline": "$2m crime novel deal collapses amid questions over AI use",
+   "url": "https://www.theguardian.com/books/2026/jul/31/crime-novel-deal-collapses-questions-ai-jerry-falade-call-me-ill-hide-the-body",
+   "outlet": "The Guardian",
+   "published": "2026-07-31",
+   "summary": "The Guardian names the author at the centre of the Minotaur Books collapse: Jerry Falade, whose debut crime novel *Call Me, I'll Hide the Body* was withdrawn after his agents said they could \"no longer authenticate how the manuscript fully evolved from origin to completion.\" The manuscript had reportedly attracted offers over $2 million in a 14-way auction. Falade denies using AI and told the Guardian the response reflects racial bias in publishing, noting that three Black authors received major deals this year and all three later had deals cancelled or disrupted following AI suspicions — while some white authors who've publicly mentioned using AI are \"still doing fine.\" He also pointed out that AI-detection tools \"are widely known to produce false positives\" and that his manuscript passed through first readers, second readers, editors, and acquisitions teams at numerous publishing houses."
+  },
+  {
+   "headline": "Another Reason Not to Use \"AI\" For Your Writing",
+   "url": "https://whatever.scalzi.com/2026/07/31/another-reason-not-to-use-ai-for-your-writing/",
+   "outlet": "Scalzi / Whatever",
+   "published": "2026-07-31",
+   "summary": "John Scalzi weighs in on the Minotaur/Falade controversy with a practical warning aimed at aspiring authors: AI-generated text isn't just ethically fraught — it creates an unresolvable chain-of-title problem for copyright. Because LLMs are trained on copyrighted material, prose generated from them could be contested by the original copyright holders, and even the *hint* of possible legal entanglement is enough for publishers and film/TV producers to raise the shields. Scalzi argues that, perversely, older works written before November 2022 may become *more* desirable for adaptation because they're demonstrably AI-free, while newer writers without a pre-ChatGPT track record will face an uphill battle proving their work is their own. \"Stay the hell away from AI,\" he advises — not just in drafting, but in editing, cover art, translation, and every other part of the publishing pipeline."
+  },
+  {
+   "headline": "First Fund a Business to Create AI Slop, Then Fund Pangram to Clean It Up",
+   "url": "https://cxotoday.com/apps/first-fund-a-business-to-create-ai-slop-then-fund-pangram-to-clean-it-up/",
+   "outlet": "CXOToday",
+   "published": "2026-07-31",
+   "summary": "A wry look at the circular economy of AI content and detection: venture capital first poured billions into generative AI companies that flooded the internet with synthetic text, and is now pouring millions into startups like Pangram — which just raised $9 million — to clean it all up. The piece notes that Pangram's founders, Stanford ML grads Max Spero and Brad Emi, don't treat AI detection as binary but instead analyze *levels* of AI usage, arguing that AI-assisted polish with disclosure is acceptable while undisclosed wholesale generation is not. The AI bot menace now accounts for over half of all internet traffic, and Pangram's $20/month Chrome extension labels posts in real time across Reddit, Medium, Substack, and LinkedIn — though where that leaves authors whose work is falsely flagged remains anyone's guess."
+  },
+  {
+   "headline": "AI vs. Authors Update: Court Approves Historic Anthropic Settlement While Meta Litigation Continues",
+   "url": "https://www.jdsupra.com/legalnews/ai-vs-authors-update-court-approves-3200106/",
+   "outlet": "JD Supra / Polsinelli",
+   "published": "2026-07-31",
+   "summary": "A detailed legal analysis of where the two landmark AI copyright cases now stand. Judge Martínez-Olguín granted final approval of the $1.5 billion Anthropic settlement on July 20, covering approximately 482,000 works downloaded from pirate libraries LibGen and PiLiMi — but the release is narrow: it doesn't cover AI *outputs*, future conduct, or works not on the settlement's Works List. Authors retain the ability to challenge future uses. Meanwhile, the Meta/Kadrey case remains active on a different theory: while Meta won summary judgment on fair use for training, the court allowed a contributory-infringement claim to proceed based on Meta's alleged use of BitTorrent, which may have simultaneously uploaded copyrighted works to other users while downloading. The piece's key takeaway: courts are now separating the *acquisition* of training data from the *use* of that data, and acquisition practices carry independent legal exposure regardless of whether model training is deemed transformative."
+  }
+ ]
+}

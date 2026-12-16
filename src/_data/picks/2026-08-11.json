@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-11",
+ "picks": [
+  {
+   "headline": "AI is flooding the online book market with poor translations—here's how to spot them",
+   "url": "https://techxplore.com/news/2026-08-ai-online-poor.html",
+   "outlet": "TechXplore / The Conversation",
+   "published": "2026-08-10",
+   "summary": "Professional translator Gaby Clark warns that AI-assisted translations are flooding online book marketplaces, with self-publishers using machine translation on public-domain classics by authors like Dostoevsky and Machiavelli and passing them off as human work. Clark offers a practical guide for spotting AI translations: generic covers, \"ghost\" translators with no online presence, absent publishers, implausible multilingual output, and missing industry-standard formatting like indented paragraphs. The article notes that AI translation isn't ideologically neutral — it's more likely to reproduce outdated racial stereotypes from colonial-era texts rather than handle them with sensitivity."
+  },
+  {
+   "headline": "AI Use & Copyright: Publishers' Risk Management Report",
+   "url": "https://money.rediff.com/news/market/ai-use-copyright-publishers-risk-management-report/52203020260810",
+   "outlet": "Rediff Money / PTI",
+   "published": "2026-08-10",
+   "summary": "A new Ficci and SS Rana & Co report, \"Copyright In The AI Age,\" argues that publishers who maintain clear AI-use records, adopt AI-specific contractual provisions, and require transparent disclosure will be best positioned to manage legal and commercial risks as copyright frameworks evolve. WIPO's Sarah Nassar raised the core question now facing every publisher: how much of a manuscript reflects the author's own creative choices and how much reflects a tool's output — and whether fully AI-generated books qualify for copyright protection at all."
+  },
+  {
+   "headline": "BRICS Bhopal Declaration: AI Copyright, Creators' Rights, and Cultural Property",
+   "url": "https://english.dainikjagranmpcg.com/national/bhopal-declaration-brics-backs-ai-copyright-protection-return-of-cultural/article-25505",
+   "outlet": "Dainik Jagran English",
+   "published": "2026-08-10",
+   "summary": "The 11th BRICS Culture Ministers' Meeting in Bhopal adopted a declaration that brings AI copyright and creators' remuneration into the bloc's cultural agenda for the first time, supporting \"fair and equitable remuneration\" when copyrighted works are used by AI systems. The declaration also proposes AI-enabled tools for provenance research on disputed cultural objects and backs a voluntary artist registry to connect creatives across BRICS nations. While not legally binding, the declaration signals that major emerging economies are now aligning on the principle that AI training on creative works should come with transparency and compensation."
+  },
+  {
+   "headline": "AI writing detectors fuel era of distrust, with human work under suspicion",
+   "url": "https://www.digitaltoday.co.kr/en/view/91447/ai-writing-detectors-fuel-era-of-distrust-suspected-human-writing",
+   "outlet": "Digital Today / The Verge",
+   "published": "2026-08-10",
+   "summary": "AI detection tools like GPTZero, Pangram, and Turnitin's AI checker are creating a climate of suspicion across education and publishing, with 43% of US middle and high school teachers now regularly using them — despite Stanford research showing they disproportionately flag writing by non-native English speakers. High-profile cases include Minotaur cancelling a $2M book contract, a Yale student suing after GPTZero flagged an exam, and an Adelphi University student winning a lawsuit over AI-use allegations. Substack has integrated Pangram into its platform and LinkedIn added a \"Looks like AI slop\" reaction button, leaving human writers paradoxically trying not to sound like AI."
+  }
+ ]
+}

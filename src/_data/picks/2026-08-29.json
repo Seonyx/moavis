@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-29",
+ "picks": [
+  {
+   "headline": "A third of new webpages written with AI",
+   "url": "https://flowingdata.com/2026/08/28/a-third-of-new-webpages-written-with-ai/",
+   "outlet": "FlowingData",
+   "published": "2026-08-28",
+   "summary": "Pew Research Center's new analysis of Common Crawl data finds about a third of webpages published since ChatGPT's launch show signs of AI authorship. In a random sample, roughly 9% of English-language pages were flagged, but that share jumps to more than one in three when looking only at pages that went live after late 2022."
+  },
+  {
+   "headline": "Beware the Ready-Made Op-Ed",
+   "url": "https://thedispatch.com/article/artificial-intelligence-opinion-writing-wsj/",
+   "outlet": "The Dispatch",
+   "published": "2026-08-28",
+   "summary": "Billionaire investor Stanley Druckenmiller's Wall Street Journal op-ed went viral this week after readers spotted hallmarks of AI writing; Druckenmiller confirmed he used AI and said he's \"not embarrassed by it.\" Journal editorial page editor Paul Gigot defended the piece, arguing \"AI is a fact of modern life\" and that it reflected Druckenmiller's own point of view."
+  },
+  {
+   "headline": "'We don't want it': The growing backlash against AI-made art",
+   "url": "https://www.afr.com/technology/we-don-t-want-it-the-growing-backlash-against-ai-made-art-20260818-p60pgt",
+   "outlet": "Australian Financial Review",
+   "published": "2026-08-28",
+   "summary": "As AI-generated music and art slip into playlists and pages, Australians are pushing back — part of what the AFR describes as a wider war against artificial intelligence. The piece notes calls for explicit \"human authored\" labels so consumers know what they're buying, alongside historian Niall Ferguson's recent demand for \"robust new proofs of humanness.\""
+  },
+  {
+   "headline": "Judge Rules Pentagon's Anthropic Blacklist Was 'Illegal and Baseless'",
+   "url": "https://www.arise.tv/judge-rules-pentagons-anthropic-blacklist-was-illegal-and-baseless/",
+   "outlet": "Arise News",
+   "published": "2026-08-28",
+   "summary": "A US judge ruled the Pentagon acted unlawfully when it designated Anthropic a supply-chain risk after the company refused to let the military use its Claude models for surveillance and autonomous weapons. Judge Rita Lin said \"national security is not a blank check to punish\" critics of government policy, calling the move First Amendment retaliation."
+  },
+  {
+   "headline": "In the Age of AI, We Need to Preserve Human Writing Before We Lose It",
+   "url": "https://pjmedia.com/rick-moran/2026/08/28/in-the-age-of-ai-we-need-to-preserve-human-writing-before-we-lose-it-n4956641",
+   "outlet": "PJ Media",
+   "published": "2026-08-28",
+   "summary": "Rick Moran wrestles with a Chronicle of Higher Education essay arguing colleges must become guardians of authentic, human-authored source material as synthetic text floods the web — warning of \"model collapse\" when LLMs train recursively on their own output. Citing Pew's finding that 35% of post-ChatGPT pages are AI-written, he's skeptical scholars will resist the convenience of AI synthesis."
+  }
+ ]
+}

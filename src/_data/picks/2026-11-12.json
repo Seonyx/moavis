@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-12",
+ "picks": [
+  {
+   "headline": "Credit Is Not One Thing: Authorship, Provenance, and Responsibility in AI Mathematics",
+   "url": "https://link.springer.com/article/10.1007/s00283-026-10579-2",
+   "outlet": "SpringerLink",
+   "published": "2026-11-11",
+   "summary": "A Viewpoint in The Mathematical Intelligencer argues that credit in AI-assisted mathematics is not a single thing but several — authorship, provenance, and responsibility — and that these should be separated when an AI contributes to a mathematical result. The author, who discloses using ChatGPT during manuscript development, positions the argument against recent statements such as the Leiden Declaration on AI and mathematics."
+  },
+  {
+   "headline": "Library and Archives Canada conditions ISBN issuance on human authorship declaration",
+   "url": "https://english.pravda.ru/news/world/172442-canada-isbn-ai-authorship-rule/",
+   "outlet": "PravdaReport",
+   "published": "2026-11-11",
+   "summary": "Library and Archives Canada now requires ISBN applicants to declare their books were written by a human, explicitly excluding AI-generated content, as a barrier to flooding the book supply chain with low-cost AI output. The change contrasts with Québec's BAnQ, which has not imposed similar limits and is instead seeing surging self-publishing ISBN requests."
+  },
+  {
+   "headline": "Tamil Nadu library probe widens over suspected AI-generated books",
+   "url": "https://streamlinefeed.co.ke/news/tamil-nadu-library-probe-widens-over-suspected-ai-generated-books",
+   "outlet": "Streamline",
+   "published": "2026-11-11",
+   "summary": "The DVAC has begun a detailed inquiry into book purchases at the Anna Centenary and Periyar Arivulagam libraries, examining records on 9 and 10 November amid allegations of fictitious authors, fabricated ISBNs, and inflated prices. The Madras High Court has pressed for a formal FIR, while novelist Perumal Murugan flagged roughly 1,800 titles from a little-known publisher."
+  },
+  {
+   "headline": "Meta, TikTok Join Google to Oppose Indonesia's AI Copyright Law Plan",
+   "url": "https://www.analyticsinsight.net/news/meta-tiktok-join-google-to-oppose-indonesias-ai-copyright-law-plan",
+   "outlet": "Analytics Insight",
+   "published": "2026-11-11",
+   "summary": "Meta, TikTok, and Google pushed back at an Indonesian parliamentary hearing against a copyright overhaul that would make platforms pay publishers for news and set rules for AI, potentially making Indonesia the first Southeast Asian country with an AI copyright law. TikTok argued that disclosure rules should not apply when AI merely assists a creator rather than generating content itself."
+  },
+  {
+   "headline": "The ethics of using books to train AI",
+   "url": "https://www.computerweekly.com/feature/The-ethics-of-using-books-to-train-AI",
+   "outlet": "ComputerWeekly.com",
+   "published": "2026-11-11",
+   "summary": "Computer Weekly examines the ethics of training AI on books, citing Anthropic's industrial-scale scanning of secondhand books — which destroys them in the process — and a shipment of rare books tracked to an Amazon AI training facility. Publishers and technologists warn that books offer higher-quality training data than the web, but acquiring them by cutting spines and scanning at scale raises serious copyright concerns."
+  },
+  {
+   "headline": "Anthropic reveals plan to compromise creator copyright for AI",
+   "url": "https://www.theaustralian.com.au/nation/anthropic-reveals-plan-to-compromise-creator-copyright-for-ai/news-story/ba197cdf189c00b7c6dad826da3d4fdd",
+   "outlet": "The Australian",
+   "published": "2026-11-11",
+   "summary": "The Australian reports that Anthropic has outlined a plan that would compromise creator copyright in the service of AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "Meta, Google Don't Want To Pay Publishers: How Indonesia's AI Copyright Plan Is Putting Big Tech on Edge",
+   "url": "https://www.timesnownews.com/technology-science/meta-google-dont-want-to-pay-publishers-how-indonesias-ai-copyright-plan-is-putting-big-tech-on-edge-article-156495015",
+   "outlet": "Times Now",
+   "published": "2026-11-11",
+   "summary": "Times Now reports Meta, Google and TikTok are opposing Indonesia's proposed copyright overhaul, which would require platforms to pay publishers for news content and set rules on using copyrighted material to train AI. The draft would also restrict AI-generated work from imitating a creator's distinctive style and withhold copyright protection from fully AI-generated work."
+  },
+  {
+   "headline": "The Worst Thing About AI Writing",
+   "url": "https://www.theatlantic.com/books/2026/11/french-ai-literary-scandal-and-black-writers/689375/",
+   "outlet": "The Atlantic",
+   "published": "2026-11-11",
+   "summary": "The Atlantic examines the most troubling consequence of AI-generated writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "The AI Writer Skills 2027 That Win Back Trust",
+   "url": "https://www.aicerts.ai/blogs/the-ai-writer-skills-2027-that-win-back-trust/",
+   "outlet": "AICERTs",
+   "published": "2026-11-11",
+   "summary": "A roundup argues that with more than half of new web articles now AI-generated, the scarce asset is a human writer who can direct, verify and disclose AI use — and ranks the certifications meant to signal that ability. It cites a dramatic week: Vellum pulling an AI automation feature after author backlash, and Medium launching its TK writing app with AI disclosure notes."
+  },
+  {
+   "headline": "Spines secures $64 million to help more authors publish and reach readers worldwide",
+   "url": "https://www.ynetnews.com/business/article/s1p99kbcgg",
+   "outlet": "ynetnews",
+   "published": "2026-11-11",
+   "summary": "Spines has secured $64 million in new financing to expand its AI-powered publishing platform and help more authors publish and reach readers worldwide.",
+   "headline_only": true
+  },
+  {
+   "headline": "Prix Pascal: If AI writes your book, are you still a writer?",
+   "url": "https://www.thehindu.com/books/prix-pascal-ai-writing-creativity-literature/article71690192.ece",
+   "outlet": "The Hindu",
+   "published": "2026-11-11",
+   "summary": "A new French literary prize, the Prix Pascal de Littérature IA, requires entrants to submit an unpublished French manuscript of roughly 300,000 characters written with the help of large language models, and to declare which model and prompts they used. The essayist reads the prize's manifesto — which frames AI-assisted work as a moral and ethical act — as an attempt to colonise the imagination, and asks what such prizes leave for writers who have spent years honing their craft."
+  },
+  {
+   "headline": "Gemini in Gmail Turns On by Default for Work and School Accounts",
+   "url": "https://www.androidpure.com/gmail-gemini-work-school-default/",
+   "outlet": "AndroidPure",
+   "published": "2026-11-11",
+   "summary": "Google is rolling out Gemini's AI Overview summaries and \"Help me write\" to all Google Workspace work and school accounts for users 18 and older, both switched on by default. Users can opt out, but Google's documented way to disable the summaries also turns off other smart features across Workspace apps."
+  },
+  {
+   "headline": "Breaking News | Fake books discovered at Tenkasi District Central Library",
+   "url": "https://www.youtube.com/watch?v=spdGFc_4Eso",
+   "outlet": "YouTube",
+   "published": "2026-11-11",
+   "summary": "A video report covers the discovery of fake books at the Tenkasi District Central Library, part of the wider Tamil Nadu AI-generated book controversy.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu: India investigates alleged 'AI scam' involving public library books",
+   "url": "https://www.bbc.com/news/articles/c54gne3plvrxo",
+   "outlet": "BBC",
+   "published": "2026-11-11",
+   "summary": "BBC reports that the Madras High Court has ordered an anti-corruption investigation into allegations that a Tamil Nadu public library bought hundreds of suspected AI-generated books, and to freeze bank accounts linked to a publisher accused of supplying them. The controversy began when novelist Perumal Murugan flagged roughly 1,800 books from a little-known publisher; it remains unclear whether AI was actually used to produce any of the disputed titles."
+  },
+  {
+   "headline": "SCAM 2026: How AI-Generated Books Allegedly Fooled Tamil Nadu's Public Libraries",
+   "url": "https://www.youtube.com/watch?v=J6kPVUpgSwE",
+   "outlet": "YouTube",
+   "published": "2026-11-11",
+   "summary": "A video explains how AI-generated books allegedly fooled Tamil Nadu's public libraries, part of the ongoing procurement scandal.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Library Scam: AI Book Purchases Under DVAC Scanner",
+   "url": "https://www.newsbricks.com/tamil-nadu/tamil-nadu-library-scam-ai-book-purchases-dvac",
+   "outlet": "NewsBricks",
+   "published": "2026-11-11",
+   "summary": "A suspected large-scale procurement scam has triggered a DVAC investigation into overpriced, possibly AI-generated books bought for public libraries including Periyar Arivulagam, Anna Centenary Library and libraries in Tenkasi. Around 2,200 books from Agilvilakku Publications were reportedly identified in Tenkasi alone, several priced above Rs 1,000."
+  },
+  {
+   "headline": "Tamil Nadu to form writers' panel to oversee public library book selection by December",
+   "url": "https://www.edexlive.com/news/tamil-nadu-to-form-writers-panel-to-oversee-public-library-book-selection-by-december",
+   "outlet": "EdexLive",
+   "published": "2026-11-11",
+   "summary": "Tamil Nadu's School Education Minister says the state will constitute a committee of writers and publishers by December to oversee the selection of books for public libraries and regulate procurement, with no political representatives. The move comes amid the DVAC inquiry, with the government identifying at least 20 publications with irregularities and seizing more than 500 defective books from Connemara Public Library."
+  },
+  {
+   "headline": "Book Procurement Scam | State Informs Madras High Court That FIR Will Be Registered By DVAC",
+   "url": "https://www.livelaw.in/amp/high-court/madras-high-court/madras-high-court-book-procurement-scam-fir-will-be-registered-state-tells-558153",
+   "outlet": "Live Law",
+   "published": "2026-11-11",
+   "summary": "The State Public Prosecutor told the Madras High Court that the DVAC will register a structured FIR within four days in connection with the alleged procurement of AI-generated books for public libraries at high prices. The court was informed that four witnesses, including Perumal Murugan, had been examined, and that three bank accounts had been frozen."
+  },
+  {
+   "headline": "Library books procurement scam hits Tenkasi District Central Library too",
+   "url": "https://www.thehindu.com/news/cities/Madurai/library-books-procurement-scam-hits-tenkasi-district-central-library-too/article71690266.ece",
+   "outlet": "The Hindu",
+   "published": "2026-11-11",
+   "summary": "The procurement scam has now reached the Tenkasi District Central Library, where an internal audit reportedly unearthed 2,293 suspected AI-generated books costing ₹27 lakh, supplied by 'Agal Vilakku' and Phoenix Publishers. The books, many attributed to unknown authors, have been kept in a separate room pending further inquiry."
+  },
+  {
+   "headline": "New Indian mega library rocked by scandal over 'AI-generated books'",
+   "url": "https://www.yahoo.com/news/world/articles/indian-mega-library-rocked-scandal-113328553.html",
+   "outlet": "Yahoo News",
+   "published": "2026-11-11",
+   "summary": "Yahoo News reports an Indian court has ordered an investigation into allegations that a Tamil Nadu public library bought hundreds of suspected AI-generated books, and ordered bank accounts frozen. The controversy began when novelist Perumal Murugan flagged roughly 1,800 books from little-known publisher Agal Vilakku Pathippagam; it remains unclear whether AI was actually used."
+  },
+  {
+   "headline": "Library Book Procurement: Madras High Court Pulls Up State For Naming No Culprit",
+   "url": "https://lawchakra.in/high-court/madras-high-court/library-book-procurement/",
+   "outlet": "LawChakra",
+   "published": "2026-11-11",
+   "summary": "The Madras High Court pulled up the Tamil Nadu government and the Director of Public Libraries for failing to name a single culprit in the library book procurement row, and called for a detailed affidavit by Monday. The Bench was told 1,700 titles were procured from Agal Vilakku Publications for ₹17 lakh, and a publisher assisting the court called that sum \"obscenely high\" for one publisher."
+  },
+  {
+   "headline": "2,200 AI-generated books removed from Tenkasi district central library",
+   "url": "https://www.dtnext.in/news/tamilnadu/2200-ai-generated-books-removed-from-tenkasi-district-central-library",
+   "outlet": "DT Next",
+   "published": "2026-11-11",
+   "summary": "Around 2,200 books allegedly AI-generated and purchased from Agal Vilakku Publishing House for ₹27 lakh have been identified and removed from the Tenkasi District Central Library, following a statewide inspection. The books were published under names such as Nivetha Anbazhagan and Manisha Saravanan, and library staff said all had been removed."
+  },
+  {
+   "headline": "Madras High Court orders FIR into alleged AI-generated books scam in public libraries",
+   "url": "https://indialegallive.com/constitutional-law-news/courts-news/madras-high-court-orders-fir-into-alleged-ai-generated-books-scam-in-public-libraries-directs-freezing-of-publishers-bank-accounts/",
+   "outlet": "India Legal",
+   "published": "2026-11-11",
+   "summary": "India Legal reports that the Madras High Court has ordered an FIR into the alleged AI-generated books scam in Tamil Nadu public libraries and directed the freezing of publishers' bank accounts.",
+   "headline_only": true
+  },
+  {
+   "headline": "HC orders FIR in library scam",
+   "url": "https://newstodaynet.com/2026/11/11/hc-orders-fir-in-library-scam/",
+   "outlet": "News Today",
+   "published": "2026-11-11",
+   "summary": "The Madurai Bench of the Madras High Court directed the DVAC to register an FIR into alleged multi-crore irregularities in the procurement of books for public libraries, and ordered the immediate freezing of bank accounts belonging to Agal Vilakku Publications and its proprietor. The court also directed disciplinary action against officials implicated in the process."
+  },
+  {
+   "headline": "Tamil Nadu's AI book scam is a massive failure of oversight",
+   "url": "https://theprint.in/opinion/beyond-binaries/tamil-nadu-ai-book-scam-coimbatore-library/3095340/",
+   "outlet": "ThePrint",
+   "published": "2026-11-11",
+   "summary": "ThePrint argues that Tamil Nadu's AI book scam represents a massive failure of oversight in the library procurement system.",
+   "headline_only": true
+  },
+  {
+   "headline": "Madras HC Orders FIR in AI-Generated Books Scam, Freezes Publisher's Accounts",
+   "url": "https://news.vaquill.com/item/6846c7ff-beb7-4255-babd-547e3464c554",
+   "outlet": "Vaquill News",
+   "published": "2026-11-11",
+   "summary": "Vaquill News reports the Madras High Court has ordered an FIR in the AI-generated books scam and frozen the publisher's accounts.",
+   "headline_only": true
+  },
+  {
+   "headline": "Madras High Court flags fake, AI-generated books in public libraries, orders FIR",
+   "url": "https://www.medianama.com/2026/11/223-madras-high-court-ai-generated-books-fir/",
+   "outlet": "MEDIANAMA",
+   "published": "2026-11-11",
+   "summary": "The Madras High Court has ruled that \"doubtful taste\" under the Tamil Nadu Public Libraries Rules covers AI-generated and plagiarised works, which public libraries cannot procure, and directed an FIR into alleged fraudulent purchases. The court said library users are entitled to presume that the information in library books is authentic, and flagged the re-publication of nationalised works under false titles and authors."
+  },
+  {
+   "headline": "Vellum removes AI connectivity due to backlash",
+   "url": "https://janefriedman.com/vellum-removes-ai-connectivity-due-to-backlash/",
+   "outlet": "Jane Friedman",
+   "published": "2026-11-11",
+   "summary": "Book-formatting tool Vellum has removed its AI connectivity feature following backlash from users.",
+   "headline_only": true
+  },
+  {
+   "headline": "SIBF 2026 speakers highlight AI's limits in creative industries",
+   "url": "https://sharjah24.ae/en/Articles/2026/11/11/SIBF-2026-speakers-highlight-AIs-limits-in-creative-industries",
+   "outlet": "Sharjah24.ae",
+   "published": "2026-11-11",
+   "summary": "At the Sharjah International Book Fair, panellists Peter Gould, Noura Nagi and Nasser Nasrallah argued AI is useful for repetitive and administrative tasks but should not drive the creative process itself, warning that over-reliance on it could diminish the originality of literary expression. The discussion drew a distinction between using AI to support creators and depending on it to produce their work."
+  },
+  {
+   "headline": "Tech giants push back against major changes to Indonesia's proposed AI copyright law",
+   "url": "https://www.thenews.com.pk/amp/1423263-tech-giants-push-back-against-major-changes-to-indonesias-proposed-ai-copyright-law",
+   "outlet": "The News International",
+   "published": "2026-11-11",
+   "summary": "Meta and TikTok joined Google in urging Indonesian lawmakers to reconsider a draft copyright bill that would make platforms pay publishers for news content and set rules for AI, potentially making Indonesia the first Southeast Asian country with an AI copyright law. TikTok argued disclosure requirements should be waived when AI only assists rather than generating the final output."
+  }
+ ]
+}

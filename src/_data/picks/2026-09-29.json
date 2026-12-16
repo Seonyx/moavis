@@ -1,0 +1,75 @@
+{
+ "date": "2026-09-29",
+ "picks": [
+  {
+   "headline": "My strange, horrifying month using an AI detector on everything I read",
+   "url": "https://www.businessinsider.com/ai-detector-writing-experiment-what-i-learned-2026-9",
+   "outlet": "Business Insider",
+   "published": "2026-09-28",
+   "summary": "Business Insider's Aki Ito spent a month running everything she read through Pangram, an AI detector claiming 99.7% accuracy, documenting how AI-written LinkedIn posts, PR emails and even a breakup text unsettled her sense of authenticity. Drawing on philosopher Lindsay Brainard, she argues discovering a text is machine-generated changes its meaning because we read partly to connect with another person. She cites Pew Research Center data that 35% of web pages created since ChatGPT's release show signs of AI authorship."
+  },
+  {
+   "headline": "News Outlets Ask Court to Ignore DOJ View in AI Copyright Suit",
+   "url": "https://news.bloomberglaw.com/artificial-intelligence/news-outlets-ask-court-to-ignore-doj-view-in-ai-copyright-suit",
+   "outlet": "Bloomberg Law",
+   "published": "2026-09-28",
+   "summary": "The New York Times and other publishers asked a federal judge to give \"no weight at all\" to the Justice Department's brief backing OpenAI's fair-use argument, saying the agency filed it before key evidence was unsealed and leaned on a national-security policy stance rather than copyright law. Publishers cited a Microsoft executive's testimony describing AI's use of copyrighted content as potentially \"the largest theft of labor in human history.\" The response was filed September 28 in the consolidated OpenAI copyright litigation."
+  },
+  {
+   "headline": "France's Goncourt prize drops a novel over claims AI wrote it",
+   "url": "https://thenextweb.com/news/goncourt-drops-orelien-novel-ai-claims",
+   "outlet": "TNW",
+   "published": "2026-09-28",
+   "summary": "TNW recaps the Académie Goncourt's decision to drop Thélyson Orélien's *C'était ça ou mourir* from its first selection, citing plagiarism and analyses suggesting AI wrote most of the book. It traces the claim to the anonymous X account \"Balance ton Claude,\" later revealed as run by Le Figaro columnist Samuel Fitoussi, and notes Orélien calls the allegation racially motivated while his publisher stands by him."
+  },
+  {
+   "headline": "Author Dropped from Literary Prize Over AI Allegations",
+   "url": "https://www.plagiarismtoday.com/2026/09/28/author-dropped-from-literary-prize-over-ai-allegations/",
+   "outlet": "Plagiarism Today",
+   "published": "2026-09-29",
+   "summary": "Plagiarism Today's Jonathan Bailey argues the Goncourt academy acted prematurely in removing Thélyson Orélien from its long list on the strength of a single Pangram screenshot, before he could refute the claim. He draws parallels to the July Jason Arday plagiarism affair, questioning why conservative columnist Samuel Fitoussi levelled the allegation through a pseudonymous account, and warns a career may never recover even if the claims prove false."
+  },
+  {
+   "headline": "AI-written?: Bestselling novel raises question about detectors",
+   "url": "https://www.dailysabah.com/business/tech/ai-written-bestselling-novel-raises-question-about-detectors",
+   "outlet": "Daily Sabah",
+   "published": "2026-09-28",
+   "summary": "Daily Sabah uses the Orélien affair to examine whether AI-writing detectors can be trusted, noting that the same novel read anywhere from \"very likely human\" to \"100% AI\" depending on the tool. The piece highlights expert and newsroom concerns about false positives and inconsistent outputs, and the risk of a single detector's verdict being treated as conclusive."
+  },
+  {
+   "headline": "Winston AI Releases Winston 5.0, Sets a New Standard for AI Detection Accuracy",
+   "url": "https://aithority.com/machine-learning/winston-ai-releases-winston-5-0-sets-a-new-standard-for-ai-detection-accuracy/",
+   "outlet": "AiThority",
+   "published": "2026-09-28",
+   "summary": "Winston AI announced Winston 5.0, claiming 99.87% overall accuracy on a 12,000-document evaluation and zero false positives across 25,996 student essays on the PERSUADE 2.0 benchmark. The company says the release targets educators, publishers and organizations needing reliable AI-content detection, with perfect scores on the University of Chicago Booth benchmark. It lands amid the Orélien controversy, which has put detector reliability under scrutiny."
+  },
+  {
+   "headline": "Authors Guild Calls on Publishers to Share Anthropic Wealth",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101364-authors-guild-calls-on-publishers-to-share-the-anthropic-wealth.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-09-28",
+   "summary": "The Authors Guild is urging publishers to voluntarily withdraw claims on long-out-of-print books in the $1.5 billion Anthropic settlement so authors receive 100% of the payout, after hearing from authors whose publishers still claimed 50% despite decades of silence. The Guild also wants publishers to pay authors whose works weren't registered for the settlement on time. Its newsletter notes authors now have 60 days, up from 30, to file claim paperwork."
+  },
+  {
+   "headline": "Court documents revealed OpenAI knew pirated books for AI training were illegal and threatened authors",
+   "url": "https://gigazine.net/gsc_news/en/20260928-openai-microsoft-know-book-piracy-illegal/",
+   "outlet": "Gigazine",
+   "published": "2026-09-28",
+   "summary": "Unsealed filings in the Authors Guild's suit against OpenAI and Microsoft show executives were internally aware that training on pirated books was illegal and would threaten authors' livelihoods. They include a 2020 remark by Jack Clark, later an Anthropic co-founder, that OpenAI's work would replace human writers, and details of \"Project Clear,\" OpenAI's 2022 effort to delete LibGen files. Authors Guild CEO Mary Rasenberger said the documents reveal \"an astonishing disregard for authors and their work.\""
+  },
+  {
+   "headline": "OpenAI Used Pirated Books for AI Training Despite Knowing Illegality, Court Filings Reveal",
+   "url": "https://finance.biggo.com/news/5623ceee-8112-443f-b4d7-8f565102ddd8",
+   "outlet": "BigGo Finance",
+   "published": "2026-09-28",
+   "summary": "BigGo Finance covers the same unsealed Authors Guild filings, reporting that OpenAI disclosed its use of the pirated Library Genesis library to Microsoft as early as 2019 and later ran \"Project Clear\" to erase traces of the data. It also cites Microsoft testimony describing the practice as potentially \"the largest theft of labor in human history.\" Both companies continue to assert fair use."
+  },
+  {
+   "headline": "How Pew Research Center is – and is not – using AI in our work",
+   "url": "https://www.pewresearch.org/decoded/2026/09/28/how-pew-research-center-is-and-is-not-using-ai-in-our-work-2/",
+   "outlet": "Pew Research Center",
+   "published": "2026-09-28",
+   "summary": "Pew Research Center published an updated transparency statement insisting that real people answer its surveys, choose research topics, and write and review reports. The center does use AI code assistants for its website and is experimenting with AI in early copy editing and derivative products like social posts, with humans reviewing all AI-assisted content. It commits to disclosing any meaningful AI use in report methodology sections."
+  }
+ ]
+}

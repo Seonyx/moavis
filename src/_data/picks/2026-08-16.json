@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-16",
+ "picks": [
+  {
+   "headline": "Anthropic's New AI Watermark Sparks Subscription Cancellations Among Professional Users",
+   "url": "https://azat.tv/en/anthropic-claude-watermark-subscription-cancellations/",
+   "outlet": "Azat TV",
+   "published": "2026-08-15",
+   "summary": "Anthropic has begun embedding invisible watermarks into all new Claude outputs to comply with the EU AI Act, and the move is triggering subscription cancellations among its professional user base. The marker survives copy-pasting and doesn't distinguish AI generation from human-authored text merely processed by Claude, which freelancers and consultants fear could read as a false claim of AI authorship and trigger contract penalties or IP disputes."
+  },
+  {
+   "headline": "Anthropic Details Claude Watermark's Gaps on Code and Rewrites",
+   "url": "https://aiweekly.co/alerts/anthropic-details-claude-watermarks-gaps-on-code-and-rewrites",
+   "outlet": "AI Weekly",
+   "published": "2026-08-16",
+   "summary": "Anthropic published a technical explainer of its SynthID-Text-based watermark, which nudges Claude toward certain word choices, and was unusually candid about its limits. The mark barely covers code (few interchangeable synonyms), disappears on a full rewrite, and weakens on short samples; the company admits it can only say Claude was \"likely involved,\" not distinguish \"Claude wrote this\" from \"Claude heavily edited this.\""
+  },
+  {
+   "headline": "MAN AND ROBOTS: Fitness Guru's Book Used AI Steroids?",
+   "url": "https://marsmag.substack.com/p/man-and-robots-fitness-gurus-book",
+   "outlet": "MARS Magazine",
+   "published": "2026-08-15",
+   "summary": "A bodybuilder YouTuber has leveled a detailed AI accusation against Mike Israetel's Hachette book *The Aesthetic Revolution*, arguing the evidence is stronger than what sank *Shy Girl* earlier this year. Israetel had preemptively disclosed his AI use in May, and the column uses the case — plus Anthropic's watermark — to argue that disclosure, not prohibition, is the realistic path forward."
+  },
+  {
+   "headline": "Roger Waters Was Right About Technology",
+   "url": "https://blogs.timesofisrael.com/roger-waters-was-right-about-technology/",
+   "outlet": "Times of Israel Blogs",
+   "published": "2026-08-15",
+   "summary": "Psychologist Joseph Rhinewine argues the moral panic over AI-assisted writing is superstition, comparing language models to Pink Floyd's synthesizers: technology increases power for artists and hacks alike but doesn't settle who you are. The essay — itself developed with AI — insists authorship remains a matter of conception, selection, revision, and responsibility, and that the work should be judged on its merits, not its toolchain."
+  }
+ ]
+}

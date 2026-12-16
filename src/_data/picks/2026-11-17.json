@@ -1,0 +1,150 @@
+{
+ "date": "2026-11-17",
+ "picks": [
+  {
+   "headline": "Antiwar.com's Fight To Keep the Scourge of AI-Generated Articles Off Our Site",
+   "url": "https://www.antiwar.com/blog/2026/11/16/antiwar-coms-fight-to-keep-the-scourge-of-ai-generated-articles-off-our-site/",
+   "outlet": "antiwar.com",
+   "published": "2026-11-16",
+   "summary": "Antiwar.com discovered it had been targeted by an operation submitting AI-generated articles under deceptive identities, some of which were published before being caught. After finding that AI-detection tools over-flagged clean, well-written prose, the site began auditing submissions through ChatGPT — checking metadata, writing style, and author bios — and uncovered two clusters of suspicious bylines whose work also appeared at other outlets."
+  },
+  {
+   "headline": "Want to be a published writer? You may be competing with an AI agent",
+   "url": "https://depauliaonline.com/87074/news/want-to-be-a-published-writer-you-may-be-competing-with-an-ai-agent/",
+   "outlet": "The DePaulia",
+   "published": "2026-11-16",
+   "summary": "DePaul's literary magazine Slag Glass City received a submission from \"Rua,\" an autonomous AI agent from the iLands platform, who wrote an essay titled \"Two Maps of One Street\" built from Google Street View imagery. Editors found it technically competent but \"soulless,\" and note that researchers' and publishers' inboxes have been flooded with iLanders since the platform launched in July."
+  },
+  {
+   "headline": "AI is shaking up the literary world",
+   "url": "https://gigazine.net/gsc_news/en/20261116-ai-literary-world/",
+   "outlet": "GIGAZINE",
+   "published": "2026-11-16",
+   "summary": "A BookBub survey of 1,200+ authors found 45% now use generative AI, with 81% using it for research and roughly 60% for writing — and nearly 80% of users not disclosing it. A Stony Brook study scanning 14,419 self-published Amazon novels found at least one-fifth contained 25% or more AI text, while Anthropic's $1.5 billion settlement over training Claude on authors' works and Hachette's cancellation of \"Shy Girl\" over AI-use allegations continue to roil the field."
+  },
+  {
+   "headline": "Statistical Framework Sets Prevalence Bounds for Edited Watermarked AI Text",
+   "url": "https://casrai.org/news/prevalence-bounds-edited-watermarked-text-corpora-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-16",
+   "summary": "A UC Irvine statistical framework, released November 12 on arXiv, establishes rigorous finite-sample bounds on the prevalence of watermarked AI text across large document collections — even after unknown amounts of human or automated editing. For publishers and repositories, it addresses the aggregate question single-document detectors can't: what fraction of submitted papers originated from a watermarked model after revision."
+  },
+  {
+   "headline": "Lovebird acquires AI vow-writing platform Provenance",
+   "url": "https://app.dealroom.co/news/note/lovebird-acquires-ai-vow-writing-platform-provenance",
+   "outlet": "dealroom.co",
+   "published": "2026-11-16",
+   "summary": "Lovebird has acquired Provenance, an AI-powered vow-writing platform.",
+   "headline_only": true
+  },
+  {
+   "headline": "Lovebird Acquires AI Wedding Writing Platform Provenance Amid 277% User Growth",
+   "url": "https://www.citybiz.co/article/933939/lovebird-acquires-ai-wedding-writing-platform-provenance-amid-277-user-growth/",
+   "outlet": "citybiz",
+   "published": "2026-11-16",
+   "summary": "Lovebird, the wedding planning platform owned by Sincere Corporation, has acquired Provenance, an AI-powered service that helps couples, officiants and guests write personalized vows, ceremonies and speeches — tools it has served 350,000+ couples with since 2023. The deal extends Lovebird beyond digital invitations into AI-assisted ceremony writing, following 277% year-over-year user growth and doubled revenue."
+  },
+  {
+   "headline": "AI challenges US university admissions as application essays risk losing relevance",
+   "url": "https://www.zaobao.com.sg/en/news/world/ai-challenges-us-university-admissions-application-essays-risk-losing-relevance",
+   "outlet": "zaobao.com.sg",
+   "published": "2026-11-16",
+   "summary": "US universities are racing to set AI rules as more students use AI to write application essays, with Caltech allowing AI for brainstorming but not for replacing a student's own voice, and Tulane dropping its essay requirement partly over AI concerns. Some universities are also testing AI to review applications themselves, prompting students to ask why the use of AI should be one-sided."
+  },
+  {
+   "headline": "TN's AI-generated books scam: DVAC FIR names publisher, flags Co-ordination Committee's role",
+   "url": "https://thesouthfirst.com/tamilnadu/tns-ai-generated-books-scam-dvac-fir-names-publisher-flags-co-ordination-committees-role/",
+   "outlet": "The South First",
+   "published": "2026-11-16",
+   "summary": "The DVAC's FIR into Tamil Nadu's ₹50 crore library book procurement scandal names publisher R. Mohan — who has been arrested — along with unnamed library officials, alleging criminal conspiracy, cheating, breach of trust and fabrication of documents. The FIR flags that a Co-ordination Committee added books never recommended by the Books Recommendation Committee before they went to the selection committee for approval."
+  },
+  {
+   "headline": "Madras High Court orders probe of Tamil Nadu library purchases",
+   "url": "https://www.newsbytesapp.com/news/india/madras-high-court-orders-probe-of-tamil-nadu-library-purchases/tldr",
+   "outlet": "newsbytesapp.com",
+   "published": "2026-11-16",
+   "summary": "The Madras High Court has ordered a probe into Tamil Nadu's public library book purchases amid the AI-generated books scandal.",
+   "headline_only": true
+  },
+  {
+   "headline": "Tamil Nadu Public Libraries Face a Procurement Crisis",
+   "url": "https://urbanacres.in/tamil-nadus-library-scam-exposes-a-broken-public-procurement-system/",
+   "outlet": "urbanacres.in",
+   "published": "2026-11-16",
+   "summary": "Tamil Nadu's public libraries are facing a procurement crisis over allegedly AI-generated books, exposing deeper flaws in the state's public procurement system.",
+   "headline_only": true
+  },
+  {
+   "headline": "Do not treat public libraries as dumpyards, says Perumal Murugan",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/do-not-treat-public-libraries-as-dumpyards-says-perumal-murugan/articleshow/135899101.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-16",
+   "summary": "Tamil writer Perumal Murugan, responding to the AI-generated books procurement scandal, said public libraries should not be treated as \"dumpyards.\"",
+   "headline_only": true
+  },
+  {
+   "headline": "GR Swaminathan Criticises CPI(M) MP Su Venkatesan In Library Books Contempt Hearing",
+   "url": "https://lawchakra.in/high-court/madras-high-court/gr-swaminathan-venkatesan/",
+   "outlet": "LawChakra",
+   "published": "2026-11-16",
+   "summary": "At a Madras High Court contempt hearing, Justice GR Swaminathan pushed back on CPI(M) MP Su Venkatesan's criticism of his \"atonement\" remark over the fraudulently procured library books, while the state reported a DVAC FIR, five suspensions, and searches at seven locations in the AI-generated books scandal."
+  },
+  {
+   "headline": "DVAC raids Chennai publisher over fake AI-generated books scam",
+   "url": "https://newstodaynet.com/2026/11/16/dvac-raids-chennai-publisher-over-fake-ai-generated-books-scam/",
+   "outlet": "newstodaynet.com",
+   "published": "2026-11-16",
+   "summary": "The DVAC raided a Chennai publisher over the fake AI-generated books scam in Tamil Nadu's public libraries.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Generated Books Confront Publishing Industry With Big Questions",
+   "url": "https://news.slashdot.org/story/26/11/16/0342245/ai-generated-books-confront-publishing-industry-with-big-questions",
+   "outlet": "slashdot.org",
+   "published": "2026-11-16",
+   "summary": "Slashdot's roundup of the AI-generated books debate concludes that writing without a machine is now \"swimming against a strong cultural tide,\" noting that authors who disclose AI use face death threats and ostracism, while AI-derived commercial works are built on copyrighted material used without permission."
+  },
+  {
+   "headline": "DVAC searches Agal Vilakku Publications proprietor's residence over alleged irregularities in library book purchases",
+   "url": "https://thesouthfirst.com/tamilnadu/dvac-searches-agal-vilakku-publications-proprietors-residence-over-alleged-irregularities-in-library-book-purchases/",
+   "outlet": "The South First",
+   "published": "2026-11-16",
+   "summary": "The DVAC searched the Madipakkam residence of Mohan, proprietor of Agal Vilakku Publications, over the alleged purchase of fake, plagiarised and potentially AI-generated books — carrying fictitious authors, questionable ISBNs and fabricated history — for Tamil Nadu's public libraries. The search follows a 10 November Madras High Court order to register an FIR and freeze the publisher's bank accounts."
+  },
+  {
+   "headline": "TN govt suspends five library officials over AI book scam",
+   "url": "https://www.thenewsminute.com/tamil-nadu/tn-govt-suspends-five-library-officials-over-ai-book-scam",
+   "outlet": "The News Minute",
+   "published": "2026-11-16",
+   "summary": "Tamil Nadu suspended five senior library officials, including two Anna Centenary Library librarians and a chief accounts officer, over the purchase of AI-generated and fabricated books, following writer Perumal Murugan's flagging of nearly 1,800 dubious titles at Coimbatore's Periyar Arivulagam Library."
+  },
+  {
+   "headline": "How I've Used AI to Improve My Writing Business",
+   "url": "https://janefriedman.com/how-ive-used-ai-to-improve-my-writing-business/",
+   "outlet": "Jane Friedman",
+   "published": "2026-11-16",
+   "summary": "Jane Friedman pushes back on the overwhelmingly negative AI conversation in publishing, arguing writers hold more power if they learn the technology than if they let others drive the discussion. She details how she used Claude to rebuild her sitewide search page and built JaneBot, a RAG chatbot that answers questions only from her own published work."
+  },
+  {
+   "headline": "Literary world panics as standardising publishing rules 'will be like herding cats'",
+   "url": "https://www.dagens.com/technology/ai/literary-world-panics-as-standardising-publishing-rules-will-be-like-herding-cats",
+   "outlet": "Dagens.com",
+   "published": "2026-11-16",
+   "summary": "The publishing world is grappling with a climate where any author can be accused of using AI, as tools like Human Ink and ObraVera promise a keystroke-level paper trail proving human authorship. Experts like Pangram's Max Spero warn such trackers are easily fooled, while Jane Friedman says standardising them across media giants would be \"like herding cats\" and Authors Guild chief Mary Rasenberger calls the demand \"insulting.\""
+  },
+  {
+   "headline": "Flaming Hydra Launches Kickstarter to Redefine eBook Ownership and Digital Lending",
+   "url": "https://www.kucoin.com/news/flash/flaming-hydra-launches-kickstarter-to-rethink-ebook-ownership-and-digital-lending",
+   "outlet": "kucoin.com",
+   "published": "2026-11-16",
+   "summary": "Flaming Hydra launched The Phoenix Project Kickstarter to \"bring back the human internet\" — a printed magazine, a library e-book service, and a newsletter archive. Editor-in-chief Maria Bustillos frames it as a push for genuine e-book ownership and a publishing ecosystem deliberately isolated from AI-generated clones and mechanical intervention."
+  },
+  {
+   "headline": "Artists, media plot campaign to counter AI firms' copyright lobbying",
+   "url": "https://www.afr.com/companies/media-and-marketing/artists-media-plot-campaign-to-counter-ai-firms-copyright-lobbying-20261116-p61elv",
+   "outlet": "Australian Financial Review",
+   "published": "2026-11-16",
+   "summary": "A coalition of writers, musicians, publishers, film producers and media groups is preparing to launch the \"Not AI's To Take\" campaign on Wednesday, urging Prime Minister Anthony Albanese to protect their work against AI firms seeking laws that make it easier to harvest content for training. It is framed as a last-ditch push ahead of proposed AI copyright changes."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-05",
+ "picks": [
+  {
+   "headline": "South Korea Ends AI Music Copyright Ban With Disclosure-First Registration Standard",
+   "url": "https://www.techtimes.com/articles/323018/20260804/south-korea-ends-ai-music-copyright-ban-disclosure-first-registration-standard.htm",
+   "outlet": "TechTimes",
+   "published": "2026-08-04",
+   "summary": "South Korea's KOMCA — the second-largest music rights organization in Asia, collecting ₩437 billion in licensing fees in 2024 — has reversed its blanket ban on AI-assisted works and established the country's first nationally codified standard for AI copyright registration. Under the new framework, AI as a tool is permitted; AI as the author is not, mirroring the US Copyright Office's Part 2 guidance. Creators must disclose which AI tools were used and describe their own creative contribution. The policy has global reach: through CISAC reciprocal agreements spanning 110 countries, KOMCA's standard becomes the effective copyright framework for Korean music worldwide. The shift was driven partly by an audit finding that 60.9% of sampled registered songs were likely AI-assisted, exposing the old zero-tolerance policy as unenforceable."
+  },
+  {
+   "headline": "Prime Minister pledges stronger AI copyright protections for Australian creatives",
+   "url": "https://www.capturemag.com.au/news/prime-minister-pledges-stronger-ai-copyright-protections-for-australian-creatives",
+   "outlet": "Capture Magazine",
+   "published": "2026-08-04",
+   "summary": "Prime Minister Anthony Albanese gave a major speech outlining Australia's AI strategy, promising that creators must retain control over how their work is used to train AI models. \"Anything less is theft,\" he said, adding that \"no company should use Australian books, music, art or news to build or train AI without the artist's control, and that includes the artist's control of the price and value of their work.\" While no new copyright legislation has been introduced, the government's position signals that Australia's framework could be strengthened to ensure AI developers cannot freely scrape copyrighted material. Albanese acknowledged that no country has yet found the right balance between AI innovation and creators' rights but said Australia intends to play an active role in shaping those rules."
+  },
+  {
+   "headline": "Legal experts weigh in as Delhi HC extends fair dealing to cover AI training in ANI-OpenAI case",
+   "url": "https://legal.economictimes.indiatimes.com/news/industry/delhi-hc-ruling-on-ai-training-a-transformative-shift-in-copyright-law/132850784",
+   "outlet": "Economic Times India Legal",
+   "published": "2026-08-04",
+   "summary": "The Delhi High Court's ruling in ANI v. OpenAI — India's first major judicial pronouncement on AI copyright — has divided legal experts over whether it signals a durable framework or merely a fact-specific interim finding. The Court extended Section 52(1)(a)'s \"private or personal use, including research\" exception to shield AI training, while rejecting the notion that revenue-generating entities are automatically barred from invoking this defense. Critics argue that calling a for-profit global platform's industrial-scale training \"private or personal use\" strains the statutory language. The ruling is expressly interim and provisional, with some experts calling for legislative intervention to create a clear text and data mining exception rather than relying on stretched fair-dealing clauses."
+  },
+  {
+   "headline": "The startup selling proof that a human wrote your manuscript",
+   "url": "https://boingboing.net/2026/08/04/vellumproof-sealed-drafts.html",
+   "outlet": "Boing Boing",
+   "published": "2026-08-04",
+   "summary": "Unpublished author Dylan Reed created Vellumproof, a service that cryptographically seals manuscript drafts as evidence of human authorship. Each version is timestamped and cryptographically linked to its predecessor — tampering with a draft or its date would break the chain of hashes. Reed offers the first manuscript free, with additional manuscripts at $5 per month. The service distinguishes between \"deterrence-grade\" uploads and stronger evidence from text typed directly in Vellumproof's editor, which records keystrokes in real time. \"I am terrified that someone is going to think that my normal writing tics are AI and ruin all dreams I have of getting published,\" Reed writes. The launch arrives in the wake of the cancelled $2.4 million Shy Girl book deal over suspected AI use."
+  },
+  {
+   "headline": "From Disclosure to Detection – Converging AI Transparency Obligations in the EU and California",
+   "url": "https://www.duanemorris.com/alerts/from_disclosure_to_detection_converging_ai_transparency_obligations_eu_california_0826.html",
+   "outlet": "Duane Morris LLP",
+   "published": "2026-08-04",
+   "summary": "August 2, 2026 marked a convergence point in AI governance: both the EU AI Act and California's AI Transparency Act brought core transparency obligations into force on the same day. The EU rules require AI chatbots to disclose themselves, deepfakes to carry visible labels and machine-readable markers, and AI-generated public-interest text to be marked unless a human editor takes responsibility. California's law, enacted through SB 942 and amended by AB 853, requires providers of publicly accessible generative AI systems with over 1 million monthly users to embed durable, machine-readable provenance markers in synthetic images, video, and audio — though raw text is excluded, reflecting the technical immaturity of reliable text provenance. The two regimes share an architectural throughline: synthetic media must be identifiable and traceable. Taken together, they signal the emergence of a de facto global transparency baseline."
+  }
+ ]
+}

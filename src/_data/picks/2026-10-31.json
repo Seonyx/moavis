@@ -1,0 +1,120 @@
+{
+ "date": "2026-10-31",
+ "picks": [
+  {
+   "headline": "Buterin Says AI Makes Surface-Level Judgments About Writing",
+   "url": "https://www.tokenpost.com/news/technology/43693",
+   "outlet": "TokenPost",
+   "published": "2026-10-30",
+   "summary": "Vitalik Buterin said AI is \"extremely knowledgeable\" at detecting references but \"not very wise,\" offering only surface-level judgments about what a piece of writing argues. The remark follows a July exercise in which an AI-assisted analysis pegged Buterin at roughly 20% confidence as the author of an anonymized EIP rewrite, which he confirmed."
+  },
+  {
+   "headline": "Wikimedia Foundation Tries to Save Itself From Oblivion by Brokering AI Copyright Deal",
+   "url": "https://gizmodo.com/wikimedia-foundation-tries-to-save-itself-from-oblivion-by-brokering-ai-copyright-deal-2000833099",
+   "outlet": "Gizmodo",
+   "published": "2026-10-30",
+   "summary": "The Wikimedia Foundation filed an amicus brief in the New York Times' lawsuit against OpenAI and Microsoft, arguing that both sides' fair-use positions are \"overbroad.\" It proposes a middle path: AI developers may train on freely available online content, but a chatbot's reproduction of expressive sources in its responses should not count as fair use."
+  },
+  {
+   "headline": "Experts warn AI copyright changes could breach Australian constitution and spark huge compensation rights case",
+   "url": "https://www.theguardian.com/law/2026/oct/31/experts-warn-ai-copyright-changes-could-breach-australian-constitution-and-spark-huge-compensation-rights-case",
+   "outlet": "the Guardian",
+   "published": "2026-10-30",
+   "summary": "Australian senators and the recording industry warn that weakening copyright law to let AI firms scrape music, books and journalism could breach section 51 of the constitution on acquiring property \"on just terms.\" Constitutional expert Anne Twomey agreed there is \"potentially\" a concern, opening the door to compensation claims from rights holders worldwide."
+  },
+  {
+   "headline": "Gruffalo illustrator considers legal action against AI firms",
+   "url": "https://www.resultsense.com/news/2026-10-30-gruffalo-illustrator-scheffler-ai-legal-action/",
+   "outlet": "Resultsense",
+   "published": "2026-10-30",
+   "summary": "Axel Scheffler, illustrator of The Gruffalo, says he is \"seriously considering\" legal action against AI firms he accuses of copying his work, and has been in touch with a lawyer in Germany. He says he wants the copying to stop rather than compensation, describing AI images of his characters as \"a clear theft of copyright.\""
+  },
+  {
+   "headline": "AI on the bookshelf",
+   "url": "https://wng.org/roundups/ai-on-the-bookshelf-1793393688",
+   "outlet": "WORLD",
+   "published": "2026-10-30",
+   "summary": "Book publishers are being inundated with AI writing, and Jane Friedman says there is \"a high level of concern and I think maybe anxiety among editors\" because they are not sure how to detect it. Studies flag substantial AI text in more than 25% of self-published genre fiction and 63% of paperback religious books on Amazon, while a Cambridge University Press study found readers were \"significantly worse than chance\" at telling human from ChatGPT prose."
+  },
+  {
+   "headline": "Why the AI Detection Scandals Will End—Probably Quite Soon",
+   "url": "https://janefriedman.com/why-the-ai-detection-scandals-will-end-probably-quite-soon/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-30",
+   "summary": "Jane Friedman argues the current wave of AI-detection scandals has a short shelf life, since most works now caught up in allegations were written and published before the industry understood how many authors use AI without disclosure. Going forward, she expects agents and publishers to routinely scrutinize and score submissions with tools like Pangram, for everyone's protection."
+  },
+  {
+   "headline": "How AI Detectors Like Pangram Are Changing Human Writing",
+   "url": "https://www.bloomberg.com/news/features/2026-10-30/how-ai-detectors-like-pangram-are-changing-human-writing",
+   "outlet": "Bloomberg",
+   "published": "2026-10-30",
+   "summary": "Bloomberg examines how AI detectors such as Pangram are changing the way authors write as publishers increasingly screen submissions for machine-generated text.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Generated Images in Journals: Disclosure Rules",
+   "url": "https://casrai.org/guides/disclosure-standards-ai-generated-images-academic-publications",
+   "outlet": "CASRAI",
+   "published": "2026-10-30",
+   "summary": "CASRAI's guide lays out publisher-by-publisher rules for AI-generated and AI-altered images in academic manuscripts. Images that present research results are typically restricted or barred from generative AI, while illustrations are allowed under conditions, and any permitted use must be disclosed with the tool and purpose named in the caption, an AI declaration, or the methods."
+  },
+  {
+   "headline": "Is Gen AI an editor or a revision tool? A case study of EFL students in AI-assisted revision",
+   "url": "https://www.researchgate.net/publication/417152041_Is_Gen_AI_an_editor_or_a_revision_tool_A_case_study_of_EFL_students_in_AI-assisted_revision",
+   "outlet": "ResearchGate",
+   "published": "2026-10-30",
+   "summary": "A case study of English-as-a-foreign-language students examines whether generative AI functions as an editor or a revision tool during AI-assisted revision.",
+   "headline_only": true
+  },
+  {
+   "headline": "ai generated books are flooding the market",
+   "url": "https://www.youtube.com/watch?v=kFqGx78FiDA",
+   "outlet": "YouTube",
+   "published": "2026-10-30",
+   "summary": "A short video argues that AI-generated books are flooding the market.",
+   "headline_only": true
+  },
+  {
+   "headline": "Fair use benefits everyone",
+   "url": "https://openai.com/index/fair-use-benefits-everyone/",
+   "outlet": "OpenAI",
+   "published": "2026-10-30",
+   "summary": "OpenAI argues fair use \"benefits everyone,\" assembling amicus briefs in the New York Times case that call AI training transformative and non-substitutive. Excerpts from the Authors Alliance and library groups contend that restricting fair-use training would harm researchers, students, and people with disabilities."
+  },
+  {
+   "headline": "Should we label books as written by humans? Exploring the human-authored campaign",
+   "url": "https://theboar.org/2026/10/should-we-label-books-as-written-by-humans-exploring-the-human-authored-campaign/",
+   "outlet": "theboar.org",
+   "published": "2026-10-30",
+   "summary": "The Society of Authors' \"human authored\" campaign gives authors and publishers a logo to signal books written without AI-generated text. The piece notes the scheme still permits AI for planning, ideas and research, and questions whether that undercuts its stated aim of protecting human creativity."
+  },
+  {
+   "headline": "Speakeasy | Creative Commons in machine age",
+   "url": "https://www.newindianexpress.com/opinion/2026/Oct/30/speakeasy-creative-commons-in-machine-age",
+   "outlet": "The New Indian Express",
+   "published": "2026-10-30",
+   "summary": "France's new Prix Pascal will consider AI-generated manuscripts of 10,000 to 50,000 words submitted with a seed prompt and details of the models and prompts used, with a winner announced in early December. The piece argues an AI-inclusive prize is a rational response to a year of AI-assisted-text scandals, and notes that telltale signs like em-dashes are unreliable for detection."
+  },
+  {
+   "headline": "Wikimedia Takes on the AI Copyright Debate: What It Wants From OpenAI",
+   "url": "https://www.analyticsinsight.net/news/wikimedia-takes-on-the-ai-copyright-debate-what-it-wants-from-openai",
+   "outlet": "Analytics Insight",
+   "published": "2026-10-31",
+   "summary": "Wikimedia Foundation filed an amicus brief in the New York Times' copyright suit against OpenAI and Microsoft, urging the court to distinguish between training LLMs and retrieval-augmented generation. It argues training should generally qualify as fair use, while chatbots that reproduce article content through RAG should respect licensing and attribution conditions."
+  },
+  {
+   "headline": "Writing in the Age of Generative AI",
+   "url": "https://www.epw.in/journal/2026/44/perspectives/writing-age-generative-ai.html",
+   "outlet": "Economic and Political Weekly",
+   "published": "2026-10-31",
+   "summary": "An EPW essay examines what learners lose when cognitive and expressive writing work is handed to generative AI, focusing on cognitive debt, human authorship and judgment, and the homogenisation of voices. It argues education should keep AI as a scaffold rather than let it become a permanent substitute for thinking and voice."
+  },
+  {
+   "headline": "The Margin's flash fiction competition supports writers and denounces AI",
+   "url": "https://theappalachianonline.com/the-margins-flash-fiction-competition-supports-writers-and-denounces-ai/",
+   "outlet": "The Appalachian",
+   "published": "2026-10-31",
+   "summary": "Appalachian State's creative writing club The Margin held its first Flash Fiction Competition Fundraiser with a hard rule that entries use absolutely no artificial intelligence. The event reflects wider anxiety in creative fields, with a Society of Authors survey cited finding 65% of fiction writers believe AI will hurt their future income."
+  }
+ ]
+}

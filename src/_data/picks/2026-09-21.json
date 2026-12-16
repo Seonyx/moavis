@@ -1,0 +1,33 @@
+{
+ "date": "2026-09-21",
+ "picks": [
+  {
+   "headline": "I Asked Claude Opus 5 to Beat Pangram's AI Detector. It Failed with A Perfect Score",
+   "url": "https://hackernoon.com/i-asked-claude-opus-5-to-beat-pangrams-ai-detector-it-failed-with-a-perfect-score",
+   "outlet": "HackerNoon",
+   "published": "2026-09-21",
+   "summary": "BJ Beyond documents a public experiment in which Claude Opus 5, at its maximum reasoning setting, was asked to write an essay about Substack's new AI-detection tool and try to evade Pangram's detector, with full disclosure of prompts and refusals. Pangram scored the unmodified output 100% AI-generated, and the piece argues a detector score measures textual signals, not whether readers were deceived — drawing a line between \"AI authorship\" and \"Claudefishing\" as a disclosure failure rather than a production fact."
+  },
+  {
+   "headline": "Maximizing Your Content Strategy for Google AI Mode: Tips and Best Practices",
+   "url": "https://techbullion.com/maximizing-your-content-strategy-for-google-ai-mode-tips-and-best-practices/",
+   "outlet": "TechBullion",
+   "published": "2026-09-20",
+   "summary": "An SEO guide argues that visibility in Google AI Mode comes down to executing the basics well: answer-first pages, clear structure, original insight, and strong internal linking that makes content easy for AI systems to cite. It notes AI Overviews now appear in roughly a fifth to a quarter of U.S. search queries and cut click-through rates, urging teams to track citations and assisted conversions rather than traffic alone, while using AI for drafts and editing them hard."
+  },
+  {
+   "headline": "Train AI to write in your voice with UmanWrite for $63.20",
+   "url": "https://mashable.com/tech/sept-19-umanwrite-ai-humanizing-content-creator-unlimited-plan-lifetime",
+   "outlet": "Mashable",
+   "published": "2026-09-19",
+   "summary": "UmanWrite is a writing platform that lets users create unlimited \"Voice Profiles\" from their own writing samples so AI drafts match their tone, vocabulary, and style, alongside an AI Humanizer, an AI detector, and a grammar checker. A lifetime Unlimited Plan is on sale for $63.20 (regularly $1,799) through Sept. 20."
+  },
+  {
+   "headline": "AI works face new copyright rules",
+   "url": "https://www.sunstar.com.ph/amp/story/cebu/ai-works-face-new-copyright-rules",
+   "outlet": "SunStar",
+   "published": "2026-09-20",
+   "summary": "The Intellectual Property Office of the Philippines has proposed draft guidelines on the registrability of AI-generated works, allowing copyright protection for AI-assisted work where there is sufficient original human creative input while excluding purely AI-generated output. The draft sorts AI-related works into four categories — AI-assisted, AI-enhanced, hybrid, and purely AI-generated — and specifies that supplying a mere prompt does not by itself establish copyright ownership."
+  }
+ ]
+}

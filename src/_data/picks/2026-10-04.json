@@ -1,0 +1,27 @@
+{
+ "date": "2026-10-04",
+ "picks": [
+  {
+   "headline": "Pope Leo XIV warns AI cannot replace human creativity",
+   "url": "https://san.com/cc/pope-leo-xiv-warns-ai-cannot-replace-human-creativity/",
+   "outlet": "Straight Arrow",
+   "published": "2026-10-03",
+   "summary": "Pope Leo XIV has sharpened his warning that AI cannot stand in for human creativity, conscience, or experience. Speaking Friday to artists at a Vatican-sponsored meeting, he argued there is an \"ontological difference\" between human art and machine output built on statistical calculation over millions of existing works. The remarks echo his May encyclical *Magnifica Humanitas* and follow reports that Anthropic co-founder Chris Olah pressed the Vatican to take seriously the possibility that machines could be conscious."
+  },
+  {
+   "headline": "The rise of parasite authors: How AI is impersonating authors' work",
+   "url": "https://www.youtube.com/watch?v=Xd28zU9dTww",
+   "outlet": "YouTube",
+   "published": "2026-10-03",
+   "summary": "A video report on how AI is being used to impersonate authors and profit from their work.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Pope Has Thoughts on AI Art—And They're Not Flattering",
+   "url": "https://decrypt.co/379983/pope-leo-human-art-ai-creation?amp=1",
+   "outlet": "Decrypt",
+   "published": "2026-10-03",
+   "summary": "Pope Leo XIV said Friday there is an \"ontological difference\" between human art and machine-generated images, writing on X that algorithms \"lack the spark of humanity.\" The post continues the warnings he formalized in his May encyclical *Magnifica Humanitas*."
+  }
+ ]
+}

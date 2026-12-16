@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-08",
+ "picks": [
+  {
+   "headline": "Online shadow libraries – and why they're being implicated in AI copyright lawsuits",
+   "url": "https://ca.news.yahoo.com/online-shadow-libraries-why-being-232629400.html",
+   "outlet": "The Conversation / Yahoo News Canada",
+   "published": "2026-08-07",
+   "summary": "The Conversation Weekly podcast examines the rise of shadow libraries like Anna's Archive, which recently faced a $322M default judgment from Spotify and $19.5M from major publishers for mass copyright infringement. Professor Balázs Bodó traces the decades-long history of these unofficial digital archives and explores how they've become central to ongoing AI copyright lawsuits, with AI companies accused of using pirated book collections to train large language models."
+  },
+  {
+   "headline": "AI Books Flood Market, Defense Booms",
+   "url": "https://www.startuphub.ai/ai-news/investors-news/2026/ai-books-flood-market-defense-booms",
+   "outlet": "StartupHub.ai",
+   "published": "2026-08-07",
+   "summary": "A new study from researchers at Stony Brook, Columbia, Michigan, and MIT reveals that AI-generated or AI-assisted books now capture roughly 40% of observed sales in self-published categories, with the volume of new self-published titles exploding nearly 40-fold since 2023 while revenues grew only 9-fold. Dubbed \"bookslop\" by a16z's Moses Sternstein, the trend is most pronounced in Sci-Fi/Adventure/Dystopian, where AI-text books hold a 40% share of the Top 25 — squeezing per-title earnings for human authors even as the overall market expands."
+  },
+  {
+   "headline": "Understanding the usefulness–risk paradox in AI writing tool adoption",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0355494",
+   "outlet": "PLOS ONE",
+   "published": "2026-08-07",
+   "summary": "A new study of 518 Chinese university students, published in PLOS ONE, applies an extended Technology Acceptance Model to AI writing tool adoption in second-language contexts and finds that students who perceive AI tools as more useful also report stronger awareness of their risks — usefulness and risk perception coexist rather than cancelling each other out. Behavioral engagement with AI writing tools was positively associated with both perceived positive and negative writing outcomes, though the positive association was substantially stronger, suggesting that the tools are neither purely beneficial nor purely harmful in educational settings."
+  },
+  {
+   "headline": "As AI writes more of our messages, are we losing our workplace personalities?",
+   "url": "https://www.digitaljournal.com/article/as-ai-writes-more-of-our-messages-are-we-losing-our-workplace-personalities/",
+   "outlet": "Digital Journal",
+   "published": "2026-08-07",
+   "summary": "An Omni Calculator survey of office workers reveals that 57% have noticed a colleague's personality fade from messages after adopting AI writing tools, and 51% would rather receive a slightly messy human-written message than a polished AI-generated one — a preference that rises to 61% among Gen Z workers. Nearly a third of respondents said AI use signals the sender didn't care enough to write personally, raising questions about whether workplace communication gains in efficiency are coming at the cost of authenticity and trust."
+  },
+  {
+   "headline": "Why are rare book dealers getting mystery orders? AI firms are destroying them for training",
+   "url": "https://www.upday.com/uk/why-are-rare-book-dealers-getting-mystery-orders-ai-firms-are-destroying-them-for/qjztcbt",
+   "outlet": "upday UK",
+   "published": "2026-08-07",
+   "summary": "Court documents from a US copyright lawsuit reveal that Anthropic ran a secret internal program called \"Project Panama\" to purchase millions of second-hand books, slice off their spines, scan every page, and recycle the remains — with one executive writing \"we don't want it to be known that we are pursuing this project.\" Antiquarian booksellers across Europe report receiving anonymous bulk orders for hundreds of thousands of obscure titles, with an estimated 700,000 volumes acquired in Germany alone, while a US judge has ruled the destructive scanning qualifies as \"transformative use\" under copyright law."
+  }
+ ]
+}

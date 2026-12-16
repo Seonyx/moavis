@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-12",
+ "picks": [
+  {
+   "headline": "DetectGPT: Method, Accuracy and Research Limits - CASRAI",
+   "url": "https://casrai.org/guides/detectgpt",
+   "outlet": "CASRAI",
+   "published": "2026-12-11",
+   "summary": "CASRAI has published a plain-language guide to DetectGPT, the ICML 2023 research method that flags machine-generated text by comparing a passage's model log probability against the probabilities of small rewrites. It stresses that a high score is evidence of a statistical pattern, not proof of authorship, and that the academic method should be kept distinct from similarly named commercial checkers."
+  },
+  {
+   "headline": "U.S. stopgap funding bill would give Trump power to appoint Copyright Office chief | MLQ.ai",
+   "url": "https://mlq.ai/news/us-stopgap-funding-bill-would-give-trump-power-to-appoint-copyright-office-chief/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-11",
+   "summary": "A provision tucked into the U.S. stopgap funding bill would let President Trump directly appoint the head of the Copyright Office, clearing the way to replace Register of Copyrights Shira Perlmutter. Perlmutter's office published a report concluding that training generative AI on books and articles may not always qualify as fair use, and the administration has since sided with AI developers in copyright disputes. Installing a White House-appointed director could informally shape how courts rule on fair-use suits between creators and AI firms."
+  },
+  {
+   "headline": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+   "url": "https://www.aol.com/articles/potential-boon-ai-firms-funding-204506000.html",
+   "outlet": "AOL.com",
+   "published": "2026-12-11",
+   "summary": "Reuters reports that the stopgap U.S. government funding bill would give President Trump the power to appoint the Copyright Office director, clearing the way to replace Register of Copyrights Shira Perlmutter. Perlmutter's office ruled in May 2025 that training AI on copyrighted works may not always be fair use, and the administration has since sided with AI firms in copyright disputes. A Trump-appointed replacement could have a \"non-trivial\" influence on how courts resolve fair-use questions."
+  },
+  {
+   "headline": "Getty Images Loses UK Copyright Appeal Against Stability AI - Hackread",
+   "url": "https://hackread.com/getty-images-loses-uk-copyright-appeal-stability-ai/",
+   "outlet": "Hackread",
+   "published": "2026-12-11",
+   "summary": "Getty Images lost its UK copyright appeal against Stability AI after the Court of Appeal upheld that distributing Stable Diffusion in Britain was not secondary infringement, because model weights are not copies of the photographs. The ruling does not settle whether training on copyrighted images without permission is lawful, but it gives AI developers clarity on distributing trained models in the UK."
+  },
+  {
+   "headline": "TIME's Person of the Year Accused of Personally Approving Book Piracy in $3 Billion AI ...",
+   "url": "https://www.ibtimes.co.uk/amodei-time-person-year-copyright-lawsuit-1838027",
+   "outlet": "International Business Times UK",
+   "published": "2026-12-11",
+   "summary": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year days after music publishers filed an amended complaint accusing him of personally approving the torrenting of millions of pirated books from Library Genesis. The publishers seek statutory damages that could exceed $3 billion, citing discovery responses that implicate Amodei in the alleged LibGen downloads."
+  },
+  {
+   "headline": "South Korea Seeks Fair Compensation For Authors In AI Deals | WION World Business Watch",
+   "url": "https://www.youtube.com/watch?v=KK9kUeuC_H4",
+   "outlet": "YouTube",
+   "published": "2026-12-11",
+   "summary": "A WION report on South Korea seeking fair compensation for authors in AI licensing deals.",
+   "headline_only": true
+  },
+  {
+   "headline": "Stopgap bill changes Copyright Office appointments - CASRAI",
+   "url": "https://casrai.org/news/stopgap-copyright-office-presidential-appointment-provision-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-11",
+   "summary": "CASRAI reports that a provision in the stopgap U.S. funding text would give the president authority to appoint the Register of Copyrights, subject to Senate confirmation, reshaping leadership of the office that develops policy on AI-generated material and the use of copyrighted works in AI training. The proposal would also reallocate appointment authority across the Copyright Office, Library of Congress, and Government Publishing Office."
+  },
+  {
+   "headline": "Blog Writers Gonzay Expands Digital Publishing Platform with Free Browser-Native SEO and AI Writing Utilities",
+   "url": "https://www.openpr.com/news/4714198/blog-writers-gonzay-expands-digital-publishing-platform-with",
+   "outlet": "openPR.com",
+   "published": "2026-12-11",
+   "summary": "Blog Writers Gonzay, a digital publication focused on blogging and SEO, has expanded its platform with a collection of free, browser-native SEO and AI writing utilities aimed at independent writers, digital marketers, and website owners. The client-side tools are designed to streamline content auditing, formatting, and on-page optimization workflows."
+  },
+  {
+   "headline": "Business Insider Is Betting on Depth After AI Answers Slash Its Traffic - Mediaite",
+   "url": "https://www.mediaite.com/media/news/business-insider-is-betting-on-depth-after-ai-answers-slash-its-traffic/",
+   "outlet": "Mediaite",
+   "published": "2026-12-11",
+   "summary": "Business Insider is cutting about a quarter of its staff and splitting its newsroom into \"depth\" and \"reach\" teams after AI-generated answers slashed its web traffic; the site lost 73% of its traffic over five years amid \"zero-click\" searches. Its product and engineering teams will move to an \"AI-native way of working\" in response."
+  },
+  {
+   "headline": "Best AI Detectors in 2027: Top Tools to Identify AI-Generated Content - Analytics Insight",
+   "url": "https://www.analyticsinsight.net/artificial-intelligence/best-ai-detectors-in-2027-top-tools-to-identify-ai-generated-content",
+   "outlet": "Analytics Insight",
+   "published": "2026-12-11",
+   "summary": "Analytics Insight rounds up AI content detectors for 2027 — GPTZero, Originality.ai, Copyleaks, and Winston AI among them — noting how each pairs AI detection with features like plagiarism checking and sentence-level analysis. It cautions that no detector identifies authorship with certainty and results should be treated as indications reviewed alongside human judgment."
+  },
+  {
+   "headline": "Ghostwriting Agency Writegeist Pledges Human Authorship Certification Amid Growing AI Concerns in Publishing",
+   "url": "https://www.openpr.com/news/4713239/ghostwriting-agency-writegeist-pledges-human-authorship",
+   "outlet": "openPR.com",
+   "published": "2026-12-11",
+   "summary": "Boutique ghostwriting agency Writegeist says every book it produces will carry the Authors Guild's Human Authored certification, pledging a strict prohibition on AI-generated prose in client manuscripts. Founder Arizona Bell warns that undisclosed AI use by ghostwriters could put commissioning authors in breach of their publishing agreements and cost them book deals."
+  },
+  {
+   "headline": "Pangram the pitiless: CBC's AI controversy reveals the real problem with CanLit - The Hub",
+   "url": "https://thehub.ca/2026/12/11/pangram-the-pitiless-cbcs-ai-controversy-reveals-the-real-problem-with-canlit/",
+   "outlet": "The Hub",
+   "published": "2026-12-11",
+   "summary": "The Hub weighs in on this week's CBC literary prize scandal, after two of three winning works — a short story and a poem — were flagged by the Pangram AI detector as likely AI-authored. The essay argues the real problem lies less in the writing than in the judging, noting the winners were selected by a distinguished jury of established Canadian writers."
+  },
+  {
+   "headline": "AI music surge spurs push to recognize human contributions - CHOSUNBIZ",
+   "url": "https://biz.chosun.com/en/en-it/2026/12/12/D5JRMF4PQFB2BHHSMEWUYMTIIQ/?outputType=amp",
+   "outlet": "CHOSUNBIZ",
+   "published": "2026-12-11",
+   "summary": "As AI music proliferates, the industry is pushing to recognize human contributions, with Suno planning a \"Human-authored\" badge and \"Liner Notes\" feature after YouTube and Tidal moved to restrict monetization of fully AI-generated tracks. The piece notes the challenge of objectively assessing how much a human contributed to a creative work and earning trust in such certification."
+  },
+  {
+   "headline": "When AI Writes, Why Do We Still Need Writers?",
+   "url": "https://observerbd.com/news/612760",
+   "outlet": "Observer BD",
+   "published": "2026-12-11",
+   "summary": "An essay asking why writers are still needed in an age when AI can produce text.",
+   "headline_only": true
+  },
+  {
+   "headline": "What audiences think about AI-assisted news - Daily Monitor",
+   "url": "https://www.monitor.co.ug/uganda/oped/columnists/charles-bichachi/what-audiences-think-about-ai-assisted-news-11246504",
+   "outlet": "Daily Monitor",
+   "published": "2026-12-11",
+   "summary": "A column by Charles Bichachi on audience attitudes toward AI-assisted news.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI scandal rocks the literary world.",
+   "url": "https://www.vietnam.vn/en/be-boi-ai-lam-rung-chuyen-gioi-van-chuong",
+   "outlet": "vietnam.vn",
+   "published": "2026-12-11",
+   "summary": "A roundup of 2026's AI literary scandals, from the recall of the horror novel *Shy Girl* over AI allegations to the collapse of a seven-figure book deal, Thélyson Orélien's disqualification from the Prix Goncourt, and the Commonwealth Short Story Prize controversy. It cites journalist Stephen Marche arguing writers should embrace AI rather than reject it."
+  },
+  {
+   "headline": "The 'slop button' era: Why platforms are asking users to police AI content",
+   "url": "https://bnonews.com/index.php/2026/12/the-slop-button-era-why-platforms-are-asking-users-to-police-ai-content/",
+   "outlet": "BNO News",
+   "published": "2026-12-12",
+   "summary": "LinkedIn's \"Seems like AI slop\" feedback option drew more than a million uses within two weeks, and content the company classifies as AI slop now gets roughly 40% fewer views. The piece surveys the wider push by platforms to enlist users in policing machine-generated content, citing Pew data that 10% of sampled webpages show significant signs of AI authorship and Thales figures showing bots made up 53% of global internet traffic in 2025."
+  },
+  {
+   "headline": "Framework links academic AI use to delegated work and influence",
+   "url": "https://bioengineer.org/framework-links-academic-ai-use-to-delegated-work-and-influence/",
+   "outlet": "Bioengineer.org",
+   "published": "2026-12-12",
+   "summary": "A conceptual framework in Frontiers in Health Services sorts six ways generative AI can be used in academic writing along two dimensions: how much intellectual work is delegated to the tool and how much it influences a manuscript's claims and arguments. The authors stress it is an analytical proposal rather than an empirically validated classification, meant to guide quality control and transparency as AI-assisted writing reshapes scholarly practice."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-13",
+ "picks": [
+  {
+   "headline": "Trump Gets Power To Replace Copyright Chief Who Challenged AI Giants in Bill To Avert Shutdown",
+   "url": "https://www.ibtimes.co.uk/trump-copyright-office-appointment-funding-bill-1838311",
+   "outlet": "International Business Times UK",
+   "published": "2026-12-12",
+   "summary": "A provision in the U.S. government funding bill signed on 11 December gives the president the power to nominate the Register of Copyrights, opening a route to replace Shira Perlmutter, whose office has questioned whether some uses of copyrighted material to train AI are lawful. The move caps a roughly 19-month campaign and lands amid ongoing fair-use disputes over whether companies must pay creators for training data."
+  },
+  {
+   "headline": "AI & Copyright: Training Data, Fair Use & Creators – Cynthia Bailey Lecture (Transcript)",
+   "url": "https://singjupost.com/ai-copyright-training-data-fair-use-creators-cynthia-bailey-lecture-transcript/",
+   "outlet": "singjupost.com",
+   "published": "2026-12-12",
+   "summary": "Stanford's final AI lecture of the quarter, delivered by Cynthia Bailey, covers copyright and fair use over AI training data, touching on the Blackwell GPU export controversy and the lawsuits over the training data behind AI. The transcript also turns to how rapidly AI is changing and what that means for intellectual property going forward."
+  },
+  {
+   "headline": "AI Training Data Copyright Lawsuits and Settlements 2026",
+   "url": "https://lawfold.com/ai-training-data-copyright-violation-lawsuit-2026/",
+   "outlet": "lawfold.com",
+   "published": "2026-12-12",
+   "summary": "An overview of the 2026 wave of AI training-data copyright lawsuits, noting 140 U.S. cases as of September and the $1.5 billion Anthropic settlement given final approval in July — the largest U.S. copyright settlement on record. It covers the major active cases against Anthropic, Meta, OpenAI, Google, and others, and what the emerging legal standards mean for authors and publishers."
+  },
+  {
+   "headline": "Funding bill gives Trump copyright power",
+   "url": "https://moneywise.com/news/top-stories/trump-ai-copyright-office-funding-bill",
+   "outlet": "Moneywise",
+   "published": "2026-12-12",
+   "summary": "A government funding bill hands President Trump new authority over the U.S. Copyright Office, advancing his effort to replace a register who has questioned the lawfulness of AI training on copyrighted works.",
+   "headline_only": true
+  },
+  {
+   "headline": "Compensation: Authors receive £7 million due to AI copyright infringement",
+   "url": "https://www.voiceofemirates.com/en/lifestyle/2026/12/12/millions-of-pounds-in-compensation-authors-receive-7-million-due-to-ai-copyright-infringement/",
+   "outlet": "Voice of Emirates",
+   "published": "2026-12-12",
+   "summary": "Authors in the UK have been awarded roughly £7 million in compensation over the unauthorized use of their literary works to train AI, in a case highlighting the legal and ethical tensions over AI training on copyrighted books. The award reopens the debate over clear rules governing how technology companies may use creators' work."
+  },
+  {
+   "headline": "Black Authors Face Costly Fallout From AI Writing Accusations",
+   "url": "https://www.blackenterprise.com/black-authors-ai-writing-accusations/",
+   "outlet": "Black Enterprise",
+   "published": "2026-12-12",
+   "summary": "Black authors have lost publishing deals and faced challenges to their literary achievements over AI-use allegations — including Hachette's cancellation of Mia Ballard's \"Shy Girl\" and Jerry Falade losing a deal worth more than $2 million — raising questions about racial bias and accountability in publishing. Prize organizers cleared Simbarashe Kundizeza of the allegations and announced plans to require writers to disclose AI use."
+  },
+  {
+   "headline": "For My English PhD, I'm Automating Myself",
+   "url": "https://lareviewofbooks.org/article/hannah-dina-jannol-phd-artificial-intelligence-teaching-courses/",
+   "outlet": "Los Angeles Review of Books",
+   "published": "2026-12-12",
+   "summary": "An English PhD student at UC Irvine reflects on being forced, 36 hours before teaching, to use a prefabricated composition course, arguing that AI's threat to the humanities shows up in the replacement of her own course design with standardized slides and pedagogy. She describes how AI summaries of sources extinguish the labor of research and the curiosity that old-style work required."
+  }
+ ]
+}

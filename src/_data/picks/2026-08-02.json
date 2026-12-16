@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-02",
+ "picks": [
+  {
+   "headline": "Debut Novel Pulled After $2.4M Deal Due to AI Authorship Concerns",
+   "url": "https://www.aol.com/articles/debut-novel-pulled-2-4m-003159000.html",
+   "outlet": "AOL.com / Parade",
+   "published": "2026-07-31",
+   "summary": "An unpublished debut novel, *Call Me, I'll Hide the Body*, has been pulled from its $2.4 million deal with Minotaur/Macmillan after questions arose about the author's use of AI. The manuscript—about a Nigerian \"cleaner\" who moves to Houston for a chemistry PhD and gets tangled in a cartel operation—had dazzled publishers worldwide, but international rights agent Sandy Hodgman pulled submissions after the writing's evolution could not be authenticated. The incident follows the high-profile cancellation of Mia Ballard's *Shy Girl* earlier this year, underscoring how urgently traditional publishing is grappling with AI verification."
+  },
+  {
+   "headline": "LinkedIn's New 'AI Slop' Flag Arrives as EU Transparency Rules Take Effect",
+   "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/linkedin-s-new-ai-slop-flag-arrives-as-eu-transparency-rules-take-effect/69909176",
+   "outlet": "ad-hoc-news.de",
+   "published": "2026-08-01",
+   "summary": "LinkedIn has introduced a user-facing \"Seems like AI slop\" reporting flag as major EU AI Act provisions take effect on August 2. Pangram analysis suggests roughly 30% of short LinkedIn posts and 41% of longer articles now show signs of AI authorship. The platform also retired its \"Enhance your post\" AI writing tool in favor of a stripped-down proofreading function. Under Article 50 of the EU AI Act, interactions with chatbots must be identified and AI-generated media must carry technical markers, with fines reaching €15 million or 3% of global turnover."
+  },
+  {
+   "headline": "Why Anthropic Bought and Destroyed Millions of Books to Train AI",
+   "url": "https://parametric-architecture.com/why-anthropic-train-ai/",
+   "outlet": "Parametric Architecture",
+   "published": "2026-08-01",
+   "summary": "Court documents have revealed that Anthropic's \"Project Panama\" aimed to \"destructively scan all the books in the world\"—purchasing millions of used books, slicing off their bindings with industrial cutters, scanning every page, and recycling the physical copies. A U.S. District Judge ruled that scanning legally purchased books for AI training could qualify as fair use, though maintaining pirated copies was not protected, leading to a multibillion-dollar settlement. The practice raises sharp questions about whether rare physical editions become disposable once their text has been extracted, and whether the publishing industry has any real leverage as books become premium datasets for training ever-more-sophisticated models."
+  },
+  {
+   "headline": "Pangram: Slop Janitor of AI Chaos",
+   "url": "https://www.sadanews.ps/en/news/322687.html",
+   "outlet": "Sada News Agency",
+   "published": "2026-08-01",
+   "summary": "Pangram, the AI content detection startup founded by two Stanford AI lab alumni, has surged from 2,700 monthly users to 120,000 in the past year, and just launched Pangram 4.0 alongside its first AI-generated image detector. A University of Chicago study found the tool maintained near-perfect accuracy on texts of ~500 words or more, outperforming Originality.ai and GPTZero. Substack recently partnered with Pangram to let readers filter out AI-generated content, though the tool still struggles with partially AI-assisted writing—a grey area that schools, publishers, and platforms have yet to figure out how to handle."
+  },
+  {
+   "headline": "Snapchat Blocks Fully AI-Made Videos from Spotlight Recommendations",
+   "url": "https://tbreak.com/snapchats-spotlight-ai-slop-ban-sensible/",
+   "outlet": "Tbreak Media",
+   "published": "2026-08-02",
+   "summary": "Snapchat is making wholly AI-generated videos ineligible for recommendation in its Spotlight discovery feed, while keeping clips enhanced or edited with AI tools eligible—a harder editorial line than LinkedIn's user-reporting approach or TikTok's feed-preference toggle. The policy draws a practical boundary: AI as an assistant in the creative process is fine, but fully synthetic content won't be handed free distribution. It's a firmer editorial choice than we've seen from rival platforms, though its real-world effectiveness will depend on how reliably Snapchat can tell the difference between AI-enhanced and AI-generated video."
+  }
+ ]
+}

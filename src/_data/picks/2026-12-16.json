@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-16",
+ "picks": [
+  {
+   "headline": "Copyright Office exits the Library of Congress in a stopgap funding law",
+   "url": "https://ppc.land/copyright-office-exits-the-library-of-congress-in-a-stopgap-funding-law/",
+   "outlet": "PPC Land",
+   "published": "2026-12-15",
+   "summary": "President Trump signed H.R. 1520, a stopgap funding law that removes the U.S. Copyright Office from the Library of Congress and makes the Register of Copyrights a presidential appointee confirmed by the Senate for a 10-year term. The Register now inherits powers the Librarian of Congress used to hold, including setting exemptions to the ban on breaking digital locks and naming the panels that set royalty rates. The shift lands as the Office's positions on AI training and AI authorship are being cited in ongoing court fights."
+  },
+  {
+   "headline": "Meta Faces Copyright Controversy Over Project Vellum's AI Book Scanning Plans",
+   "url": "https://www.itechpost.com/articles/238042/20261215/meta-faces-copyright-controversy-over-project-vellums-ai-book-scanning-plans.htm",
+   "outlet": "iTech Post",
+   "published": "2026-12-15",
+   "summary": "Unsealed details about Meta's internal \"Project Vellum\" show the company weighed buying and scanning millions of physical books — stripping spines and digitizing pages — to train its AI models. The plan reportedly contemplated up to 20 million books and between $20 million and $80 million in purchases, reviving questions over whether owning a physical copy licenses reproduction for AI training. Meta has defended its use of copyrighted material under fair use while authors and publishers push back."
+  },
+  {
+   "headline": "Project Vellum, Unsealed Filings Reveal Meta's 20 Million Book AI Plan",
+   "url": "https://pasqualepillitteri.it/en/news/42844/meta-project-vellum-20-million-books-ai-en",
+   "outlet": "Pasquale Pillitteri",
+   "published": "2026-12-15",
+   "summary": "Newly unsealed court filings reveal the scope of Meta's Project Vellum, its plan to obtain up to 20 million books for AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "Meta Book Scanning Slides Call Pirated Data Unacceptable Yet Warn Dropping It Cuts STEM Scores",
+   "url": "https://www.techtimes.com/articles/332588/20261215/meta-book-scanning-slides-call-pirated-data-unacceptable-yet-warn-dropping-it-cuts-stem-scores.htm",
+   "outlet": "Tech Times",
+   "published": "2026-12-15",
+   "summary": "Internal slides unsealed in Meta's copyright lawsuits show the company was warned that dropping pirated book datasets would hurt its AI models on STEM and reasoning benchmarks — the concern behind Project Vellum, its plan to buy printed books, cut off their spines, and scan the pages. The slides mark training on piracy sites as \"unacceptable\" while framing purchase-and-scan as fine, the method Judge William Alsup found fair use for Anthropic in June 2025. Meta defends its use of books as fair use, though no court has ruled on Project Vellum itself."
+  },
+  {
+   "headline": "Meta's alleged 20 million book plan to train AI raises AI copyright concerns",
+   "url": "https://www.thehansindia.com/tech/metas-alleged-20-million-book-plan-to-train-ai-raises-ai-copyright-concerns-1151814",
+   "outlet": "The Hans India",
+   "published": "2026-12-15",
+   "summary": "Newly unsealed court documents reportedly reveal Meta's internal Project Vellum, which contemplated buying and scanning up to 20 million books to train its Muse Spark AI models, an operation so large it began affecting the global supply of book scanners. Publishers argue that owning a physical copy does not license reproduction for AI training, and claim sealed evidence may link Mark Zuckerberg to the project. Three related lawsuits are reportedly set for jury trials on May 3, 2027, with plaintiffs seeking up to $150,000 per work."
+  },
+  {
+   "headline": "AI in higher education: The battle to preserve critical thinking in an age of automation",
+   "url": "https://www.devdiscourse.com/article/technology/4021218-ai-in-higher-education-the-battle-to-preserve-critical-thinking-in-an-age-of-automation",
+   "outlet": "Devdiscourse",
+   "published": "2026-12-15",
+   "summary": "A study in Education Sciences, based on interviews with seven academics at a South African university of technology, examines how generative AI is reshaping higher education. Educators acknowledged benefits like faster academic writing and personalized tutoring, but all seven raised concerns about academic dishonesty and the erosion of critical thinking. The researchers argue the core challenge is preserving independent reasoning while using AI to support learning."
+  },
+  {
+   "headline": "Researchers Propose 'Cognitive Debt' From Chronic AI Use",
+   "url": "https://bioengineer.org/researchers-propose-cognitive-debt-from-chronic-ai-use/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-12-15",
+   "summary": "A narrative review proposes \"cognitive debt\" as a term for the possible long-term cost of routinely delegating to generative AI the work of evaluating evidence, building arguments and checking reasoning. The authors argue repeated delegation could weaken independent analytical capacity even when AI-assisted work looks strong — a hypothesis, not yet a demonstrated finding. They draw on cognitive offloading and automation deskilling research to set out mechanisms and predictions for future longitudinal studies."
+  },
+  {
+   "headline": "Tamil Nadu Library Scam Unprecedented, Says Madras High Court",
+   "url": "https://thechenabtimes.com/2026/12/15/tamil-nadu-library-scam-unprecedented-says-madras-high-court/",
+   "outlet": "The Chenab Times",
+   "published": "2026-12-15",
+   "summary": "The Madras High Court has called the alleged scam involving AI-generated and misleading books supplied to Tamil Nadu public libraries potentially unprecedented. Justice N. Ramesh made the remark while hearing a bail petition from a publisher accused of distributing substandard, AI-generated books without editorial oversight. The case highlights emerging legal and ethical questions about unchecked AI-generated content in education and public information."
+  },
+  {
+   "headline": "How Meta Turned Millions of Scanned Books Into AI Training Data",
+   "url": "https://winbuzzer.com/2026/12/15/how-meta-turned-printed-books-into-ai-training-data-xcxwbn/",
+   "outlet": "WinBuzzer",
+   "published": "2026-12-15",
+   "summary": "Meta used text from millions of scanned books to train its Muse Spark AI models, after deciding to drop collections that included pirated works from LibGen and Anna's Archive, according to unsealed court records. Internal tests reportedly showed removing the disputed book collections hurt the models' scores on STEM and reasoning tasks. By late October 2025 Meta had apparently bought 2.39 million books and scanned 1.2 million, with authors arguing a sale conveys only a single copy while the copyright holder keeps reproduction rights."
+  },
+  {
+   "headline": "Madras HC questions senior officials' role in Coimbatore Periyar Library book scam, says such a corruption scandal may never have occurred elsewhere, court seeks details of authors behind AI-generated books",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/madras-hc-questions-senior-officials-role-in-coimbatore-periyar-library-book-scam-says-such-a-corruption-scandal-may-never-have-occurred-elsewhere-court-seeks-details-of-authors-behind-ai-generated-books/articleshow/136745748.cms",
+   "outlet": "The Times of India",
+   "published": "2026-12-15",
+   "summary": "The Madras High Court questioned senior officials' role in the Coimbatore Periyar library book scam, remarking that such a corruption scandal may never have occurred elsewhere, and sought details of the authors behind the AI-generated books.",
+   "headline_only": true
+  },
+  {
+   "headline": "PRS Joins Lawsuits Against Suno As The AI Company Seeks To Define Human Creativity",
+   "url": "https://www.forbes.com/sites/virginieberger/2026/12/15/prs-joins-lawsuits-against-suno-as-the-ai-company-seeks-to-define-human-creativity/",
+   "outlet": "Forbes",
+   "published": "2026-12-15",
+   "summary": "PRS has joined the lawsuits against AI music company Suno, as the case turns on how the AI company defines human creativity.",
+   "headline_only": true
+  }
+ ]
+}

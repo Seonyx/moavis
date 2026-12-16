@@ -1,0 +1,47 @@
+{
+ "date": "2026-09-16",
+ "picks": [
+  {
+   "headline": "Labor dangles copyright deal to lure AI giants – but with a catch",
+   "url": "https://www.smh.com.au/politics/federal/labor-dangles-copyright-deal-to-lure-ai-giants-but-with-a-catch-20260915-p60xjz.html",
+   "outlet": "The Sydney Morning Herald",
+   "published": "2026-09-15",
+   "summary": "Australia's Labor government has floated copyright proposals that would let AI firms train on Australian content by default, with an opt-out for rights holders, to break an impasse with OpenAI and Anthropic, who are weighing billions in investment. Critics including Senator David Pocock and the Coalition called it a \"dirty deal\" that hands creators' intellectual property to AI giants unless they actively label their work off-limits."
+  },
+  {
+   "headline": "Writing Conferences Shouldn't Ignore AI in Their Programming",
+   "url": "https://janefriedman.com/writing-conferences-shouldnt-ignore-ai-in-their-programming/",
+   "outlet": "Jane Friedman",
+   "published": "2026-09-15",
+   "summary": "Jane Friedman argues that writing conferences increasingly omit AI from their programs — sometimes to avoid backlash, sometimes on principle — which leaves writers vulnerable to rumor and misinformation at exactly the moment the technology overshadows every step of publishing. She urges even anti-AI events to host an AI panel and to make their policies explicit to presenters, since authors will bring AI questions regardless."
+  },
+  {
+   "headline": "The AI Copyright Cases Are Starting to Tell Us Something",
+   "url": "https://legalytics.substack.com/p/the-ai-copyright-cases-are-starting",
+   "outlet": "Legalytics",
+   "published": "2026-09-15",
+   "summary": "An analysis of 105 US AI copyright infringement actions (89 litigation families) finds the disputes fragmenting beyond the single \"is training fair use?\" question into distinct theories — acquisition, DMCA/CMI removal, retention, retrieval and output infringement. Filings cluster in the Northern District of California and Southern District of New York, and 2026 cases increasingly plead acquisition and circumvention claims alongside training, so a broad fair-use ruling would resolve only part of the litigation."
+  },
+  {
+   "headline": "Authors Guild Updates Guidance on Anthropic Claims",
+   "url": "https://lunch.publishersmarketplace.com/2026/09/authors-guild-updates-guidance-on-anthropic-claims/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-09-15",
+   "summary": "The Authors Guild has updated its resources for authors filing Anthropic settlement claims after a wave of incorrect filings earlier this month. The update publishes dedicated email addresses at Penguin Random House, HarperCollins, Macmillan and Hachette Book Group for authors to raise claims challenges or other disputes."
+  },
+  {
+   "headline": "Why the DOJ's OpenAI copyright stance is the real threat to national security",
+   "url": "https://www.zdnet.com/innovation/doj-openai-copyright-stance-national-security-threat/",
+   "outlet": "ZDNET",
+   "published": "2026-09-15",
+   "summary": "The DOJ filed a Statement of Interest urging courts to treat AI training as fair use and side with OpenAI against publishers and authors, including Ziff Davis, The New York Times and authors like George R.R. Martin. ZDNET's David Gewirtz and Ziff Davis CEO Vivek Shah push back, arguing licensing costs are a \"rounding error\" next to OpenAI's projected $750 billion compute spend — and that a content economy able to pay its creators is itself a national security concern."
+  },
+  {
+   "headline": "Humans or AI? Who or what can scam you more effectively?",
+   "url": "https://news.byu.edu/intellect/humans-or-ai-who-or-what-can-scam-you-more-effectively",
+   "outlet": "BYU News",
+   "published": "2026-09-15",
+   "summary": "BYU researchers found AI-generated spear-phishing messages fooled recipients 28% of the time versus 21% for human-written ones, with AI matching or beating humans at generating a click in 80% of cases. Participants could correctly tell whether a message was AI- or human-written only 52% of the time, and job-related personal details made scams hardest to spot."
+  }
+ ]
+}

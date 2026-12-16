@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-24",
+ "picks": [
+  {
+   "headline": "The Future of Authorship",
+   "url": "https://digitaleconomy.stanford.edu/news/the-future-of-authorship/",
+   "outlet": "Stanford Digital Economy Lab",
+   "published": "2026-11-23",
+   "summary": "Stanford's Digital Economy Lab and Holtzbrinck convened fifty authors, publishers, university administrators, and technologists to explore how authorship should be \"rebundled\" in the age of AI. The convening followed Anthropic mathematician Levent Alpöge's claim — certified by the Lean and Mathlib communities — that he proved the Riemann Hypothesis while working with Claude. The core question: now that writing is cheap, how should the byline roles of credit, accountability, control, compensation, and competence be redefined?"
+  },
+  {
+   "headline": "Wizards of the Coast will give D&D writers its share of Anthropic settlement",
+   "url": "https://superpowerdaily.com/posts/wizards-of-the-coast-will-give-d-and-d-writers-its-share-of-anthropic-settlement",
+   "outlet": "Superpower Daily",
+   "published": "2026-11-23",
+   "summary": "Wizards of the Coast will pass its entire share of Anthropic's $1.5 billion copyright settlement to the writers of eligible Dungeons & Dragons books, rather than keeping the usual publisher half. Writer James Lowder estimates the decision could send authors hundreds of thousands of dollars, with each eligible book carrying roughly $3,000 before fees."
+  },
+  {
+   "headline": "Microsoft contests authors' copyright claims over AI training, says no evidence of market harm",
+   "url": "https://legal.economictimes.indiatimes.com/news/international/microsoft-contests-authors-copyright-claims-over-ai-training-says-no-evidence-of-market-harm/136111873",
+   "outlet": "ET LegalWorld",
+   "published": "2026-11-23",
+   "summary": "Microsoft has pushed back against authors' copyright claims over books used to train AI models, arguing in a summary-judgment filing before the Southern District of New York that LLM training extracts statistical relationships and linguistic patterns rather than reproducing individual works. The company also argued plaintiffs failed to establish market harm, citing an expert analysis of 8.2 million Copilot conversations that found no regurgitation for 202 of 212 asserted works."
+  },
+  {
+   "headline": "Publishers Probe AI Fingerprint Blood Type Papers",
+   "url": "https://casrai.org/news/elsevier-ieee-investigate-fingerprint-blood-type-ai-papers-socofing-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-23",
+   "summary": "Elsevier and IEEE have opened formal publishing-ethics investigations into more than a dozen AI papers claiming to predict blood type from fingerprints with over 90% accuracy, after independent researchers showed the training data came from artificially clustered biometric images with no biological content. The audit by Monash's Lars Kooijman and UNSW's Stephanie Summersby found more than 6,000 exact hash matches to the SOCOFing benchmark dataset."
+  },
+  {
+   "headline": "How to Cite Generative AI: APA, MLA, and Chicago Guide",
+   "url": "https://casrai.org/guides/how-to-cite-generative-ai",
+   "outlet": "CASRAI",
+   "published": "2026-11-23",
+   "summary": "A guide to citing generative AI across APA 7th, MLA 9th, and Chicago 18th editions. All major style manuals agree that AI tools cannot be listed as authors or co-authors because they cannot assume legal responsibility, ethical accountability, or copyright ownership; a proper citation requires naming the developer, model version, the exact prompt, and the generation date."
+  },
+  {
+   "headline": "Honorary Authorship and AI Writing Misrepresent Genuine Contributions in Scientific Research",
+   "url": "https://bioengineer.org/honorary-authorship-and-ai-writing-misrepresent-genuine-contributions-in-scientific-research/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-11-23",
+   "summary": "An analysis in the Hellenic Journal of Cardiology argues that honorary authorship and undisclosed AI writing pose parallel integrity challenges to scientific publishing, both obscuring who actually performed the intellectual work behind a manuscript. Authors Macheras and Vardas note that while the two practices emerged in different eras, both misrepresent genuine scholarly input and erode accountability."
+  },
+  {
+   "headline": "Academic Writing Is Shifting in the Age of AI",
+   "url": "https://www.psychologicalscience.org/publications/observer/academic-writing-ai.html",
+   "outlet": "Association for Psychological Science",
+   "published": "2026-11-23",
+   "summary": "A study of more than 510,000 psychology abstracts published between 2018 and 2025 found a significant rise in words overrepresented in AI writing after ChatGPT's 2022 release, concluding that at least 16% of 2025 abstracts showed evidence of AI use. Princeton's Molly Crockett warns that leaning on AI in research risks producing more while understanding less."
+  },
+  {
+   "headline": "Mehdi Hasan calls it a \"real problem\" after researchers point to new psychological condition caused by ChatGPT called cognitive surrender",
+   "url": "https://www.primetimer.com/news/mehdi-hasan-calls-it-a-real-problem-after-researchers-point-to-new-psychological-condition-caused-by-chatgpt-called-cognitive-surrender",
+   "outlet": "primetimer.com",
+   "published": "2026-11-23",
+   "summary": "Journalist Mehdi Hasan amplified a University of Pennsylvania study on \"cognitive surrender\" — the tendency to accept AI outputs as one's own judgment without critically verifying them, growing more confident even when the AI is wrong. Across experiments with 1,372 participants, the researchers found time pressure makes users more likely to skip slow analytical thinking and trust fluent AI responses. Related MIT Media Lab work on essay writing warns that heavy AI reliance can lead to weaker memory, comprehension, and a \"cognitive debt.\""
+  },
+  {
+   "headline": "Pakistan Urges Universities To Enforce Anti-Plagiarism Policy As AI Challenges Academic Integrity",
+   "url": "https://wenewsenglish.com/pakistan-urges-universities-to-enforce-anti-plagiarism-policy-as-ai-challenges-academic-integrity/",
+   "outlet": "WE News English",
+   "published": "2026-11-23",
+   "summary": "Pakistan's Higher Education Commission has directed universities to reconstitute their University Anti-Plagiarism Standing Committees under the Anti-Plagiarism Policy 2023, as generative AI reshapes research and academic writing. The HEC stressed that undisclosed AI use can undermine originality, authorship, and accountability, and that similarity-detection software alone should not be treated as the final word on plagiarism."
+  },
+  {
+   "headline": "Fouad Attieh: How Large Language Models Are Changing Scientific Writing in Oncology",
+   "url": "https://oncodaily.com/science/fouad-attieh-638431",
+   "outlet": "Oncodaily",
+   "published": "2026-11-23",
+   "summary": "Researchers presented work at the ESMO AI and Digital Oncology Congress 2026 in Berlin exploring how large language models are changing scientific writing in oncology. The team analyzed abstracts across 10 ESMO-affiliated conferences between 2018 and 2025, tracking 42 words associated with LLM-assisted writing."
+  },
+  {
+   "headline": "What defines a good or high-quality book? Should AI-translated or AI-generated books be considered?",
+   "url": "https://www.facebook.com/thehindu/posts/what-defines-a-good-or-high-quality-book-should-ai-translated-or-generate-books/1481239567540756/",
+   "outlet": "The Hindu (Facebook)",
+   "published": "2026-11-23",
+   "summary": "The Hindu asks readers what makes a book good or high-quality and whether AI-translated or AI-generated books should be judged alongside human-written work.",
+   "headline_only": true
+  },
+  {
+   "headline": "Two more publishing houses linked to Periyar library book scam",
+   "url": "https://newstodaynet.com/2026/11/23/two-more-publishing-houses-linked-to-periyar-library-book-scam/",
+   "outlet": "News Today",
+   "published": "2026-11-23",
+   "summary": "The Directorate of Vigilance and Anti-Corruption told the Madras High Court that two more publishing houses — Sigma and Vidhya — have been linked to the multi-crore book procurement scam involving Coimbatore's Periyar Arivulagam and public libraries across Tamil Nadu. Investigators are probing the purchase of substandard, AI-generated books in alleged violation of the High Court's 2024 procurement guidelines."
+  },
+  {
+   "headline": "Libraries, books, and the question of AI",
+   "url": "https://www.thehindu.com/education/libraries-books-and-the-question-of-ai/article71714503.ece/amp/",
+   "outlet": "The Hindu",
+   "published": "2026-11-23",
+   "summary": "The Hindu reflects on the Tamil Nadu controversy over roughly 2,000 allegedly substandard AI-generated books procured for public libraries, first flagged by novelist Perumal Murugan. The piece offers a framework for judging whether AI-generated books could merit prescription — they would need to match human quality and be clearly labelled — while asking whether originality, authenticity, and reliability should also weigh in."
+  },
+  {
+   "headline": "AI Is Taking What You Publish and What You Type",
+   "url": "https://www.livetradingnews.com/a-kxco-warning-ai-is-taking-what-you-publish-and-what-you-type",
+   "outlet": "Live Trading News",
+   "published": "2026-11-23",
+   "summary": "A warning on how AI training pipelines consume published work: Common Crawl holds more than 300 billion web pages, and 64% of large language models released between 2019 and 2023 were trained on it. A January 2026 study found a production chatbot reproduced 76.8% of the first Harry Potter book near word-for-word, while Bartz v. Anthropic established that Anthropic downloaded more than seven million pirated books."
+  },
+  {
+   "headline": "Victorian Liberals Confirm AI Drafted Jess Wilson Tribute",
+   "url": "https://www.limapagi.id/en/victorian-liberals-ai-tribute",
+   "outlet": "Oduu",
+   "published": "2026-11-23",
+   "summary": "The Victorian Liberal Party confirmed it used AI for research and drafting of opposition leader Jess Wilson's tribute to music figure Molly Meldrum, followed by human fact-checking and editing before Wilson approved the statement. AI-detection service Pangram assessed the 177-word tribute as 100% AI-authored, while a team member added some biographical details omitted from the initial AI draft."
+  }
+ ]
+}

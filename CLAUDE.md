@@ -14,7 +14,11 @@ Before every push:
 2. If the rebase stops on a conflict, run git rebase --abort and tell Steve. Never resolve a conflict by dropping or overwriting someone else's commits.
 3. Never force-push.
 
-Files the archive job writes are not to be edited by hand. Their location will be added here when the job is built.
+Files the archive job writes are not to be edited by hand: everything in `src/_data/picks/`
+(one `YYYY-MM-DD.json` per day). The job runs on Nobby, commits through the GitHub API with
+messages starting `picks:`, and touches nothing else. To correct a day, fix the source file on
+Nobby, or the job will overwrite the change. The archived summaries are exempt from the
+no-em-dash rule, which covers new writing in Mo's voice.
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -57,6 +61,10 @@ src/
   index.njk              # home page (the three books)
   bio.njk                # author bio page
   links.njk              # links page
+  404.njk                # "page not found" -> /404.html (Cloudflare serves it for unknown URLs)
+  picks/
+    index.njk            # newsletter picks: latest day and the archive -> /picks/
+    day.njk              # one page per day -> /picks/YYYY-MM-DD/
   feed.njk               # RSS feed  -> /blog/feed.xml
   sitemap.njk            # sitemap   -> /sitemap.xml
   robots.txt             # passthrough-copied to root
@@ -64,6 +72,9 @@ src/
   _data/
     site.json            # site-wide metadata (name, url, GA id, feed url, OG image)
     categoryLabels.json  # slug -> display name map for blog categories
+    picks/               # daily picks data, written by the archive job
+    pickDays.js          # loads picks/, newest day first
+    pickMonths.js        # the same days grouped by month
   _includes/
     layouts/             # base.njk, page.njk, post.njk
     partials/            # header, footer, sidebar, post-card, JSON-LD blocks

@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-22",
+ "picks": [
+  {
+   "headline": "CJI Calls for Commonwealth AI Disclosure Rules",
+   "url": "https://casrai.org/news/cji-surya-kant-clea-ai-disclosure-guidelines-legal-research-2026",
+   "outlet": "CASRAI",
+   "published": "2026-11-21",
+   "summary": "Chief Justice of India Surya Kant urged the Commonwealth Legal Education Association to draft model guidelines for disclosing AI assistance in legal research, while warning universities against using automated AI-detection software to establish academic misconduct. He cited a 2023 study showing GPT detectors misclassified more than 60% of non-native English writers' essays as machine-generated, stressing that no student should be found guilty \"on the word of a machine alone.\""
+  },
+  {
+   "headline": "AI, the new termite on book shelves",
+   "url": "https://www.newindianexpress.com/opinion/2026/Nov/21/ai-the-new-termite-on-book-shelves",
+   "outlet": "The New Indian Express",
+   "published": "2026-11-21",
+   "summary": "State libraries in Tamil Nadu procured thousands of fake books with public funds, many carrying fake ISBN numbers, non-existent authors, and blatantly false information — including AI-generated books bearing \"trademark hallucinations.\" An investigation is now examining how the order bypassed oversight committees, and the piece argues the episode strikes at the authenticity books are supposed to represent."
+  },
+  {
+   "headline": "Many takers for AI books at Madurai fair, but writers wary",
+   "url": "https://timesofindia.indiatimes.com/city/madurai/many-takers-for-ai-books-at-madurai-fair-but-writers-wary/articleshow/136037503.cms",
+   "outlet": "The Times of India",
+   "published": "2026-11-21",
+   "summary": "AI-generated and AI-illustrated titles — from a fully AI-produced Robin Hood comic to children's novels and abridged classics — are selling briskly at the Madurai book fair, with publishers citing lower production costs. Writers warned the trend could threaten original creativity: S Ramakrishnan said AI \"can only duplicate, not create\" and urged publishers to disclose AI use, while Latshmi Har suggested a separate category for AI-assisted books."
+  },
+  {
+   "headline": "Wizards of the Coast Gives Its Full Anthropic AI Settlement Share to D&D Writers",
+   "url": "https://www.shanethegamer.com/news/wizards-of-the-coast-gives-its-full-anthropic-ai-settlement-share-to-dd-writers/",
+   "outlet": "Shane the Gamer",
+   "published": "2026-11-22",
+   "summary": "Wizards of the Coast is voluntarily forgoing its share of the $1.5 billion Bartz v. Anthropic class-action settlement over books used to train Claude, and passing it to the D&D novelists who wrote the Faerûn and Ravenloft works. Since Wizards filed the claims in its name as registered copyright owner, handing its half to the authors roughly doubles what each writer receives."
+  }
+ ]
+}

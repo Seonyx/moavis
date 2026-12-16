@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-10",
+ "picks": [
+  {
+   "headline": "HarperCollins publishing house sees increased revenue thanks to audiobooks",
+   "url": "https://www.vietnam.vn/en/doanh-thu-nha-xuat-ban-harpercollins-tang-nho-sach-noi",
+   "outlet": "Vietnam.vn / ZNews",
+   "published": "2026-08-09",
+   "summary": "HarperCollins reports a 15% quarterly revenue increase, bringing full-year fiscal 2026 revenue to $2.29 billion, with audiobook sales surging 16%. CEO Brian Murray said the publisher is applying AI primarily to book translation for international markets while keeping professional narrators for English audiobooks. News Corp's Robert Thomson also confirmed HarperCollins expects a share of the $1.5 billion Anthropic settlement, calling it \"certainly not the last lawsuit related to AI.\""
+  },
+  {
+   "headline": "People say they hate AI slop — but do you really?",
+   "url": "https://metro.co.uk/2026/08/09/people-say-hate-ai-slop-really-29293618/",
+   "outlet": "Metro",
+   "published": "2026-08-09",
+   "summary": "A Villanova University study published in *Judgement and Decision Making* finds that readers rate AI-generated stories higher than human-written ones — but only when told a human authored them. Across tests with over 2,500 participants, people correctly identified AI-generated text only about 40% of the time. Lead author Dr Deena Weisberg says the findings reveal biases about what people assume AI is capable of rather than AI's actual writing quality, noting that \"people value the authenticity of human-made art.\""
+  },
+  {
+   "headline": "The Digital Erosion: AI Dilution and the Growing Challenge of Trust Online",
+   "url": "https://www.omanobserver.om/ampArticle/1194198",
+   "outlet": "Oman Observer",
+   "published": "2026-08-09",
+   "summary": "An opinion piece warns that the rapid proliferation of AI-generated articles and media is creating a feedback loop researchers call \"model collapse,\" where future AI systems train on content produced by prior AI systems rather than human-created material, degrading creativity and amplifying hallucinations. The authors argue that as AI-generated content dilutes the web, human-authored journalism and verified information will command a premium, and the internet's future value will be measured not by access to information but by its trustworthiness."
+  },
+  {
+   "headline": "Completing Kuhn: Last Stand of Human Epistemology",
+   "url": "https://www.kompasiana.com/asepsetiawan3992/694140afed64150dd63c37c2/completing-kuhn-last-stand-of-human-epistemology?page=40",
+   "outlet": "Kompasiana",
+   "published": "2026-08-09",
+   "summary": "A philosophical essay extends Thomas Kuhn's theory of scientific revolutions to account for AI-driven paradigm shifts, arguing that when AI systems discover and stabilize new scientific frameworks faster than humans can comprehend them, knowledge production continues but human understanding is no longer guaranteed. The author contends science is undergoing a transfer of \"epistemic initiative\" away from human communities, producing a scientific order where paradigm shifts occur \"not for humans, not by humans, but despite humans.\""
+  }
+ ]
+}

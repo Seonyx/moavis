@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-09",
+ "picks": [
+  {
+   "headline": "QuillBot Publishes Limits of AI Detector Scores",
+   "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/quillbot-publishes-limits-of-ai-detector-scores-1550572",
+   "outlet": "Access Newswire",
+   "published": "2026-12-08",
+   "summary": "QuillBot has published documentation outlining the limits of AI detector scores, addressing how such scores should be interpreted when assessing writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "Scientific Title Colons Predate Generative AI While Tested Language Models Use More",
+   "url": "https://bioengineer.org/scientific-title-colons-predate-generative-ai-while-tested-language-models-use-more/",
+   "outlet": "Bioengineer.org",
+   "published": "2026-12-08",
+   "summary": "A study published in Discover Artificial Intelligence analyzed 94.5 million English journal-article titles from 1976–2025 and found colon use in scientific titles predates generative AI, rising from 24.97% in 2022 to 28.95% in 2024. Three tested 7B language models added colons more often than human authors, but the researchers caution the pattern should not be used as an AI-authorship indicator."
+  },
+  {
+   "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "outlet": "TechCrunch",
+   "published": "2026-12-09",
+   "summary": "The New York Times has sued Elon Musk's SpaceXAI, alleging the Grok chatbot was trained on the newspaper's copyrighted articles without permission. The suit — the latest in a series the Times has filed against OpenAI, Microsoft, and Perplexity — argues that AI chatbots depend on copying original journalism created by humans."
+  },
+  {
+   "headline": "New York Times sues SpaceXSI over AI copyright use",
+   "url": "https://www.businessday.co.za/world/americas/2026-12-08-new-york-times-sues-spacexsi-over-ai-copyright-use/",
+   "outlet": "Business Day",
+   "published": "2026-12-08",
+   "summary": "The New York Times sued SpaceXAI (reported here as SpaceXSI) in San Francisco federal court, alleging the company misused millions of its articles without permission to train Grok and seeking billions in damages. The Times says Grok recites its content verbatim and mimics its expressive style."
+  },
+  {
+   "headline": "Copyright changes to allow AI scraping a threat to existing contracts, lawyers say",
+   "url": "https://www.abc.net.au/news/2026-12-08/ai-copyright-laws-existing-contracts-publishers-authors/107469508",
+   "outlet": "ABC News",
+   "published": "2026-12-08",
+   "summary": "Australia's federal government is drafting copyright changes to accommodate AI, with lawyers warning that a proposed collective or compulsory licensing model for text and data mining raises \"real concerns\" for authors. Adelaide author Andrew Roff worried the rules could let AI companies use his work without consent, or via publisher deals he hasn't approved."
+  },
+  {
+   "headline": "Bloomsbury receives $9.3M from Anthropic in $1.5B AI copyright settlement",
+   "url": "https://flipit.money/flips/bloomsbury-receives-93m-from-anthropic-in-15b-ai-copyright-settlement",
+   "outlet": "Flipit.money",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury will receive an initial $9.3 million from Anthropic's $1.5 billion copyright settlement, covering 14,087 of its titles including the Harry Potter books and Sarah J. Maas works. The payment is about 70% of Bloomsbury's expected recovery, split between publishers and authors."
+  },
+  {
+   "headline": "Anthropic to Pay Harry Potter Publisher 25 Billion Won in AI Copyright Deal",
+   "url": "https://en.sedaily.com/world/2026/12/08/anthropic-pays-harry-potter-publisher-123-billion-won-in-ai",
+   "outlet": "Seoul Economic Daily",
+   "published": "2026-12-08",
+   "summary": "A Korean report on the Bloomsbury–Anthropic settlement notes that at least 15 works by Korean authors — including Han Kang's *Human Acts* and titles by Hwang Sok-yong and Shin Kyung-sook — are among the roughly 482,000 works covered. Bloomsbury expects its total recovery, after legal fees, to come to about $19 million."
+  },
+  {
+   "headline": "Harry Potter publisher Bloomsbury gets $9.3 million from Anthropic in AI copyright settlement",
+   "url": "https://dailypioneer.com/world/harry-potter-publisher-bloomsbury-gets-93-million-from-anthropic-in-ai-copyright-settlement",
+   "outlet": "The Pioneer",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury has received a first payment of £7.2 million (about $9.3 million) from Anthropic as part of the record $1.5 billion copyright settlement over pirated books used to train Claude. The publisher said 14,087 of its titles, including works by J.K. Rowling and Sarah J. Maas, were included in the settlement."
+  },
+  {
+   "headline": "New York Times Sues SpaceX's AI Unit Over Grok",
+   "url": "https://openclassactions.com/news/new-york-times-spacexsi-grok-ai-copyright-lawsuit.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-08",
+   "summary": "Open Class Actions details the New York Times complaint against SpaceX Super Intelligence (the renamed xAI), alleging Grok was trained on millions of Times articles and retrieves paywalled content in real time. The Times also alleges the company stripped copyright management information in violation of the DMCA."
+  },
+  {
+   "headline": "Anthropic Pays Bloomsbury $9.3 Million in Landmark AI Copyright Settlement",
+   "url": "https://www.convergence-now.com/artificial-intelligence/anthropic-pays-bloomsbury-9-3-million-in-landmark-ai-copyright-settlement/",
+   "outlet": "Convergence Now",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury has received an initial £7.2 million (about $9.3 million) from Anthropic, covering 14,087 titles at roughly $3,000 each, with further payments expected as settlement administration continues. The publisher's authors include J.K. Rowling, Sarah J. Maas, Madeline Miller and Susanna Clarke."
+  },
+  {
+   "headline": "The New York Times Sues Elon Musk's SpaceX for Copyright Infringement",
+   "url": "https://sfg.media/en/a/new-york-times-sues-spacex-grok-copyright-infringement/",
+   "outlet": "SFG Media",
+   "published": "2026-12-08",
+   "summary": "The New York Times has sued Elon Musk's SpaceX over alleged copyright infringement involving its Grok chatbot.",
+   "headline_only": true
+  },
+  {
+   "headline": "Anthropic Pays Bloomsbury $9.4 Million in First Payout Over Pirated Books Used to Train Claude",
+   "url": "https://finance.biggo.com/news/89b17d87-5a28-43e0-b14c-8b8befbf1c72",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-08",
+   "summary": "Anthropic paid Bloomsbury £7.2 million (about $9.4 million), the first installment of the record settlement, covering over 14,000 titles including Sarah J. Maas's *A Court of Thorns and Roses* series. Roughly 91% of the 482,000 works named in the suit have been claimed so far."
+  },
+  {
+   "headline": "New York Times Sues Musk's SpaceXSI for Billions, Claiming Grok 'Recites Times Content Verbatim'",
+   "url": "https://www.inkl.com/news/new-york-times-sues-musks-spacexsi-for-billions-claiming-grok-recites-times-content-verbatim",
+   "outlet": "inkl",
+   "published": "2026-12-08",
+   "summary": "The New York Times sued SpaceX Super Intelligence in San Francisco federal court, seeking billions in damages over claims that Grok was trained on millions of its articles without permission and promoted as a news source. The Times alleges Grok \"recites Times content verbatim.\""
+  },
+  {
+   "headline": "Anthropic pays Harry Potter publisher Bloomsbury £7.2 million in AI copyright settlement",
+   "url": "https://www.wionews.com/world/bloomsbury-anthropic-copyright-settlement-harry-potter-publisher-1796725484665",
+   "outlet": "Wion",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury has received an initial £7.2 million ($9.3 million) from Anthropic, covering 14,087 titles at about $3,000 each, with Investec analysts estimating roughly £14 million in total. The settlement, approved in July 2026, is the largest copyright recovery in US history."
+  },
+  {
+   "headline": "Harry Potter publisher gets £7.2m payout from Anthropic in copyright settlement",
+   "url": "https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury confirmed it received £7.2 million from Anthropic's $1.5 billion settlement, with further installments expected. About 91% of the 482,000 works covered have been claimed, and the publisher separately said it has repaid the debt from its Rowman & Littlefield acquisition."
+  },
+  {
+   "headline": "Harry Potter publisher receives first £7.2 million payout from Anthropic's $1.5 billion AI settlement",
+   "url": "https://www.firstpost.com/lifestyle/bloomsbury-anthropic-ai-copyright-settlement-payout-14065204.html",
+   "outlet": "Firstpost",
+   "published": "2026-12-08",
+   "summary": "Bloomsbury has received its first £7.2 million payout from Anthropic's $1.5 billion AI copyright settlement.",
+   "headline_only": true
+  },
+  {
+   "headline": "ContentIn LinkedIn post scheduling",
+   "url": "https://dynamicbusiness.com/ai-tools/contentin-linkedin-post-scheduling.html",
+   "outlet": "Dynamic Business",
+   "published": "2026-12-08",
+   "summary": "ContentIn is an AI ghostwriter for LinkedIn that learns a user's voice from past posts and generates on-brand drafts, schedules publishing via LinkedIn's official API, and provides analytics. Plans start at $39/month, with a Pro tier adding company pages, a Telegram bot, and lead tracking."
+  },
+  {
+   "headline": "In science of writing, why the pen still outperforms the keyboard and AI",
+   "url": "https://360info.org/in-science-of-writing-why-the-pen-still-outperforms-the-keyboard-and-ai/",
+   "outlet": "360info",
+   "published": "2026-12-08",
+   "summary": "Neuroscience research suggests handwriting activates more widespread brain connectivity than typing, and emerging work on AI-assisted writing raises questions about what happens when we outsource too much of the thinking behind text. The piece argues for strategically combining pen, keyboard and AI rather than choosing one."
+  },
+  {
+   "headline": "Study Estimates 2% of Federal Court Opinions Use AI",
+   "url": "https://wisevoter.com/world/us/2026/12/08/princeton-study-federal-court-opinions-ai",
+   "outlet": "Wisevoter",
+   "published": "2026-12-08",
+   "summary": "Princeton researchers estimate about 2% of federal court opinions issued in the first nine months of 2026 show signs of AI-assisted writing, based on the Pangram detector, with none found at the Supreme Court. Flagged opinions quoted sources less often and cited more older and higher-court cases."
+  },
+  {
+   "headline": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
+   "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+   "outlet": "LawSites",
+   "published": "2026-12-08",
+   "summary": "A Princeton study titled \"The Invisible Clerk\" estimates about 2% of federal court opinions in early 2026 show AI-assisted writing, rising to 3.22% of state supreme court opinions. Harvard's Lawrence Lessig argued the problem isn't that judges use AI but that they don't use it enough."
+  },
+  {
+   "headline": "Suno Will Let Creators Show the Human Work in Songs",
+   "url": "https://mediasat.info/en/2026/12/08/suno-will-let-creators-show-the-human-work-in-songs/",
+   "outlet": "Mediasat",
+   "published": "2026-12-08",
+   "summary": "Suno is rolling out Liner Notes — private, shareable links showing the human work behind a song — plus an optional human-authored badge for tracks with a minimum verifiable amount of human creativity. The move follows YouTube's decision to stop paying for fully AI-generated music, which Suno says it supports."
+  },
+  {
+   "headline": "Shelly Palmer: For music, who gets the 'human-authored' badge?",
+   "url": "https://www.sasktoday.ca/opinion/shelly-palmer-for-music-who-gets-the-human-authored-badge-13106232",
+   "outlet": "SaskToday.ca",
+   "published": "2026-12-08",
+   "summary": "Shelly Palmer weighs in on Suno's plan for Liner Notes and a \"human-authored\" badge, questioning where the minimum bar for \"verifiable human creativity\" sits and how it could be verified at scale. He notes streaming platforms have yet to say whether they'll accept Suno's badge as proof a song isn't fully AI-generated."
+  },
+  {
+   "headline": "EXCLUSIVE: Songwriter Sues To Keep Tidal's AI Ban From Sweeping Up His Music",
+   "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
+   "outlet": "AllHipHop",
+   "published": "2026-12-08",
+   "summary": "A songwriter is suing to keep Tidal's ban on AI music from sweeping up his own work.",
+   "headline_only": true
+  },
+  {
+   "headline": "Suno will label songs with real human input. What Liner Notes and the human-authored badge mean",
+   "url": "https://opentools.ai/news/suno-liner-notes-human-authored-badge-ai-music-monetization",
+   "outlet": "OpenTools",
+   "published": "2026-12-08",
+   "summary": "Suno is adding Liner Notes — private, read-only links documenting the human effort behind a song — and an optional human-authored badge, days after YouTube cut payouts for fully AI-generated tracks. Suno hasn't said what Liner Notes will measure or where the badge threshold sits."
+  },
+  {
+   "headline": "Suno users slam the music app's 'audacity' after it supports YouTube's ban on monetization",
+   "url": "https://tech.yahoo.com/ai/deals/articles/suno-users-slam-music-apps-145722671.html",
+   "outlet": "Yahoo Tech",
+   "published": "2026-12-08",
+   "summary": "Suno is facing backlash from users who monetize their creations after the company backed YouTube's decision to exclude fully AI-generated tracks from subscription payouts. CPO Jack Brody said the bar for the new \"human-authored\" badge is low — \"pretty much anything beyond a single one-shot prompt\" counts."
+  },
+  {
+   "headline": "Suno makes a surprising case for human-made music",
+   "url": "https://routenote.com/blog/suno-ai-music-human-creativity/",
+   "outlet": "RouteNote Blog",
+   "published": "2026-12-08",
+   "summary": "Suno has outlined its vision for recognising human creativity in AI-assisted music, arguing platforms should weigh human effort and intent rather than the tools used. It plans Liner Notes and an optional human-authored badge, though how it will measure and verify human input remains unclear."
+  },
+  {
+   "headline": "Suno plans a 'Human-authored' badge as YouTube and Tidal cut AI music",
+   "url": "https://mlq.ai/news/suno-plans-a-human-authored-badge-as-youtube-and-tidal-cut-ai-music/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-08",
+   "summary": "Suno plans to label songs by how much human work went into them, introducing Liner Notes and an optional human-authored badge. More than 80% of Suno tracks are made in custom mode, and the company hasn't explained how it will measure human contribution."
+  },
+  {
+   "headline": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+   "outlet": "The Decoder",
+   "published": "2026-12-08",
+   "summary": "Suno is rolling out Liner Notes and a \"Human-authored\" badge over the coming weeks, but doesn't explain how it actually measures human contribution. The move responds to YouTube cutting fully AI-generated tracks from payouts and Tidal banning them entirely."
+  },
+  {
+   "headline": "Suno Backs YouTube's AI Royalty Cuts & Plans Human-Authored Music Badges",
+   "url": "https://allhiphop.com/news/suno-backs-youtubes-ai-royalty-cuts-plans-human-authored-music-badges/",
+   "outlet": "AllHipHop",
+   "published": "2026-12-08",
+   "summary": "Suno is backing YouTube's decision to cut royalties for fully AI-generated music and planning \"human-authored\" badges for songs with meaningful human input.",
+   "headline_only": true
+  },
+  {
+   "headline": "Suno Introduces New AI Music Label to Highlight Human Creativity",
+   "url": "https://www.analyticsinsight.net/news/suno-introduces-new-ai-music-label-to-highlight-human-creativity",
+   "outlet": "Analytics Insight",
+   "published": "2026-12-08",
+   "summary": "Suno plans to introduce a human-authored badge distinguishing tracks with verifiable human creative input, alongside Liner Notes — private, read-only links describing the human effort behind a song. Success will depend on whether streaming platforms recognize Suno's verification system."
+  },
+  {
+   "headline": "Suno will label music created with human involvement",
+   "url": "https://mezha.ua/en/news/suno-human-made-music-318030/",
+   "outlet": "Mezha",
+   "published": "2026-12-08",
+   "summary": "Suno announced a Human-Authored badge for tracks with verified human contributions, plus Liner Notes showing how much human work went into a track. The company has yet to explain the minimum threshold or how it will verify creators' contributions."
+  },
+  {
+   "headline": "Tidal to Ban Fully AI-Generated Music From Dec. 9",
+   "url": "https://wisevoter.com/world/2026/12/08/tidal-ban-ai-generated-music",
+   "outlet": "Wisevoter",
+   "published": "2026-12-08",
+   "summary": "Tidal will ban fully AI-generated music platform-wide starting December 9, deleting roughly 29 million tracks — about 6.3% of its catalog — after the Guardian reported AI songs circulating without proper labels. The platform says over 43% of tracks uploaded in a recent three-month period were AI-generated."
+  },
+  {
+   "headline": "Whose Language? On Literary Prizes in the Age of AI",
+   "url": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/",
+   "outlet": "Literary Hub",
+   "published": "2026-12-08",
+   "summary": "Literary Hub examines the wave of literary prize-winners accused of AI-generated writing, focusing on Caine Prize winner Simbarashe Steyn Kundizeza, whose award was upheld after a forensic review. The essay notes a pattern in which accused authors — especially those outside the Global North — face disproportionate consequences."
+  }
+ ]
+}

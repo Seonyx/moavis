@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-29",
+ "picks": [
+  {
+   "headline": "Frontier Models De-Anonymize Writing in One Shot",
+   "url": "https://explainx.ai/blog/frontier-models-one-text-author-identification-arxiv-2611-26216-2026",
+   "outlet": "explainx.ai",
+   "published": "2026-11-28",
+   "summary": "New arXiv research finds frontier models can often identify who wrote a single passage — human or AI, which lab produced it, and sometimes the named person — from one text using only a zero-shot prompt, going well beyond binary AI detectors. The paper reports strong lab-attribution accuracy and flags the privacy endgame for pseudonymous writing and blind peer review."
+  },
+  {
+   "headline": "Italian Brainrot copyright denied in Genoa, six ChatGPT prompts are not enough",
+   "url": "https://pasqualepillitteri.it/en/news/37373/italian-brainrot-genoa-court-copyright-six-chatgpt-prompts",
+   "outlet": "pasqualepillitteri.it",
+   "published": "2026-11-28",
+   "summary": "A Genoa court rejected an injunction bid by the creators of several Italian Brainrot characters, ruling that six ChatGPT prompts fell short of proving the human creative contribution copyright requires. It is the first Italian decision applying the new rule on works created with AI."
+  },
+  {
+   "headline": "Don't Sweat the Small Stuff owner sues Anthropic and Meta over AI training",
+   "url": "https://ppc.land/dont-sweat-the-small-stuff-owner-sues-anthropic-and-meta-over-ai-training/",
+   "outlet": "PPC Land",
+   "published": "2026-11-28",
+   "summary": "Carlson LLC, which holds the copyrights to the Don't Sweat the Small Stuff self-help books, sued Anthropic and Meta, alleging both copied the books from pirate websites and scanned print editions to train their AI models without permission or payment. Filed November 19, 2026, the suit comes after Carlson opted out of the $1.5 billion Bartz v. Anthropic settlement."
+  },
+  {
+   "headline": "All Booked Out pushes back against generative AI",
+   "url": "https://timesnewsgroup.com.au/ballarat/living/all-booked-out-pushes-back-against-generative-ai/",
+   "outlet": "Ballarat Times",
+   "published": "2026-11-28",
+   "summary": "Ballarat's All Booked Out market, run by Coven Press, brought together more than 50 authors and book businesses while taking a public stand against generative AI — vetting both works and authors to keep AI-generated material out. Organizers tied the stance to the Australian Society of Authors' \"Not AI's to Take\" campaign on copyright and consent."
+  }
+ ]
+}

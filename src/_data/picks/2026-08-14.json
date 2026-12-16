@@ -1,0 +1,33 @@
+{
+ "date": "2026-08-14",
+ "picks": [
+  {
+   "headline": "Philosophy Journal Publishes Largely AI-Authored Article — On Purpose",
+   "url": "https://dailynous.com/2026/08/13/philosophy-journal-publishes-largely-ai-authored-article-on-purpose-guest-post/",
+   "outlet": "Daily Nous",
+   "published": "2026-08-13",
+   "summary": "*Philosophy & Public Affairs* knowingly published an article written mostly by Claude, with University of Hong Kong philosopher Simon Goldstein supplying the thesis and supervising the LLM \"the way a heavy-handed supervisor writes with a PhD student.\" In a guest post, Goldstein lays out his workflow, argues philosophers should use AI more to discover new truths, and floats the open question of how to credit Claude — as a method, or as a co-author. Editor-in-chief Jason Brennan describes it as an experiment rather than settled policy, noting Wiley's guidelines permit substantial AI use so long as it is disclosed and the human author remains responsible."
+  },
+  {
+   "headline": "This Essay is 10% AI Generated",
+   "url": "https://a16z.com/this-essay-is-10-ai-generated/",
+   "outlet": "Andreessen Horowitz",
+   "published": "2026-08-13",
+   "summary": "An a16z essay reads the \"100% AI generated\" dunk through French Theory, arguing Barthes' \"death of the author\" anticipated the inherent authorship of LLMs while Foucault's \"author-function\" explains why people still police and categorize authorship. The piece traces the tells of AI prose — slightly-off constructions like \"give the pruning logic real attention\" and pushy qualifiers — back to the token-prediction mechanism itself. Its conclusion: the fact that AI-supportive people are the ones sniffing out AI text proves authorship is something readers genuinely want."
+  },
+  {
+   "headline": "10k sign petition demanding legislation on AI firms to disclose training data",
+   "url": "https://www.thebookseller.com/news/10k-sign-petition-demanding-legislation-on-ai-firms-to-disclose-training-data",
+   "outlet": "The Bookseller",
+   "published": "2026-08-13",
+   "summary": "A petition demanding the UK government impose a statutory duty on AI firms to disclose the data used to train their models has passed 10,000 signatures, The Bookseller reports. The campaign presses for transparency over which copyrighted works end up inside large language models — a demand that has become central to the wider creator-rights fight."
+  },
+  {
+   "headline": "WeChat Moments Embraces AI While WeChat Official Accounts Impose AI Restrictions",
+   "url": "https://eu.36kr.com/en/p/3938063414924933",
+   "outlet": "36Kr",
+   "published": "2026-08-14",
+   "summary": "Tencent is beta-testing an AI-assisted writing button in WeChat Moments — generating captions from images and drafting replies — even as WeChat Official Accounts has become the strictest AIGC regulator among Chinese content platforms, requiring labels and imposing traffic restrictions or bans on unlabeled AI content. The contrast captures Tencent's ambivalent posture: encouraging AI in the social feed while cracking down on it in public publishing. The piece also reads Tencent's disciplined, Apple-like approach to AI investment against the all-in bets of Alibaba, Meta, and Google."
+  }
+ ]
+}

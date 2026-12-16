@@ -1,0 +1,226 @@
+{
+ "date": "2026-10-22",
+ "picks": [
+  {
+   "headline": "Publisher Drops Novelist Over AI Traces",
+   "url": "https://www.chosun.com/english/world-en/2026/10/22/R72HLPKK6FFOLAFRSS7RWJKGZU/",
+   "outlet": "The Chosun Daily",
+   "published": "2026-10-21",
+   "summary": "A publisher has dropped a novelist after traces of AI authorship were detected in their novel.",
+   "headline_only": true
+  },
+  {
+   "headline": "Marketers need to bin AI-speak before we all sound the same",
+   "url": "https://www.marketingweek.com/marketers-bin-ai-speak/",
+   "outlet": "Marketing Week",
+   "published": "2026-10-21",
+   "summary": "AI-generated content is flattening corporate language, with Pew Research finding AI-associated vocabulary more than doubled and em dashes appeared about twice as often on English webpages since 2023. LinkedIn reports AI-sounding posts draw 21% less engagement and has added tools to flag and curb AI slop."
+  },
+  {
+   "headline": "AI Authorship in a Party Mouthpiece",
+   "url": "https://chinamediaproject.org/2026/10/21/ai-authorship-in-a-party-mouthpiece/",
+   "outlet": "China Media Project",
+   "published": "2026-10-21",
+   "summary": "Jilin Daily, a Chinese Communist Party newspaper, ran an essay bylined simply \"AI,\" a first for Party press. The piece was part of a competition pitting human submissions against AI-generated work so readers could compare their quality."
+  },
+  {
+   "headline": "Anthropic, music publishers square off on 'fair use' defense in AI copyright case",
+   "url": "https://www.reuters.com/legal/legalindustry/anthropic-music-labels-make-key-arguments-ai-training-case-2026-10-21/",
+   "outlet": "Reuters",
+   "published": "2026-10-21",
+   "summary": "Anthropic and music publishers made key arguments over the \"fair use\" defense in an AI training copyright case.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Copyright Infringement — Chinese Tech Giants Linked to Pirate E-Book Scraping",
+   "url": "https://en.koreadaily.com/ai-copyright-infringement-chinese-tech-giants/",
+   "outlet": "Korea Daily",
+   "published": "2026-10-21",
+   "summary": "Chinese tech giants have been linked to scraping pirated e-books, raising AI copyright infringement concerns.",
+   "headline_only": true
+  },
+  {
+   "headline": "Global media coalition warns against weakening copyright for AI giants",
+   "url": "https://www.theaustralian.com.au/business/media/global-media-coalition-warns-against-weakening-copyright-for-ai-giants/news-story/c47543b1de8e0a96d801f16f36c42421",
+   "outlet": "The Australian",
+   "published": "2026-10-21",
+   "summary": "A global media coalition has warned against weakening copyright protections to benefit AI companies.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI training is fair use, Wired cofounder Kevin Kelly argues in OpenAI copyright case",
+   "url": "https://legal.economictimes.indiatimes.com/news/international/ai-training-is-fair-use-wired-cofounder-kevin-kelly-argues-in-openai-copyright-case/135087389",
+   "outlet": "ETLegalWorld.com",
+   "published": "2026-10-21",
+   "summary": "Wired founding executive editor Kevin Kelly has filed an amicus brief in the consolidated OpenAI copyright litigation arguing that training AI models on copyrighted books is fair use. He contends models do not store works in their original expressive form and that copyright protects expression, not the underlying ideas, warning that restricting training could impede broader creative and scientific advances."
+  },
+  {
+   "headline": "Australian Authors Push AI Copyright Law, 98% Agree",
+   "url": "https://tech-insider.org/au/australian-authors-ai-copyright-law-2026/",
+   "outlet": "Tech Insider",
+   "published": "2026-10-21",
+   "summary": "Australian authors, publishers and novelists including Charlotte Wood, Anna Funder and Markus Zusak appeared before the Joint Select Committee on AI to demand developers disclose training data, seek permission and pay for the work they use. The hearing follows nearly 300 US authors filing a fresh copyright lawsuit against Meta after rejecting an earlier settlement."
+  },
+  {
+   "headline": "South Korea's Kyobo book retailer rejects suspicious 100000-book order amid AI copyright fears",
+   "url": "https://asianews.network/south-koreas-kyobo-book-retailer-rejects-suspicious-100000-book-order-amid-ai-copyright-fears/",
+   "outlet": "Asia News Network",
+   "published": "2026-10-21",
+   "summary": "Kyobo Book Centre rejected a foreign company's order for 100,000 books — one copy of every title, with no specified genres — after failing to verify the end recipient, amid concerns bulk purchases feed AI training data. The Korean Publishers Association plans to survey booksellers and urge stronger copyright legislation."
+  },
+  {
+   "headline": "Anne Carson, Han Kang among Nobel laureates whose pirated works Anthropic used to train AI",
+   "url": "https://www.hani.co.kr/arti/english_edition/e_entertainment/1283497.html",
+   "outlet": "Hankyoreh",
+   "published": "2026-10-21",
+   "summary": "An investigation by the Hankyoreh found that 25 of the 27 Nobel literature laureates since 2000 — including this year's winner Anne Carson and 2024's Han Kang — had works swept up in Anthropic's unauthorized download of some 7 million pirated books to train Claude. The US court's compensation list narrowed eligible titles to roughly 480,000, excluding non-English books, leaving 2.5 million non-English works unresolved."
+  },
+  {
+   "headline": "Publishers Are Fighting Hard Against AI Slop — or Are They?",
+   "url": "https://mindmatters.ai/2026/10/publishers-are-fighting-hard-against-ai-slop-or-are-they/",
+   "outlet": "Mind Matters",
+   "published": "2026-10-21",
+   "summary": "Wired reporting based on anonymous publishing employees claims three of the Big Five publishers are quietly using AI for cover art, cover copy and publicity while suing Meta for copyright infringement. Publishers have also slashed editorial staff, leaving skeleton crews doing double or triple the number of books, which employees say pushes them toward shortcuts."
+  },
+  {
+   "headline": "Authors Guild releases AI best practices for publishers",
+   "url": "https://janefriedman.com/authors-guild-releases-ai-best-practices-for-publishers/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-21",
+   "summary": "The Authors Guild has released AI best practices for publishers, advising that AI detection tools may be used but only transparently and with the author's permission."
+  },
+  {
+   "headline": "The anti-AI writing police are everywhere. What are they looking for?",
+   "url": "https://www.cnn.com/2026/10/21/tech/ai-detectors-pangram-literary-prizes-cec",
+   "outlet": "CNN",
+   "published": "2026-10-21",
+   "summary": "CNN surveys the wave of accusations sweeping the literary world as AI detectors like Pangram flag prize-winning work — most recently Caine Prize winner Simbarashe Kundizeza, who denies using AI. The piece traces a year of scandals, from Hachette canceling \"Shy Girl\" to Jerry Falade losing a $2 million deal, and the contradictory, often biased results from detection tools."
+  },
+  {
+   "headline": "Ursula K. Le Guin Warned About The Future Of Literature Long Before AI Became a Threat",
+   "url": "https://www.timesnownews.com/lifestyle/books/ursula-k-le-guin-warned-about-the-future-of-literature-long-before-ai-became-a-threat-article-156376219",
+   "outlet": "Times Now",
+   "published": "2026-10-21",
+   "summary": "In her 2014 National Book Foundation acceptance speech, Ursula K. Le Guin warned that commercial interests were coming to dictate what writers create and publishers sell, declaring that \"books aren't just commodities.\" The piece argues her warnings speak directly to today's debate as AI-generated stories and promotional material raise questions of creative ownership."
+  },
+  {
+   "headline": "A Caine Prize Winner on African Writing in the AI Era",
+   "url": "https://www.theatlantic.com/books/2026/10/caine-prize-winner-tope-folarin-on-african-writing-and-ai/689098/",
+   "outlet": "The Atlantic",
+   "published": "2026-10-21",
+   "summary": "The Atlantic speaks with Caine Prize winner Tope Folarin about African writing in the age of AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "PressRelease.in Launches AI PR Writer to Simplify Press Release Creation for Businesses",
+   "url": "https://easternherald.com/2026/10/21/pressrelease-in-launches-ai-pr-writer-to-simplify-press-release-creation-for-businesses/",
+   "outlet": "Eastern Herald",
+   "published": "2026-10-21",
+   "summary": "PressRelease.in has launched an AI PR writer tool to simplify press release creation for businesses.",
+   "headline_only": true
+  },
+  {
+   "headline": "France Is Offering a Literary Prize For Books Written With AI",
+   "url": "https://www.timesnownews.com/lifestyle/books/france-is-offering-a-literary-prize-for-books-written-with-ai-article-156376007",
+   "outlet": "Times Now",
+   "published": "2026-10-21",
+   "summary": "The Prix Pascal, announced in October 2026, will invite French-language manuscripts created with AI assistance, requiring authors to submit an original work, a creative concept and a technical dossier detailing the AI models and prompts used. Opening for submissions on November 2, the prize aims to recognize human-machine collaboration that serves a literary purpose, with the winner announced in early December."
+  },
+  {
+   "headline": "French literary award invites submissions of AI-assisted writing",
+   "url": "https://www.firstpost.com/lifestyle/french-literary-award-invites-submissions-of-ai-assisted-writing-14054219.html",
+   "outlet": "Firstpost",
+   "published": "2026-10-21",
+   "summary": "A new French literary award is inviting submissions of AI-assisted writing.",
+   "headline_only": true
+  },
+  {
+   "headline": "Hundreds Sue Meta for Copyright Infringement, Rejecting Class Action Payouts",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101578-hundreds-sue-meta-for-copyright-infringement-rejecting-class-action-payouts.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-10-22",
+   "summary": "Nearly 300 authors, including Jacqueline Winspear and Reyna Grande, filed individual copyright claims against Meta on October 19, alleging it trained AI models on pirated books and scanned physical books without a license. Attorney Kyle Roche represents more than 2,200 authors seeking statutory damages of up to $150,000 per work rather than \"pennies on the dollar\" class settlements."
+  },
+  {
+   "headline": "Bots behaving badly, the latest on AI regulation and investigating Kevin's sloppelganger",
+   "url": "https://www.npr.org/transcripts/nx-s1-6009860",
+   "outlet": "NPR",
+   "published": "2026-10-22",
+   "summary": "Kevin Roose and Casey Newton's Machine Gods podcast investigates a fake AI-generated version of Roose's book on Amazon — his \"sloppelganger\" — alongside the latest on AI regulation. The episode kicks off the pair's new independent show on AI's advance."
+  },
+  {
+   "headline": "HACHETTE AUSTRALIA TELLS AI INQUIRY PERMISSION MUST COME FIRST",
+   "url": "https://www.sydneytimes.net.au/arts-culture/hachette-australia-tells-ai-inquiry-permission-must-come-first/",
+   "outlet": "Sydney Times",
+   "published": "2026-10-21",
+   "summary": "Hachette Australia has told the parliamentary AI inquiry that permission must come first before copyrighted works are used to train AI.",
+   "headline_only": true
+  },
+  {
+   "headline": "UK Society of Authors Withdraws From Ethical AI Charter",
+   "url": "https://lunch.publishersmarketplace.com/2026/10/uk-society-of-authors-withdraws-from-ethical-ai-charter/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-10-21",
+   "summary": "The UK Society of Authors has withdrawn from its newly debuted Ethical AI charter after swift backlash from members who argued there is no way to use AI ethically. CEO Anna Ganley said the withdrawal allows time to listen to members' concerns, with a survey open for further feedback."
+  },
+  {
+   "headline": "New Meta commercial terms might have granted it AI training rights, until it changed course",
+   "url": "https://janefriedman.com/new-meta-commercial-terms-might-have-granted-it-ai-training-rights-until-it-changed-course/",
+   "outlet": "Jane Friedman",
+   "published": "2026-10-21",
+   "summary": "After publisher outcry, Meta modified its commercial terms to remove the word \"train\" from permitted uses, which had appeared to grant it AI training rights over content."
+  },
+  {
+   "headline": "Australian authors fight the watering down of copyright law for AI",
+   "url": "https://www.artshub.com.au/news/news/australian-authors-fight-the-watering-down-of-copyright-law-for-ai-2877742/",
+   "outlet": "ArtsHub Australia",
+   "published": "2026-10-22",
+   "summary": "Authors Anna Funder, Charlotte Wood and Markus Zusak joined publishers at a Joint Select Committee on AI hearing in Sydney to oppose any watering down of copyright law in favour of big tech. Wood told the committee that AI companies claiming licensing is impossible \"are lying to you,\" while Funder urged them to make licensing deals like everyone else."
+  },
+  {
+   "headline": "Who Owns AI-Generated Content: Images, Videos, Music and Articles",
+   "url": "https://editorialge.com/who-owns-ai-generated-content/",
+   "outlet": "Editorialge",
+   "published": "2026-10-21",
+   "summary": "There is no universal answer to who owns AI-generated content: a tool's terms may grant you usage rights without conveying copyright, and protection depends on how much human creative input each country's law recognizes. The piece walks through the US Copyright Office's 2025 guidance, EU case law and the UK's distinct computer-generated works provision."
+  },
+  {
+   "headline": "Pangram, a three-year-old AI-detection startup, has become the referee of publishing's AI scandals",
+   "url": "https://app.dealroom.co/news/note/pangram-a-three-year-old-ai-detection-startup-has-become-the-referee-of-publishing-s-ai-scandals",
+   "outlet": "Dealroom",
+   "published": "2026-10-21",
+   "summary": "A profile of Pangram, the three-year-old AI-detection startup that has become the de facto referee of publishing's AI scandals.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-Generated Music and the Future of Creativity Discussed at Billboard Latin Music Week",
+   "url": "https://www.billboard.com/pro/ai-music-protect-human-creators-billboard-latin-music-week/",
+   "outlet": "Billboard",
+   "published": "2026-10-22",
+   "summary": "At Billboard Latin Music Week, SGAE director general Cristina Perpiñá-Robert voiced concern that AI could \"completely replace\" human creators, calling for regulation that protects creators from being excluded from the business model. Panelist Pierre Hachar Jr. countered that most of his clients already use AI, arguing technology historically expands creativity rather than ending it."
+  },
+  {
+   "headline": "Society of Authors withdraws from Ethical AI Charter after member backlash",
+   "url": "https://www.thebookseller.com/news/society-of-authors-withdraws-from-ethical-ai-charter-after-member-backlash",
+   "outlet": "The Bookseller",
+   "published": "2026-10-21",
+   "summary": "The Society of Authors has withdrawn from its Ethical AI Charter after member backlash.",
+   "headline_only": true
+  },
+  {
+   "headline": "UK Society of Authors withdraws from Ethical AI charter; new French prize for manuscripts written using AI",
+   "url": "https://www.booksandpublishing.com.au/articles/2026/10/22/342968/uk-society-of-authors-withdraws-from-ethical-ai-charter-new-french-prize-for-manuscripts-written-using-ai/",
+   "outlet": "Books+Publishing",
+   "published": "2026-10-21",
+   "summary": "The UK Society of Authors has withdrawn from the Ethical AI Charter it launched last week with international organisations including the Australian Society of Authors, while a new French prize will recognize manuscripts written using AI."
+  },
+  {
+   "headline": "Australian authors demand protection against AI threat",
+   "url": "https://www.theaustralian.com.au/culture/australian-authors-demand-protections-against-ai-threat/news-story/2d5768927212c610331cb381772d3c89",
+   "outlet": "The Australian",
+   "published": "2026-10-21",
+   "summary": "Australian authors have demanded protections against the threat AI poses to their livelihoods.",
+   "headline_only": true
+  }
+ ]
+}
