@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-17",
+ "picks": [
+  {
+   "headline": "Quake's 'Picasso principle' sets AI authorship test in Cell",
+   "url": "https://aiweekly.co/alerts/quakes-picasso-principle-sets-ai-authorship-test-in-cell",
+   "outlet": "AI Weekly",
+   "published": "2026-12-16",
+   "summary": "Stephen Quake proposes a \"Picasso principle\" for claiming authorship of AI-assisted science: execution may be delegated freely, but search and selection may not. He argues an author must have performed the search, been able to catch errors, and tested the result experimentally. The essay was itself drafted with Claude.ai and disclosed as such."
+  },
+  {
+   "headline": "A Third of Webpages Published Since ChatGPT Now Show Signs of AI Writing",
+   "url": "https://runtimewire.com/article/pew-a-third-of-new-webpages-show-ai-writing-signals",
+   "outlet": "RuntimeWire",
+   "published": "2026-12-16",
+   "summary": "A Pew Research analysis finds more than a third of webpages published since ChatGPT's late-2022 launch show language patterns associated with AI writing. The finding, part of Pew's year-end roundup, suggests machine-written text has become a baseline feature of the open web."
+  },
+  {
+   "headline": "Woongjin Sold the Books. Kyobo Walked Away. What 414,000 Korean Books Reveal",
+   "url": "https://www.newsspace.kr/news/article.html?no=17441",
+   "outlet": "News Space",
+   "published": "2026-12-16",
+   "summary": "An analysis of trade records shows South Korean distributor Woongjin Booxen shipped roughly 165.69 metric tons of Korean-language books — an estimated 414,000 volumes — through a procurement channel reportedly tied to Anthropic. The shipments have reignited debate over who should capture the economic value of South Korea's intellectual heritage as AI firms convert books into training data."
+  },
+  {
+   "headline": "Who's writing The Wall Street Journal's op-eds?",
+   "url": "https://www.theargumentmag.com/p/whos-writing-the-wall-street-journals",
+   "outlet": "The Argument",
+   "published": "2026-12-16",
+   "summary": "GPTZero analyzed 13,743 opinion pieces across six major outlets and found AI writing in all of them, with nearly 1 in 4 Wall Street Journal guest op-eds now AI-generated. Staff columns were flagged at near-zero rates, while roughly a fifth of guest columns at outlets like The Economist and the Journal showed AI authorship."
+  },
+  {
+   "headline": "The Literary Industry Is Destroying Its Own Credibility",
+   "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+   "outlet": "The Atlantic",
+   "published": "2026-12-16",
+   "summary": "An Atlantic essay argues the literary industry is destroying its own credibility amid the Pangram AI-detection controversy.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI-assisted, journalist-approved: Rethinking authorship in the era of AI",
+   "url": "https://www.editorandpublisher.com/stories/ai-assisted-journalist-approved-rethinking-authorship-in-the-era-of-ai,264963",
+   "outlet": "Editor and Publisher",
+   "published": "2026-12-16",
+   "summary": "A columnist lays out his AI-assisted workflow — research, red-teaming, interviews, fact-checking — and argues the right test of authorship isn't whether a machine touched the work but who started it, approved each gate, and stands behind the result. He answers \"yes, this column uses AI,\" while noting EU Article 50 now requires disclosure for AI-generated text on matters of public interest."
+  },
+  {
+   "headline": "Should Libraries Stock AI-Written Books? Inside the Digital Future of Rutherford County Libraries",
+   "url": "https://www.wgnsradio.com/article/102537/should-libraries-stock-ai-written-books-inside-the-digital-future-of-rutherford-county-libraries",
+   "outlet": "WGNS Radio",
+   "published": "2026-12-16",
+   "summary": "Rutherford County library leaders discuss whether local libraries should stock AI-written books, and how selectors distinguish books created with minor AI assistance from those written entirely by artificial intelligence. The conversation also covers one-on-one tech help for patrons and upcoming classes on both using and avoiding AI."
+  },
+  {
+   "headline": "Geulhangari AI translator scandal exposes publishing ethics crisis",
+   "url": "https://www.koreajoongangdaily.com/opinion/a-publishers-lies-and-ethics-in-the-ai-age/13026490",
+   "outlet": "Korea JoongAng Daily",
+   "published": "2026-12-16",
+   "summary": "The Geulhangari scandal, in which a Korean humanities publisher released an AI-translated book under a fictitious translator's name, has deepened distrust across the publishing industry. A JoongAng Ilbo editor argues the episode shows why honesty and trust — not fabricated pseudonyms — must guide publishing in the AI era."
+  },
+  {
+   "headline": "Authors Get New Anthropic Payouts As Some Presses Waive Their Cut",
+   "url": "https://www.selfemployed.com/news/anthropic-settlement-payments-authors-publishers-waive-share-2026/",
+   "outlet": "Self Employed",
+   "published": "2026-12-16",
+   "summary": "Authors are due a new round of checks from the $1.5 billion Anthropic copyright settlement (Bartz v. Anthropic), covering about 70% of each paid claim. Some publishers — including Columbia Global Reports, She Writes Press and Wizards of the Coast — are waiving their half, effectively doubling payouts for authors, with the final 30% expected in early 2027."
+  },
+  {
+   "headline": "Disclosure is not enough – What an AI-use statement cannot tell readers",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2026/12/16/disclosure-is-not-enough-what-an-ai-use-statement-cannot-tell-readers/",
+   "outlet": "LSE Impact",
+   "published": "2026-12-16",
+   "summary": "Karl Patrick R. Mendoza argues AI-use disclosures reduce the many ways of writing with AI to a simple yes or no, and that readers need to know how authors understand and justify their AI use, not merely whether a tool was used. Drawing on his own writing with ChatGPT, he proposes a model for AI disclosures that accounts for responsibility claim by claim."
+  },
+  {
+   "headline": "When eloquence becomes suspicious: The human intellect in the age of AI",
+   "url": "https://dailynews.co.tz/when-eloquence-becomes-suspicious-the-human-intellect-in-the-age-of-ai/",
+   "outlet": "Daily News",
+   "published": "2026-12-16",
+   "summary": "A Tanzanian literature graduate and journalist reflects on how eloquence has come to be treated as evidence of AI, leaving accomplished writers accused of using machines. He warns against a society that greets intellectual excellence with suspicion, arguing AI did not invent eloquence or imagination — it draws on human creative work."
+  }
+ ]
+}
