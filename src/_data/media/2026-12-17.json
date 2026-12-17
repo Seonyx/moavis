@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "videos": [
+  {
+   "title": "What happens when ChatGPT helps write its own AI disclosure?",
+   "transcript": [
+    "A university lecturer in the Philippines found out.",
+    "ChatGPT helped him draft the note explaining how he'd used AI in his work.",
+    "The draft called it an editorial helper, but his own records showed it had suggested arguments, and whole passages.",
+    "While accurate on paper, this is misleading in practice.",
+    "His point is that a yes or no label tells readers very little.",
+    "The better question is whether the writer can stand behind every claim, and fix it when it's wrong.",
+    "That's the test I'd use too.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-17-lse-3a3fa7e5.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-17-lse-8ce378c5.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}
