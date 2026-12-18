@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-18",
+ "videos": [
+  {
+   "title": "Can a font stop AI from reading your writing?",
+   "transcript": [
+    "RMIT University in Melbourne thinks it can help. Its font is called Sans AI.",
+    "On screen, your words look normal. Underneath, every letter is swapped for a random code. So a bot that copies the page gets gibberish.",
+    "Here's the catch. The university's own page says it doesn't work with screen readers yet. Those are the tools many blind people use to read the web.",
+    "And a screenshot still gives the words away.",
+    "So for now, it keeps out the reader who needs help. And it lets the screenshot in.",
+    "Follow for more daily news on AI and writing."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-18-rmit-9f5a95a3.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-18-rmit-22413277.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 31
+  }
+ ]
+}
