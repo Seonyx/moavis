@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-18",
+ "picks": [
+  {
+   "headline": "Delphos Studio Lets Music Creators Train Private AI Models",
+   "url": "https://neonmusic.co.uk/delphos-studio-private-ai-music-models",
+   "outlet": "Neon Music",
+   "published": "2026-12-17",
+   "summary": "Delphos Studio, launched in London by the Anglo-Ukrainian music tech company Delphos, lets composers, songwriters and producers train private AI models called \"Soundworlds\" on music they control. Users feed in reference MIDI files to generate arrangements and variations in their own style, and Delphos says creators keep copyright and owe no royalties."
+  },
+  {
+   "headline": "Pew estimates nearly 10% of English-language .com pages are AI-written",
+   "url": "https://cryptobriefing.com/pew-ai-generated-com-pages-10-percent/",
+   "outlet": "Crypto Briefing",
+   "published": "2026-12-17",
+   "summary": "Pew Research Center estimates AI now writes or heavily edits nearly 10% of English-language .com pages, up from about 1% before ChatGPT, based on roughly 490,000 pages from the Common Crawl archive scored with Pangram's detector. Among pages published after late 2022, the detectable AI share climbs to 35%."
+  },
+  {
+   "headline": "The human element: Drawing the line between art and artificiality",
+   "url": "https://gowlingwlg.com/en-ca/insights-resources/articles/2026/drawing-the-line-between-art-and-artificiality",
+   "outlet": "Gowling WLG",
+   "published": "2026-12-17",
+   "summary": "Gowling WLG surveys how much human involvement is required before AI-assisted work earns copyright protection, noting South Korea's KOMCA briefly reversed its AI ban before backlash forced it back to zero tolerance, and Australia's ARIA now bars songs that aren't \"substantially human-made\" from its charts."
+  },
+  {
+   "headline": "Harvard conference participants debate when AI-assisted music needs a label",
+   "url": "https://superpowerdaily.com/posts/harvard-conference-participants-debate-when-ai-assisted-music-needs-a-label",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-17",
+   "summary": "At Harvard's Signal or Noise 3.0, musicians and technologists debated when AI-assisted songs should carry a disclosure label, with Tim Quirk proposing a \"more AI than human\" threshold. Musicians also pressed for clearer disclosure about whether their work trains song generators, linking transparency to compensation."
+  },
+  {
+   "headline": "The law needs to protect both AI innovation and human knowledge",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+   "outlet": "the Guardian",
+   "published": "2026-12-17",
+   "summary": "The Wikimedia Foundation's general counsel argues that AI copyright battles shouldn't be resolved with an all-or-nothing fair use framework, urging a more specific approach that protects the contributors who make reliable knowledge possible while still enabling AI innovation. Wikipedia — one of the highest-quality datasets used to train LLMs — sits at the heart of the debate."
+  },
+  {
+   "headline": "The End of Anna's Archive",
+   "url": "https://vocal.media/journal/the-end-of-annas-archive",
+   "outlet": "Vocal Media",
+   "published": "2026-12-17",
+   "summary": "Anna's Archive, the search engine for books and papers that enabled bulk torrent duplication, replaced its front page with a farewell on December 16 after losing access to its servers and most donated funds, with no party claiming responsibility for the shutdown. Its collections have also surfaced in AI copyright litigation, where Meta obtained books from Anna's Archive via BitTorrent."
+  },
+  {
+   "headline": "Databricks, MosaicML AI Book Lawsuit Heads to Key Hearing",
+   "url": "https://openclassactions.com/lawsuits/databricks-mosaic-llm-ai-copyright-class-action-lawsuit.php",
+   "outlet": "Open Class Actions",
+   "published": "2026-12-17",
+   "summary": "A class action alleging Databricks and MosaicML copied books to train AI models heads to a December 18 hearing on summary judgment, with the central question being whether the alleged copying is fair use. No settlement or judgment exists yet, and no class has been certified."
+  },
+  {
+   "headline": "Trump Gets to Pick the Copyright Chief, Ending 129-Year Rule",
+   "url": "https://fourweekmba.com/ai-trump-gets-to-pick-the-copyright-chief-ending-129-year-rule/",
+   "outlet": "FourWeekMBA",
+   "published": "2026-12-17",
+   "summary": "Trump gains the power to pick the Copyright Office chief, ending a 129-year arrangement, in the latest turn of the stopgap funding fight over AI and copyright.",
+   "headline_only": true
+  },
+  {
+   "headline": "Meta planned to destroy 20M books for AI?",
+   "url": "https://www.youtube.com/watch?v=GtmZDC6h1U0",
+   "outlet": "YouTube",
+   "published": "2026-12-17",
+   "summary": "A short video revisits the claim that Meta planned to destroy 20 million books for AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "McClatchy Is Forcing AI on Its Reporters. These Top-Down Mandates Rarely Work",
+   "url": "https://www.mediaite.com/media/news/mcclatchy-is-forcing-ai-on-its-reporters-these-top-down-mandates-rarely-work/",
+   "outlet": "Mediaite",
+   "published": "2026-12-17",
+   "summary": "McClatchy ordered reporters at five Idaho and Washington papers to use the company's in-house AI tool at least weekly to generate short summary stories, threatening discipline \"up to and including termination.\" Unions say their 2026 contracts give reporters discretion over AI use, calling the mandate a breach."
+  },
+  {
+   "headline": "What Makes an Effective AI Humanizer? Natural Writing in 2027",
+   "url": "https://www.technology.org/2026/12/17/effective-ai-humanizer/",
+   "outlet": "Technology Org",
+   "published": "2026-12-17",
+   "summary": "The piece diagnoses why raw LLM drafts read as stiff — uniform sentence length, safe corporate phrasing, and predictable transitions — and argues effective humanizers operate at the sentence-structure level rather than simple synonym-swapping. It positions tools like AIHumanize.io as a way to keep AI drafting speed while restoring natural cadence and readability."
+  },
+  {
+   "headline": "\"Human-led\" will have to mean something",
+   "url": "https://www.niemanlab.org/2026/12/human-led-will-have-to-mean-something/",
+   "outlet": "Nieman Lab",
+   "published": "2026-12-17",
+   "summary": "Nieman Lab's year-ahead prediction argues \"human-led\" will have to mean something concrete in 2027 as newsrooms adopt AI detectors and gather clearer audience data. The author notes an AI-written debut novel became a bestseller in France this fall, and a study of more than 14,000 self-published novels found AI-heavy titles taking a growing share of sales and rankings."
+  },
+  {
+   "headline": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+   "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+   "outlet": "EdSurge",
+   "published": "2026-12-17",
+   "summary": "The piece argues reading and writing assignments were always proxies for building critical thinking and creativity, and that AI's ubiquity means those assignments must evolve at the pace of technology. It cites findings that AI-assisted writing shows better vocabulary but less genuine creativity, and that heavy AI use correlates with declines in critical thinking."
+  },
+  {
+   "headline": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more",
+   "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
+   "outlet": "Music Business Worldwide",
+   "published": "2026-12-17",
+   "summary": "Alabama songwriter Mark Douglas Grissom is suing the RIAA, Suno, YouTube, Tidal and other defendants for $180 million in antitrust damages, claiming the industry's voluntary AI-labeling system brands his human-written songs — whose vocals and instrumentation he generated with Suno — as purely machine-made. A judge struck his complaint and ordered a shorter version by December 30."
+  },
+  {
+   "headline": "Jang Kiha sees human music's value beyond the charts after AI-assisted hit wins",
+   "url": "https://superpowerdaily.com/posts/jang-kiha-sees-human-music-s-value-beyond-the-charts-after-ai-assisted-hit-wins",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-17",
+   "summary": "Korean singer Jang Kiha says he isn't worried that the AI-assisted MEOMURU hit topped the charts, arguing human music's value lies in personal expression rather than rankings. The track — human-written lyrics and planning with Suno-generated melody and vocals — became the first AI-assisted song to top Melon's Top 100, but isn't registered with KOMCA and earns no songwriting royalties, leaving copyright and eligibility questions open."
+  },
+  {
+   "headline": "Suno plans a 'human-authored' badge — but the bar is unclear",
+   "url": "https://digg.com/tech/ixkr0v3i",
+   "outlet": "Digg",
+   "published": "2026-12-17",
+   "summary": "Suno plans an optional \"human-authored\" badge and shareable Liner Notes documenting the human effort behind songs, but hasn't specified the badge's minimum creativity threshold. The move follows Suno backing, in spirit, YouTube's exclusion of fully AI-generated music from subscription payouts, with some users threatening to quit."
+  },
+  {
+   "headline": "Suno \"Stands at the Center to Link Both Sides\": AI Music Also Needs to Disclose Its \"Human...\"",
+   "url": "https://eu.36kr.com/en/p/4115068903376640",
+   "outlet": "36Kr",
+   "published": "2026-12-17",
+   "summary": "Suno's response to YouTube excluding AI-generated music from subscription revenue — with CEO Mikey Shulman agreeing \"with the spirit\" of the decision — drew backlash from AI music creators who felt abandoned. The company's upcoming Liner Notes and Human-authored Badge features have deepened questions over whether it's protecting human musicians or chasing a commercial compromise."
+  },
+  {
+   "headline": "RMIT University launches tool to trick AI as Aussie creatives rally against 'off-leash tech oligarchs'",
+   "url": "https://www.news.com.au/technology/innovation/rmit-university-launches-tool-to-trick-ai-as-aussie-creatives-rally-against-offleash-tech-oligarchs/news-story/001baf11e24d8037cf7b0f2e1e2bb6e6",
+   "outlet": "news.com.au",
+   "published": "2026-12-17",
+   "summary": "RMIT University has launched a tool designed to trick AI, as Australian creatives rally against what they call \"off-leash tech oligarchs.\"",
+   "headline_only": true
+  }
+ ]
+}
