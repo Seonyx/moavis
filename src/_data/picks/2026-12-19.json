@@ -130,6 +130,34 @@
    "published": "2026-12-18",
    "summary": "The Society of Authors is calling on the UK government to urgently outline its plan for protecting creators' rights.",
    "headline_only": true
+  },
+  {
+   "headline": "The Top 10 Bookselling Stories of 2026",
+   "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/bookselling/article/102047-the-top-10-bookselling-stories-of-2026.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-12-18",
+   "summary": "Publishers Weekly's year-end roundup of the top 10 bookselling stories of 2026 describes a banner year for indie bookstores, whose numbers swelled as niche stores took off, while booksellers also contended with supply-chain disruptions, shipping delays, AI-generated books, and the second Trump administration. Among the notable stories: Barnes & Noble CEO James Daunt had to clarify the chain's position on AI-generated books after a Today show interview appeared to endorse selling them."
+  },
+  {
+   "headline": "Claims Faster Than Verification: AI-Authored ECC Cryptanalysis",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-authored-ecc-cryptanalysis-trust-shock/",
+   "outlet": "Cloud Security Alliance",
+   "published": "2026-12-18",
+   "summary": "A Tsinghua postdoctoral researcher posted a 37-page preprint claiming a new classical algorithm for the elliptic curve discrete logarithm problem, describing the paper as \"primarily AI-generated\" with OpenAI Codex and stating no part has yet been both checked and understood by a human. The Cloud Security Alliance calls the result a \"cryptographic trust shock,\" in which credible-looking, AI-authored claims about the security of deployed cryptography arrive faster than qualified humans can review them."
+  },
+  {
+   "headline": "No Copyright, No Takedown: The Hidden Brand Enforcement Risk of AI-Generated Images",
+   "url": "https://www.jdsupra.com/legalnews/no-copyright-no-takedown-the-hidden-6193848/",
+   "outlet": "JD Supra",
+   "published": "2026-12-18",
+   "summary": "Businesses relying on AI-generated imagery may be inadvertently sacrificing their ability to issue DMCA takedown notices, since images generated entirely by AI lack the human authorship required for copyright protection. The article traces the line from Thaler v. Perlmutter through the Copyright Office's 2025 report, noting that prompt-only outputs are generally not copyrightable, while AI-assisted works with sufficient human creativity qualify only for their human-authored elements."
+  },
+  {
+   "headline": "Wonder and Vice Schedule AI-Assisted Animated Comedy for YouTube",
+   "url": "https://streamlinefeed.co.ke/news/london-ai-studio-wonder-debuts-animated-comedy-with-vice",
+   "outlet": "Streamline",
+   "published": "2026-12-18",
+   "summary": "London-based Wonder Studios has scheduled its first AI-assisted animated comedy with Vice Studios for YouTube, pairing human writers and voice actors with AI animation to cut production costs while protecting intellectual property. The five-minute holiday special Best Budz, created by Grammy-nominated songwriter Ahmad \"Belly\" Balshe and directed by Celebrity Deathmatch creator Eric Fogel, precedes a planned 2027 series, with the production deliberately dividing human-authored scripts, music and voices from machine-generated imagery."
   }
  ]
 }
