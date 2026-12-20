@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "title": "What happens to the news when reporters let AI help write it?",
+   "transcript": [
+    "Researchers in Canada and Hong Kong studied more than a million news articles from South Korea.",
+    "The stories written with AI help went out faster but they also cited fewer sources. The ones that vanished most were primary sources; the original documents and the people involved.",
+    "The researchers think the AI narrows what it finds, and the reporter stops digging past it.",
+    "That's the part that bothers me. The time a tool saves you is supposed to go on checking its work.",
+    "Here, it seems to have gone on publishing sooner.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-20-ssrn-d94a5fe3.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-20-ssrn-19d2ff11.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}
