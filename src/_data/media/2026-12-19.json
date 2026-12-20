@@ -17,6 +17,21 @@
    "width": 720,
    "height": 1280,
    "seconds": 31
+  },
+  {
+   "title": "Who gets to read your conversations with an AI?",
+   "transcript": [
+    "In Australia, the tax office says it can ask for them. Talk to a lawyer, and that's protected, but talk to a chatbot and it isn't.",
+    "That matters, because AI gives ordinary people power. A stroke survivor in Melbourne argued his own case against a government agency, with ChatGPT and an AI clone of his old voice, and won.",
+    "A bill in Congress would put ID checks on some AI downloads.",
+    "I say keep the right to run your own. If it lives on your computer, no company holds your chats.",
+    "The full argument is on my blog, at https://moavis.nexus."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-19-blog-6b671254.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-19-blog-a8dde58b.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 32
   }
  ]
 }

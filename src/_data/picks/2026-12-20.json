@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-20",
+ "picks": [
+  {
+   "headline": "AI-Assisted Writing Buys Speed but Loses Depth: Study Finds Publishing 7.6% Faster with Fewer Sources",
+   "url": "https://finance.biggo.com/news/2bfcacb6-a453-4dbd-aba1-ef87bf09997e",
+   "outlet": "BigGo Finance",
+   "published": "2026-12-19",
+   "summary": "A University of British Columbia study in MIS Quarterly found journalists using LLMs like ChatGPT and Claude published 7.6% faster but cited 6% fewer sources, with reader likes and comments down 17.3% and 23.2%. Researchers attribute the shallower sourcing to \"metacognitive laziness\" — once AI handles the legwork, journalists verify and cross-check less."
+  },
+  {
+   "headline": "Notion AI Features 2027: Uses, Pricing, and G2 Review Insights",
+   "url": "https://learn.g2.com/notion-ai-features",
+   "outlet": "G2",
+   "published": "2026-12-19",
+   "summary": "G2's guide to Notion AI in 2027 walks through drafting and editing text, workspace search, meeting notes, and database autofill, drawing on reviewer feedback from December 2025–2026. Reviewers value cross-tool search and content drafting but note outputs can feel generic and often need re-prompting."
+  },
+  {
+   "headline": "Explaining the Changes to the Copyright Office: What Authors Should Know",
+   "url": "https://authorsguild.org/news/explaining-the-changes-to-the-copyright-office-what-authors-should-know/",
+   "outlet": "The Authors Guild",
+   "published": "2026-12-19",
+   "summary": "The Authors Guild unpacks the Legislative Branch Agencies Clarification Act, tucked into the December 11 continuing resolution, which makes the Register of Copyrights a presidential appointee while shifting the Librarian of Congress to a congressional appointment. The post addresses concerns that the change hands the president control of copyright policy and its AI agenda, arguing some fears are justified but others overstated."
+  },
+  {
+   "headline": "iHeart Promised \"Guaranteed Human.\" Suno Is About to Test What That Means",
+   "url": "https://www.radioworld.com/columns-and-views/guest-commentaries/iheart-promised-guaranteed-human-suno-is-about-to-test-what-that-means",
+   "outlet": "Radio World",
+   "published": "2026-12-19",
+   "summary": "Suno will hand out \"human-authored\" badges to songs meeting a still-undefined \"minimum verifiable amount of human creativity,\" after YouTube cut fully AI tracks from payouts and iHeartMedia's \"Guaranteed Human\" pledge. The piece argues none of these efforts yet produces a real audit trail — and Suno's standard, where a second typed prompt counts as authorship, blurs the line between prompt-writing and craft."
+  }
+ ]
+}
