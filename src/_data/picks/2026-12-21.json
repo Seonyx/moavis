@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-21",
+ "picks": [
+  {
+   "headline": "Professor: 96% of Jinwoo Lee's Bestseller \"Brain Axel\" Was AI-Generated",
+   "url": "https://www.mk.co.kr/en/society/12238858",
+   "outlet": "매일경제",
+   "published": "2026-12-20",
+   "summary": "An SBS investigation into the late Jinwoo Lee, a perfect LEET scorer, found that AI-detection programs flagged 96% of his bestselling self-help book \"Brain Axel\" as AI-generated — and 100% for its Q&A section. A publishing freelancer said Lee had asked for \"the strange AI writing style\" to be changed into something with a human touch, and industry figures described financial losses after Lee rushed a revised edition within a month."
+  },
+  {
+   "headline": "Anna's Archive Shutdown Sparks Copyright Debate",
+   "url": "https://technosports.co.in/annas-archive-shutdown-enforcement-action/",
+   "outlet": "TechnoSports Media Group",
+   "published": "2026-12-20",
+   "summary": "Anna's Archive, one of the largest search engines for pirated books and shadow libraries, was taken offline after a December 17 enforcement action. The takedown has reignited the debate over whether AI companies face a looser copyright standard than individuals, even as they battle mounting legal claims over training data."
+  },
+  {
+   "headline": "AI Copyright & Training-Data Lawsuits Tracker 2026",
+   "url": "https://aifundingtracker.com/ai-copyright-lawsuits-tracker/",
+   "outlet": "AI Funding Tracker",
+   "published": "2026-12-20",
+   "summary": "An interactive tracker catalogs the major author lawsuits against AI firms over training data, including the $1.5 billion Anthropic settlement whose first distributions reportedly reached authors in mid-December 2026. It also covers pending summary-judgment motions in the Databricks and Meta cases."
+  },
+  {
+   "headline": "Please Make the AI Writing Feel More Human: A Full Analysis of Jinwoo Lee's \"Brain Axel\"",
+   "url": "https://en.fnnews.com/news/202612211033458465",
+   "outlet": "Financial News",
+   "published": "2026-12-21",
+   "summary": "A Financial News analysis reports an AI-detection program found 96% of Jinwoo Lee's \"Brain Axel\" to be AI-generated — 100% for the Q&A section — with publishing figures testifying Lee asked for the AI style to be rewritten to \"feel more human.\" Lee pushed a revised edition within a month, leaving publishers with unsold stock and unpaid production costs."
+  },
+  {
+   "headline": "Book by Perfect-Score LEET Taker Scores 96% on AI-Detection Test, Q&A Section Hits 100%",
+   "url": "https://mbiz.heraldcorp.com/article/10975678",
+   "outlet": "The Herald Business",
+   "published": "2026-12-21",
+   "summary": "SBS's investigative program reported that an AI-detection analysis of the late Jinwoo Lee's self-help book \"Brain Axel\" returned 96% for the full text and 100% for the Q&A section. A publishing freelancer testified that Lee had asked for the \"weird AI writing style\" to be changed to \"sound more human.\""
+  },
+  {
+   "headline": "\"Make the AI Writing Style Feel More Human\": Book by Deceased Perfect LEET Scorer Found 96% AI-Generated",
+   "url": "https://www.asiae.co.kr/en/article/social-general/2026122108460784843",
+   "outlet": "The Asia Business Daily",
+   "published": "2026-12-21",
+   "summary": "An analysis of \"Brain Axel\" by the late Lee Jinwoo, a perfect LEET scorer who died in November amid AI-cheating allegations, found 96% of the text likely AI-generated. The piece adds that 17 buyers filed — then withdrew — a lawsuit, and publishers described printing 10,000 extra copies for a revised edition that appeared within a month."
+  },
+  {
+   "headline": "Exploring the Validity and Usability of AI-Assisted Writing Analytics for Formative Assessment",
+   "url": "https://www.sciencedirect.com/science/article/pii/S266655732600114X",
+   "outlet": "ScienceDirect",
+   "published": "2026-12-20",
+   "summary": "A peer-reviewed study examining whether AI-assisted writing analytics are valid and usable for formative assessment.",
+   "headline_only": true
+  },
+  {
+   "headline": "A Penny for Your Prompt",
+   "url": "https://dailynews.lk/2026/12/21/features/1058378/a-penny-for-your-prompt/",
+   "outlet": "DailyNews",
+   "published": "2026-12-20",
+   "summary": "A feature laying out a five-stage taxonomy for writing with AI, from fully synthetic output through heavy reconstruction to light proofreading.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI to Take the World Literary Scene by Storm in 2026",
+   "url": "https://www.vietnam.vn/en/ai-gay-bao-van-dan-the-gioi-2026-meta-google-bi-kien-sach-bi-thu-hoi-giai-thuong-vuong-tranh-cai",
+   "outlet": "vietnam.vn",
+   "published": "2026-12-20",
+   "summary": "A year-end roundup of AI's impact on literature in 2026, spanning publisher lawsuits against Meta and Google over training data, the recall of AI-flagged books, and prize controversies. It notes Hachette halting Mia Ballard's \"Shy Girl\" and several literary awards facing machine-written suspicions."
+  }
+ ]
+}
