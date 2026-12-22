@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-22",
+ "picks": [
+  {
+   "headline": "I Spent Three Months Investigating Pangram and Built My Own AI Detector",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "outlet": "XDA",
+   "published": "2026-12-21",
+   "summary": "A three-month investigation into the AI-detection tool Pangram found its advertised 1-in-10,000 false-positive rate does not hold up: the author's own articles were repeatedly flagged as AI-generated, and trivial edits such as changing a year or an apostrophe flipped the verdicts. Building detectors from Pangram's published methodology, the author showed an 806-word text copied directly from ChatGPT could be scored 100% human-written with high confidence, raising serious questions about using AI detectors in high-stakes settings."
+  },
+  {
+   "headline": "McDonaldisation of Creativity",
+   "url": "https://www.clearias.com/mcdonaldisation-of-creativity/",
+   "outlet": "ClearIAS",
+   "published": "2026-12-21",
+   "summary": "ClearIAS examines the \"McDonaldisation of creativity\" — how generative AI pushes creative work toward speed, efficiency, predictability and volume at the expense of human imagination and individual expression. The piece weighs concerns that mass-produced, standardised AI output weakens originality and cultural diversity, and argues India needs a regulatory framework that lets AI innovation coexist with protections for human creators' rights and livelihoods."
+  },
+  {
+   "headline": "McDonaldisation of Creativity: Balancing Innovation and Copyright Protection",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/mcdonaldisation-of-creativity-balancing-innovation-and-copyright-protection",
+   "outlet": "Drishti IAS",
+   "published": "2026-12-21",
+   "summary": "Drishti IAS covers the same \"McDonaldisation of creativity\" debate, framing GenAI's rise as a tension between creative authenticity, intellectual property and creator livelihoods. It argues that with transparent AI labelling, stronger copyright protection and recognition of human authorship, India can promote AI innovation while safeguarding original creativity and cultural diversity."
+  },
+  {
+   "headline": "No One Wants to Read Your AI Slop",
+   "url": "https://yucommentator.org/2026/12/no-one-wants-to-read-your-ai-slop/",
+   "outlet": "The Commentator",
+   "published": "2026-12-21",
+   "summary": "A student newspaper editor recounts receiving AI-generated submissions despite the paper's all-volunteer, unpaid nature, and argues that outsourcing writing means outsourcing thinking. The piece contends that writing — the sequence, word choice and argument — is the development of critical thought, and that AI prose is too bland to justify treating it as a substitute."
+  },
+  {
+   "headline": "Publishing's AI Dilemma Deepened in 2026",
+   "url": "https://www.publishersweekly.com/pw/by-topic/international/international-book-news/article/102049-publishing-s-ai-dilemma-deepened-in-2026.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-12-21",
+   "summary": "Publishers Weekly's survey shows 73% of publishing organizations now use AI, yet 77% see its impact as negative, while lawsuits over AI companies' use of authors' IP to train LLMs continue to mount. The Bartz v. Anthropic settlement offered $1.5 billion — about $3,000 per work — with many authors opting out to seek statutory maximums, even as licensing platforms and academic publishers begin formalizing AI training deals."
+  },
+  {
+   "headline": "In Defense of \"Moralistic\" Publishers",
+   "url": "https://www.washingtonindependentreviewofbooks.com/features/in-defense-of-moralistic-publishers",
+   "outlet": "Washington Independent Review of Books",
+   "published": "2026-12-21",
+   "summary": "A response to Stephen Marche's Wall Street Journal essay arguing the literary world should embrace machine-made literature. The author counters that literature reflects lived human experience — a singular vision, sensibility and style — and that opposing AI literature is practical, not moralistic: a machine brings no intelligence, language or morality to the page."
+  },
+  {
+   "headline": "Turnitin AI Content Checker: Understanding AI Writing Indicator Analysis in 2026",
+   "url": "https://m.dailyhunt.in/news/india/english/analytics+insight-epaper-anycinst/turnitin+ai+content+checker+understanding+ai+writing+indicator+analysis+in+2026-newsid-n700536847",
+   "outlet": "Dailyhunt",
+   "published": "2026-12-21",
+   "summary": "An overview of Turnitin's AI writing detection tool, which goes beyond plagiarism matching to evaluate writing style, sentence structure and vocabulary when flagging AI-generated passages. The piece explains how the indicator analysis gives educators actionable insights while stressing that flagged content is reviewed rather than automatically penalized."
+  },
+  {
+   "headline": "The Hidden Debt of Writing with AI",
+   "url": "https://physics.aps.org/articles/v19/178",
+   "outlet": "Physics",
+   "published": "2026-12-21",
+   "summary": "A physics magazine Opinion piece argues that writing is inseparable from thinking, and that handing writing over to AI risks losing the intellectual exercise that sharpens understanding — citing a preprint estimating 77% of 2025 biomedical papers show signs of AI-assisted writing. It urges scientists to use AI sparingly as a tool for checking wording and critiquing arguments, not as a substitute for working through confusion."
+  },
+  {
+   "headline": "Meet Cissy Stag",
+   "url": "https://canvasrebel.com/meet-cissy-stag-2/",
+   "outlet": "CanvasRebel",
+   "published": "2026-12-21",
+   "summary": "Poet and self-published author Cissy Stag reflects on her regret over using generative AI — including AI-generated book covers and a manuscript roughly 25% AI-assisted — saying it robbed her of readers' trust and the joy of writing. She redid all her covers with hand-painted work and advises authors to be themselves from the start, warning that AI cheapens the work rather than making it easier."
+  },
+  {
+   "headline": "Library book scam: HC rejects publisher Mohan's bail plea",
+   "url": "https://newstodaynet.com/2026/12/21/library-book-scam-hc-rejects-publisher-mohans-bail-plea/",
+   "outlet": "News Today",
+   "published": "2026-12-21",
+   "summary": "The Madras High Court dismissed the bail plea of R. Mohan, owner of Agal Vilakku Publications and prime accused in the Tamil Nadu library book procurement scam, with prosecutors alleging substandard and AI-generated books were supplied to libraries. The prosecution says ₹1.74 crore was transferred to Mohan's accounts, while his counsel argued the books were printed only after government committee approval."
+  },
+  {
+   "headline": "Madras High Court Denies Bail To Agal Vilakku Owner In Library Books Case",
+   "url": "https://lawchakra.in/high-court/madras-high-court/library-books-case-bail/",
+   "outlet": "LawChakra",
+   "published": "2026-12-21",
+   "summary": "The Madras High Court refused bail to R. Mohan, owner of Agal Vilakku Publishers, in the Tamil Nadu public library book case, holding that a Division Bench and single judge were already overseeing the DVAC probe. The prosecution alleged Mohan supplied fake and AI-generated books for years, while he argued he was falsely implicated and that purchases went through several layers of procedure."
+  },
+  {
+   "headline": "Tamil Nadu AI Books Scam Widens As Vigilance Seeks Action Against Officials",
+   "url": "https://www.ndtv.com/india-news/tamil-nadu-ai-books-scam-widens-as-vigilance-seeks-action-against-officials-12493929",
+   "outlet": "NDTV",
+   "published": "2026-12-21",
+   "summary": "NDTV reports the investigation into the alleged AI-generated library books scam is widening, with the DVAC seeking permission to act against officials under the Prevention of Corruption Act. The controversy centres on books supplied to a Coimbatore library flagged by writer Perumal Murugan, who raised suspicions of AI-generated content and fake publications."
+  },
+  {
+   "headline": "Hiding AI use 'creates a million problems.' Here's how comms can fix it.",
+   "url": "https://www.ragan.com/hiding-ai-use-creates-a-million-problems-heres-how-comms-can-fix-it/",
+   "outlet": "Ragan Communications",
+   "published": "2026-12-21",
+   "summary": "AI and future-of-work expert Alexandra Samuel warns that organizations hiding their AI use creates security, privacy and interpersonal risks, and predicts a coming PR crisis over AI-authored reports released without human sign-off. She argues communicators should champion transparency, label what AI wrote, and destigmatize AI so mistakes get caught before they reach the public."
+  }
+ ]
+}
