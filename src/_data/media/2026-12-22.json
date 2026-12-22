@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-22",
+ "videos": [
+  {
+   "title": "Can ChatGPT fool an AI detector just by pretending it's 2001?",
+   "transcript": [
+    "Adam Conway, a tech journalist, tried it. He asked ChatGPT for a news report in the style of 2001. The detector, Pangram, said it was 100% human written.",
+    "He asked for the same report in today's style. This time, the verdict was 100% AI.",
+    "Then he took a passage from his own article and changed just the year. Most of the AI score disappeared.",
+    "He still calls the tool broadly accurate. But if a date can move the score that far, I wouldn't hang a writer on it.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-22-xda-8b0a3f06.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-22-xda-32bad176.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}
