@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-23",
+ "picks": [
+  {
+   "headline": "SciDet-Bench: Only 3 of 27 AI-Text Detectors Pass 50% Recall",
+   "url": "https://emergent.sh/news/scidet-bench-ai-text-detectors-academic-writing",
+   "outlet": "emergent.sh",
+   "published": "2026-12-22",
+   "summary": "A new benchmark from Beihang University and SpeedAI finds that at a 5% false-positive rate, only 3 of 27 AI-text detectors catch more than half of AI-generated academic writing. It also shows that \"humanizer\" rewriting models sharply cut detection rates, with the top detector's recall falling from 73.7% to 15.4% under attack."
+  },
+  {
+   "headline": "Pangram False Positives: XDA Tests the 1-in-10,000 Claim",
+   "url": "https://explainx.ai/blog/xda-conway-pangram-false-positives-three-month-investigation-1-in-10000-claimed-vs-verified-december-2026",
+   "outlet": "explainx.ai",
+   "published": "2026-12-22",
+   "summary": "XDA's Adam Conway spent three months testing Pangram's claim of a 1-in-10,000 false-positive rate, finding that tiny edits can swing its scores and that six of 19 randomly chosen human-written articles contained passages flagged as AI-generated. The post sets Pangram's marketing claims against measured results, noting the detector's accuracy figure covers AI samples, not false positives on human writing."
+  },
+  {
+   "headline": "MrBeast and James Patterson Face Scrutiny Over Alleged AI Use in Bestselling Novel",
+   "url": "https://thechenabtimes.com/2026/12/22/mrbeast-and-james-patterson-face-scrutiny-over-alleged-ai-use-in-bestselling-novel/",
+   "outlet": "The Chenab Times",
+   "published": "2026-12-22",
+   "summary": "A social-media investigator and a Pangram analysis reported by The Hollywood Reporter have alleged AI authorship in \"The Most Dangerous Games,\" the 2021 thriller co-authored by MrBeast and James Patterson. The claims reignite the debate over undisclosed AI use in commercially successful fiction."
+  },
+  {
+   "headline": "Choi Hyuck-jin Proposes 'Meomureu Act' for AI Copyright",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/23/3GOVAQKOLBAXVMZIH2D7LKJCDI/",
+   "outlet": "The Chosun Daily",
+   "published": "2026-12-22",
+   "summary": "Korean lawmaker Choi Hyuck-jin has proposed an AI copyright bill.",
+   "headline_only": true
+  },
+  {
+   "headline": "Meta Accused of Seeding Pirated Books on Torrents for 21 Months",
+   "url": "https://pasqualepillitteri.it/en/news/45248/meta-accused-of-seeding-pirated-books-on-torrents",
+   "outlet": "Pasquale Pillitteri",
+   "published": "2026-12-22",
+   "summary": "Authors and publishers allege in federal court filings that Meta seeded pirated books on BitTorrent for 21 months while downloading them to train Llama, with a publishers' expert putting uploads at 82 TiB. Meta disputes the claims, which sit outside the fair-use ruling it won earlier."
+  },
+  {
+   "headline": "Meta 82 TiB Torrent Claim: Seeding Pirated Books Explained",
+   "url": "https://explainx.ai/blog/meta-llama-torrent-82-tib-upload-seeding-authors-motion-chhabria-december-2026",
+   "outlet": "explainx.ai",
+   "published": "2026-12-22",
+   "summary": "Rightsholders suing Meta cite an expert figure of 82 TiB uploaded and 333 TiB downloaded over BitTorrent as Meta gathered books to train Llama, in new summary-judgment motions before Judge Chhabria. The claims are unproven; Meta, which has until January 12 to respond, has argued any uploading was incidental to fair-use downloads."
+  },
+  {
+   "headline": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use",
+   "url": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
+   "outlet": "The New York Times",
+   "published": "2026-12-22",
+   "summary": "Roxane Gay has publicly defended The Rumpus, the literary magazine she co-owns, against accusations that work published there was AI-generated.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Generation vs. AI Detection in Philosophical Writing: an Update",
+   "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/",
+   "outlet": "Daily Nous",
+   "published": "2026-12-21",
+   "summary": "A philosophy professor reports that OpenAI's Astra 6.3 can generate substantial portions of a philosophy paper that Pangram scores as 100% human-written after a simple \"humanize\" prompt. The post's author, who had previously endorsed Pangram for screening student work, says the offensive/defensive balance is seesawing too quickly to base policy on detector scores."
+  },
+  {
+   "headline": "James Patterson Denies Personally Using AI on His Bestselling MrBeast Novel",
+   "url": "https://www.enstarz.com/articles/247199/20261222/james-patterson-ai-writing-allegations-novel.htm",
+   "outlet": "Enstarz",
+   "published": "2026-12-22",
+   "summary": "James Patterson denies personally using AI on \"The Most Dangerous Games,\" his thriller with MrBeast, after an X account posted Pangram results flagging sections of the book; Beast Industries also disputes the claim. The dispute follows Roxane Gay's warning against AI \"witch hunts\" in publishing."
+  },
+  {
+   "headline": "AI as a Tool for Writing and Creating",
+   "url": "https://www.nationalobserver.com/2026/12/21/news/ai-tool-writing-creating",
+   "outlet": "Canada's National Observer",
+   "published": "2026-12-22",
+   "summary": "A piece from Canada's National Observer explores AI as a tool for writing and creative work.",
+   "headline_only": true
+  },
+  {
+   "headline": "A Year of Reading and Reckoning: the Book Trade's 2026 Predictions Revisited",
+   "url": "https://www.thebookseller.com/news/a-year-of-reading-and-reckoning-the-book-trades-2026-predictions-revisited",
+   "outlet": "The Bookseller",
+   "published": "2026-12-22",
+   "summary": "The Bookseller revisits the trade's 2026 predictions, finding near-unanimous optimism about the National Year of Reading but more divided opinion over how AI would reshape publishing, alongside developments few foresaw."
+  },
+  {
+   "headline": "HC Denies Bail to Publisher in Library Book Scam",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/hc-denies-bail-to-publisher-in-library-book-scam/articleshow/136940495.cms",
+   "outlet": "The Times of India",
+   "published": "2026-12-22",
+   "summary": "The Madras High Court has denied bail to a publisher in the library book scam.",
+   "headline_only": true
+  },
+  {
+   "headline": "Authors Guild Backs Introduction of the AI Fair Use Clarification Act",
+   "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/102085-authors-guild-backs-introduction-of-the-ai-fair-use-clarification-act.html",
+   "outlet": "Publishers Weekly",
+   "published": "2026-12-22",
+   "summary": "The Authors Guild has endorsed the AI Fair Use Clarification Act, introduced by Senators Marsha Blackburn and Mazie Hirono, which would amend Title 17 to make clear that training, fine-tuning, or developing AI on copyrighted works without authorization is not fair use. CEO Mary Rasenberger said copyright protections do not disappear simply because the technology changes."
+  },
+  {
+   "headline": "How To Check If A Book Has Been Certified As Human Written",
+   "url": "https://soaplandtv.co.uk/article/how-to-check-if-a-book-has-been-certified-as-human-written",
+   "outlet": "SoaplandTV",
+   "published": "2026-12-22",
+   "summary": "The Human Authored certification scheme, launched in Britain on 11 March 2026 by the Society of Authors in partnership with the Authors Guild, lets writers mark books as human-written through an online register and a recognizable logo. A Society of Authors survey found 82% of responding members were interested in such certification."
+  },
+  {
+   "headline": "Human–AI Story Networks Balanced Creativity and Diversity",
+   "url": "https://bioengineer.org/human-ai-story-networks-balanced-creativity-and-diversity/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-12-22",
+   "summary": "An online storytelling experiment found that hybrid human–AI networks produced stories that grew more creative and more semantically diverse over 25 generations, though AI-only networks scored highest on raw creativity. The study, using GPT-4o and 879 participants, cautions against generalizing to every setting."
+  },
+  {
+   "headline": "A Framework Tracks Human Judgment in AI-Assisted Communication",
+   "url": "https://bioengineer.org/a-framework-tracks-human-judgment-in-ai-assisted-communication/",
+   "outlet": "BIOENGINEER.ORG",
+   "published": "2026-12-22",
+   "summary": "A conceptual paper in Frontiers in Computer Science proposes \"communicative orchestration\" — directing, evaluating, shaping and authorising AI-generated material — and a Trust–Agency–Identity framework for examining human judgment in AI-assisted writing. The authors stress these are theoretical proposals not yet empirically tested, and that human involvement alone does not establish authorship or responsibility."
+  },
+  {
+   "headline": "James Patterson & MrBeast's Novel Faces Accusations of AI Use",
+   "url": "https://www.pajiba.com/news/james-patterson-mrbeasts-novel-faces-accusations-of-ai-use.php",
+   "outlet": "Pajiba",
+   "published": "2026-12-22",
+   "summary": "\"The Most Dangerous Games,\" the thriller co-authored by James Patterson and MrBeast, faces accusations of AI use.",
+   "headline_only": true
+  },
+  {
+   "headline": "UK Creator Groups Ask Ministers How They'll Tackle Unauthorised AI Training",
+   "url": "https://www.famemagazine.co.uk/uk-creator-groups-ask-ministers-how-theyll-tackle-unauthorised-ai-training/",
+   "outlet": "Fame Magazine",
+   "published": "2026-12-22",
+   "summary": "Four UK creator organisations — the Independent Society of Musicians, the Society of Authors, the Association of Illustrators and the Association of Photographers — have asked Business Secretary Jonathan Reynolds to set out by 29 January how the government will protect creators whose work trains AI without permission. They argue the government is not doing enough to help creators enforce their rights."
+  }
+ ]
+}
