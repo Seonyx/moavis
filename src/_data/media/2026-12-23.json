@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-23",
+ "videos": [
+  {
+   "title": "Did James Patterson and MrBeast use AI to write their bestselling thriller?",
+   "transcript": [
+    "The AI detector Pangram flagged parts of the book, with one chapter scoring 79% AI.",
+    "Patterson says he doesn't even know how to use AI. MrBeast's company denies it too.",
+    "But The Atlantic had already run much of that book through the same detector, which said it was at least 95% human.",
+    "Different pages and a newer version of the software gave different scores. Which one do you believe?",
+    "I wouldn't convict a writer on either one. Read the book, and judge it on the page.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-23-beast-8c54bfcb.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-23-beast-fc1c4c88.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}
