@@ -140,6 +140,15 @@ test("a post without a narration or image still makes an essay", () => {
   assert.equal(h.essay.image, undefined);
 });
 
+test("a post with no excerpt offers its opening text", () => {
+  const dir = path.join(os.tmpdir(), "no-such-slots");
+  const bare = post("2026-12-20", "bare", "ai-politics", { excerpt: undefined });
+  bare.rawInput = "*A [linked](https://x.example) start.*\n\nMore.";
+  const h = resolveHome({ posts: [bare, ...posts], pickDays, books, topics, dir, now });
+  assert.equal(h.essay.standfirst, undefined);
+  assert.match(h.essay.opening, /^A linked start\./);
+});
+
 test("one story per event, even if that leaves a short list", () => {
   const days = loadPickDays();
   const archive = days.flatMap((d) => d.picks);

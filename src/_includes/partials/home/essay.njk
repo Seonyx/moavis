@@ -9,7 +9,7 @@
     </a>
     {% endif %}
     <h3 class="essay-title"><a href="{{ essay.url }}">{{ essay.title }}</a></h3>
-    <p class="standfirst">{{ essay.standfirst | autoExcerpt(essay.post.templateContent) }}</p>
+    <p class="standfirst">{{ essay.standfirst | autoExcerpt(essay.opening) }}</p>
     {% if essay.narration %}
     <figure class="player" data-seconds="{{ essay.narration.seconds or 0 }}">
         <figcaption id="player-label">Listen to this essay <span>(AI-narrated)</span></figcaption>

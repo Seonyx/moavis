@@ -121,7 +121,8 @@ that leaves a short list.
 
 The `picture` shortcode makes smaller copies of images at build time and is asynchronous. Never put
 an `{% include %}` of a partial that uses it inside an `if` or a `for`: Nunjucks silently drops the
-content. Put the check inside the partial instead.
+content. Put the check inside the partial instead. Don't read a post's `templateContent` in those
+partials either: it can pass locally and still fail Cloudflare's clean build.
 
 ### Custom filters & collections
 
