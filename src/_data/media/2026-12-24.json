@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-24",
+ "videos": [
+  {
+   "title": "Would you notice if a scientist cited a study that doesn't exist?",
+   "transcript": [
+    "A team led by Cornell University went looking, and estimate more than a hundred thousand made-up citations appeared in research papers in a single year.",
+    "The likely source is AI writing tools, which can invent a study, with title and authors included, and the fakes often credit real scientists, especially the well-known ones. They're getting credit for work nobody did.",
+    "I write with AI, and this doesn't put me off. But checking a citation takes about a minute. If your name is on the paper, that minute belongs to you.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2026-12-24-fake-de49c861.mp4",
+   "poster": "https://media.moavis.nexus/2026-12-24-fake-7c61cf01.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 33
+  }
+ ]
+}
