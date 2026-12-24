@@ -1,6 +1,4 @@
 {
-  "activeDays": 90,
-  "pinned": ["ai-and-writing", "ai-and-craft"],
   "merged": [
     {
       "slug": "creativity",

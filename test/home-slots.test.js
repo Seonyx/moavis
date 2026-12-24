@@ -28,6 +28,9 @@ const posts = [
   post("2026-06-01", "old-craft", "ai-and-craft"),
   post("2026-05-01", "old-writing", "ai-and-writing"),
   post("2026-04-01", "old-news", "news-and-updates"),
+  post("2026-03-03", "old-news-2", "news-and-updates"),
+  post("2026-03-02", "old-news-3", "news-and-updates"),
+  post("2026-03-01", "old-edu", "ai-and-education"),
 ];
 const story = (n) => ({ outlet: `Outlet ${n}`, headline: `Headline ${n}`, url: `https://example.com/${n}`, summary: "" });
 const day = (date, picks, videos) => ({ date, dateObj: new Date(`${date}T00:00:00Z`), url: `/picks/${date}/`, picks, videos });
@@ -41,7 +44,6 @@ const books = [
   { slug: "two", title: "Two", status: "published", released: "2026-04-28" },
   { slug: "three", title: "Three", status: "in-progress" },
 ];
-const now = new Date("2026-12-24T12:00:00Z").getTime();
 
 function home(files = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "slots-"));
@@ -49,7 +51,7 @@ function home(files = {}) {
     fs.writeFileSync(path.join(dir, `${name}.json`), typeof body === "string" ? body : JSON.stringify(body));
   }
   try {
-    return resolveHome({ posts, pickDays, books, topics, dir, now });
+    return resolveHome({ posts, pickDays, books, topics, dir });
   } finally {
     fs.rmSync(dir, { recursive: true });
   }
@@ -67,15 +69,15 @@ test("with no slot files, the rotation rules fill everything", () => {
   assert.equal(h.briefing.title, "Clip");
 });
 
-test("two topics are fixed, creativity is merged, and activity orders the rest", () => {
+test("topics run by total essays, newest essay breaks ties, creativity is merged, six at most", () => {
   const c = home().categories;
-  assert.deepEqual(c.map((t) => t.slug), ["ai-and-writing", "ai-and-craft", "ai-politics", "creativity", "ai-and-society", "news-and-updates"]);
-  assert.equal(c[3].url, "/blog/topic/creativity/");
+  assert.deepEqual(c.map((t) => t.slug), ["news-and-updates", "ai-politics", "creativity", "ai-and-society", "ai-and-craft", "ai-and-writing"]);
+  assert.equal(c[2].url, "/blog/topic/creativity/");
 });
 
-test("the categories slot sets the four active places only", () => {
-  const c = home({ categories: { slugs: ["news-and-updates", "ai-and-craft"] } }).categories;
-  assert.deepEqual(c.map((t) => t.slug).slice(0, 3), ["ai-and-writing", "ai-and-craft", "news-and-updates"]);
+test("the categories slot puts its topics first and the rest fill up to six", () => {
+  const c = home({ categories: { slugs: ["ai-and-education", "ai-and-craft"] } }).categories;
+  assert.deepEqual(c.map((t) => t.slug).slice(0, 3), ["ai-and-education", "ai-and-craft", "news-and-updates"]);
   assert.equal(c.length, 6);
 });
 
@@ -144,7 +146,7 @@ test("a post with no excerpt offers its opening text", () => {
   const dir = path.join(os.tmpdir(), "no-such-slots");
   const bare = post("2026-12-20", "bare", "ai-politics", { excerpt: undefined });
   bare.rawInput = "*A [linked](https://x.example) start.*\n\nMore.";
-  const h = resolveHome({ posts: [bare, ...posts], pickDays, books, topics, dir, now });
+  const h = resolveHome({ posts: [bare, ...posts], pickDays, books, topics, dir });
   assert.equal(h.essay.standfirst, undefined);
   assert.match(h.essay.opening, /^A linked start\./);
 });

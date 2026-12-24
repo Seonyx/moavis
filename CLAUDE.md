@@ -79,7 +79,7 @@ src/
     site.json            # site-wide metadata (name, url, GA id, feed url, OG image)
     categoryLabels.json  # slug -> display name map for blog categories
     books.json           # the books: homepage feature, Publications page and JSON-LD
-    topics.json          # homepage topic buttons: permanent ones and merged categories
+    topics.json          # categories merged into one homepage topic button
     picks/               # daily picks data, written by the archive job
     media/               # daily video details, written by the archive job
     pickDays.js          # loads picks/ and media/, newest day first

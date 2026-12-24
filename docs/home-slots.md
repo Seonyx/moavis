@@ -105,11 +105,11 @@ Without this file: the most recently released book.
 { "slugs": ["ai-politics", "creativity"] }
 ```
 
-Sets the four changeable buttons, topped up by activity. No date, so it applies until deleted.
-AI & Writing, AI & Craft and All Topics are permanent.
+Puts these topics first, up to six, and fills any gaps by the rule below. No date, so it applies
+until deleted. All Topics is always last.
 
-Without this file: the topics with most posts in the last 90 days, then most posts ever, then the
-most recent post. The permanent buttons and merged topics are set in `src/_data/topics.json`.
+Without this file: the six topics with most posts, the most recent post breaking ties. Merged
+topics are set in `src/_data/topics.json`.
 
 ## Checking a file
 
