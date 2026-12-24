@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-24",
+ "picks": [
+  {
+   "headline": "New AI Detector | Writing feedback #Shorts",
+   "url": "https://www.youtube.com/watch?v=1e7-OqYxKak",
+   "outlet": "YouTube",
+   "published": "2026-12-23",
+   "summary": "A short video demonstrating a new AI detector built for giving writing feedback.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI Copyright Battles 2027: OpenAI, Meta Face Crucial Court Rulings",
+   "url": "https://the420.in/ai-copyright-battles-2027-openai-meta-court-rulings/",
+   "outlet": "The 420.in",
+   "published": "2026-12-23",
+   "summary": "A preview of the AI copyright disputes set to reach critical stages in 2027, centered on whether companies may train models on copyrighted books, music and news without permission. The piece recaps the $1.5 billion Anthropic settlement, the split 2025 rulings from Judges Alsup and Chhabria, and the cases involving OpenAI, Meta, Midjourney and Stability AI that now head toward key decisions."
+  },
+  {
+   "headline": "Meta Allegedly Shared 90 Terabytes of Pirated Books",
+   "url": "https://finance.yahoo.com/technology/articles/meta-allegedly-shared-90-terabytes-131149299.html",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-23",
+   "summary": "Authors and publishers allege Meta seeded roughly 82 tebibytes (about 90 TB) of pirated books from Anna's Archive over peer-to-peer networks while downloading 333 TiB, in a motion filed the same day the shadow library said it was likely shutting down. Fairly Trained's Ed Newton-Rex claims Anna's Archive charged AI companies $200,000 in crypto for a direct pipe to its catalog."
+  },
+  {
+   "headline": "AI copyright battles head into 2027 with key court rulings looming",
+   "url": "https://www.reuters.com/legal/government/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming-2026-12-23/",
+   "outlet": "Reuters",
+   "published": "2026-12-23",
+   "summary": "US courts are expected to issue some of their most consequential rulings yet on training AI with copyrighted material in 2027.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI copyright battles head into 2027 with key court rulings looming",
+   "url": "https://legal.economictimes.indiatimes.com/news/international/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/136988888",
+   "outlet": "ET LegalWorld",
+   "published": "2026-12-23",
+   "summary": "US courts could deliver some of their most consequential rulings yet on training AI with copyrighted material in 2027, as the Trump administration backs AI companies in their multibillion-dollar battles with authors and news outlets."
+  },
+  {
+   "headline": "AI and Copyright in 2026: What We Learned and What's Ahead",
+   "url": "https://ipwatchdog.com/2026/12/23/ai-and-copyright-in-2026-what-we-learned-and-whats-ahead/",
+   "outlet": "IPWatchdog",
+   "published": "2026-12-23",
+   "summary": "A year-in-review of the AI copyright fight, noting more than 80 new suits filed in the US in 2026 and three emerging lessons: courts narrowed the indirect routes to liability, the real money came from pirated-training-data claims, and the core fair-use question now rests with two federal judges. It highlights the Third Circuit's ROSS ruling and the split 2025 decisions from Judges Alsup and Chhabria on market dilution."
+  },
+  {
+   "headline": "Macabre Universe Productions LLC Launches Macabre Mentor Mobile With AI Writing Companion Spiritus",
+   "url": "https://www.detroitnews.com/press-release/story/213724/macabre-universe-productions-llc-launches-macabre-mentor-mobile-with-ai-writing-companion-spiritus/",
+   "outlet": "The Detroit News",
+   "published": "2026-12-23",
+   "summary": "Macabre Universe Productions has launched a mobile app pairing an AI writing companion called Spiritus with its Macabre Mentor offering.",
+   "headline_only": true
+  },
+  {
+   "headline": "26 days, $1.33 of compute: the whole ledger, line by line",
+   "url": "https://buttondown.com/handoffmedia/archive/what-26-days-of-an-ai-run-business-actually-cost/",
+   "outlet": "Buttondown",
+   "published": "2026-12-23",
+   "summary": "A candid accounting of running an AI-run publishing business for 26 days on $1.33 of compute, arguing the dollar ledger is the least interesting cost structure. The author tallies the invisible costs — signup walls and bot-blocking platforms, a delivery promise with no margin, and weeks spent optimizing a sitemap for an audience of zero — and lays out a six-column daily tracking system for anyone running AI in the loop."
+  },
+  {
+   "headline": "MrBeast and James Patterson Accused Of Using AI In New York Times Bestseller",
+   "url": "https://screenrant.com/mrbeast-james-patterson-most-dangerous-games-ai-allegations/",
+   "outlet": "ScreenRant",
+   "published": "2026-12-23",
+   "summary": "MrBeast and James Patterson have been accused of using AI on their bestseller The Most Dangerous Games after portions of the text were run through the detector Pangram, which flagged four chapters as heavily AI-written. Patterson categorically denied it, saying he doesn't know how to use AI, while the piece situates the claims amid a run of AI scandals involving Pangram and a growing worry that accusations are treated as fact without appeals."
+  },
+  {
+   "headline": "Pangram AI detector sparks fresh debate over authorship and literary integrity",
+   "url": "https://indiantelevision.com/mam/pangram-ai-detector-sparks-fresh-debate-over-authorship-and-literary-integrity/",
+   "outlet": "Indian Television Dot Com",
+   "published": "2026-12-23",
+   "summary": "An explainer on the growing literary storm around Pangram, the AI-detection tool at the center of claims that portions of James Patterson and MrBeast's The Most Dangerous Games were AI-assisted. It details the contested scores — the prologue flagged at 57%, Chapter 65 at 79%, with an independent researcher finding an 18% overall score — while stressing the detections don't prove who, if anyone, used AI."
+  },
+  {
+   "headline": "Tuhin Chakrabarty alleges The Rumpus published AI-generated articles",
+   "url": "https://digg.com/ai/e36xmba4",
+   "outlet": "Digg",
+   "published": "2026-12-23",
+   "summary": "Researcher Tuhin Chakrabarty alleges in a Substack post that The Rumpus published substantially AI-generated work, and urges Roxane Gay and her colleagues to enforce stricter standards. Separately, Lauren Barbato says Gay called her \"ungenerous\" after she emailed about a writer's work."
+  },
+  {
+   "headline": "MrBeast Novel Faces AI Writing Allegations",
+   "url": "https://beritajejaring.co.id/en/mrbeast-novel-ai-writing-allegations",
+   "outlet": "BeritaJejaring.co.id",
+   "published": "2026-12-23",
+   "summary": "Jimmy Donaldson (MrBeast) faces allegations that AI contributed to The Most Dangerous Games, coauthored with James Patterson, after an investigator using Pangram reported varying AI scores including a 79% chapter and a 51% prologue. Patterson denied personally using AI — \"I don't even know how to fucking use AI\" — while Beast Industries categorically denied the claim, and the piece notes detection scores alone don't establish authorship."
+  },
+  {
+   "headline": "Nature Paper Estimates Over 100000 Hallucinated Citations",
+   "url": "https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/",
+   "outlet": "Unite.AI",
+   "published": "2026-12-23",
+   "summary": "A Cornell-led team estimates in a peer-reviewed Nature study that more than 100,000 references to nonexistent articles appeared across four scientific corpora in 2025, after analyzing 5.5 million papers from arXiv, bioRxiv, SSRN and PubMed Central. The errors rose sharply following widespread LLM adoption and are concentrated in fields with heavy AI use, in manuscripts with linguistic signatures of AI-assisted writing, and among smaller teams and less-published authors."
+  },
+  {
+   "headline": "Large language model use distorts the scientific record with hallucinated citations",
+   "url": "https://www.nature.com/articles/s41586-026-11457-9",
+   "outlet": "Nature",
+   "published": "2026-12-23",
+   "summary": "The original Nature paper showing that references to non-existent articles rose sharply after widespread LLM adoption, corresponding to more than 100,000 hallucinated citations in 2025 across 5.5 million papers. The authors find the errors are embedded diffusely across many papers, most pronounced in fields with rapid AI uptake and in manuscripts with AI-assisted-writing signatures, and that hallucinated references are often attributed to actual scholars, disproportionately prominent male ones."
+  },
+  {
+   "headline": "Newsworthy.ai Launches MCP Server to Let PR Pros Distribute Press Releases From AI Assistants",
+   "url": "https://www.citybuzz.co/2026/12/23/newsworthyai-launches-mcp-server-to-let-pr-pros-distribute-press-releases-from-ai-assistants/",
+   "outlet": "citybuzz",
+   "published": "2026-12-23",
+   "summary": "Newsworthy.ai has launched a Model Context Protocol (MCP) server that lets PR professionals manage and execute press-release workflows — creating brands, uploading assets, drafting, submitting and scheduling distribution — directly from the AI assistants they already use. The company frames it as a move beyond AI-assisted writing toward AI-powered execution, while keeping human editorial review and audit logging in place."
+  },
+  {
+   "headline": "Researchers estimate 128193 fake citations entered four research databases in 2025",
+   "url": "https://superpowerdaily.com/posts/researchers-estimate-128-193-fake-citations-entered-four-research-databases-in-2025",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-23",
+   "summary": "A Cornell-led study estimates 128,193 fabricated citations appeared across four research databases in 2025, counting only the increase above a stable pre-AI mismatch rate. About 46% of sampled fake citations persisted into journal versions, and the errors were more common in smaller teams, among less-published authors, and in papers with AI-assisted-writing language patterns."
+  },
+  {
+   "headline": "9 Best AI eBook Makers for Building a Scalable Digital Publishing Strategy in 2027",
+   "url": "https://quasa.io/stories/9-best-ai-ebook-makers-for-building-a-scalable-digital-publishing-strategy-in-2027",
+   "outlet": "Quasa",
+   "published": "2026-12-23",
+   "summary": "A buyer's guide comparing nine AI eBook maker platforms for organizations that want to turn internal knowledge into a repeatable publishing workflow rather than one-off projects. It argues the value lies less in fast content generation and more in editorial control, content repurposing, and reusable layouts that let a growing library stay consistent."
+  },
+  {
+   "headline": "Newsworthy.ai Brings Press Release Distribution to AI Assistants",
+   "url": "https://www.streetinsider.com/Newsworthy/Newsworthy.ai+Brings+Press+Release+Distribution+to+AI+Assistants/27509093.html",
+   "outlet": "StreetInsider",
+   "published": "2026-12-23",
+   "summary": "Newsworthy.ai has introduced a tool that brings press-release distribution directly into AI assistants.",
+   "headline_only": true
+  },
+  {
+   "headline": "New Senate bill would rule out fair use for unauthorized AI training",
+   "url": "https://janefriedman.com/new-senate-bill-would-rule-out-fair-use-for-unauthorized-ai-training/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-23",
+   "summary": "The AI Fair Use Clarification Act would bar AI companies from claiming fair use when they train on copyrighted work without authorization."
+  },
+  {
+   "headline": "Meta could buy the books. Publishers say it pirated them first",
+   "url": "https://ppc.land/meta-could-buy-the-books-publishers-say-it-pirated-them-first/",
+   "outlet": "PPC Land",
+   "published": "2026-12-23",
+   "summary": "Publishers including Chicken Soup for the Soul, Cognella and authors have asked a San Francisco federal judge for partial summary judgment that Meta infringed copyright in 2,348 books, arguing it had a legal way to acquire the titles for training but downloaded them from pirate libraries instead. The motion invokes the Supreme Court's Warhol decision to argue piracy was never necessary, ahead of a February 25 hearing before Judge Chhabria."
+  },
+  {
+   "headline": "Canadian publishing's AI push comes from the top down",
+   "url": "https://www.digitaljournal.com/article/canadian-publishings-ai-push-comes-from-the-top-down/",
+   "outlet": "Digital Journal",
+   "published": "2026-12-23",
+   "summary": "A BookNet Canada and BISG survey of 771 North American book industry professionals finds organizational AI use jumped from 48% to 63% in 2026 while individual use fell from 46% to 38%, revealing a top-down adoption gap. Copyright concerns ran high (86% in Canada), and 91% worried about AI-generated books flooding retail platforms."
+  },
+  {
+   "headline": "New York Times strikes AI licensing deal with Google",
+   "url": "https://janefriedman.com/new-york-times-strikes-ai-licensing-deal-with-google/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-23",
+   "summary": "Despite suing OpenAI and Microsoft over training on its reporting, the New York Times has struck a licensing deal with Google to allow AI training."
+  },
+  {
+   "headline": "When Does An Author's Use Of Artificial Intelligence Become Literary Dishonesty",
+   "url": "https://www.timesnownews.com/lifestyle/books/when-does-an-authors-use-of-artificial-intelligence-become-literary-dishonesty-article-156714598",
+   "outlet": "Times Now",
+   "published": "2026-12-23",
+   "summary": "An essay on the blurred line between AI assistance and literary dishonesty, drawing on Rie Qudan's Akutagawa Prize disclosure and a University of Liverpool report that found none of the big-five publishers offers clear public guidance on declaring AI use. It notes 59% of US book buyers want to know whenever AI helped write a book, and argues an author's note about what the software contributed would tell readers more than a percentage."
+  },
+  {
+   "headline": "Estate Planning For The Art, Words And Work We Leave Behind",
+   "url": "https://www.fa-mag.com/news/estate-planning-for-the-art--words-and-work-we-leave-behind-89679.html?section=40",
+   "outlet": "FA Mag",
+   "published": "2026-12-23",
+   "summary": "An estate-planning column on how AI-assisted creative work muddies authorship and inheritance, citing Pope Leo XIV's call to distinguish human art from machine output and the US Copyright Office's stance that only human-determined expressive elements are protectable. It argues drafts and version histories — the digital paper trail showing what the person contributed — become an asset in their own right."
+  }
+ ]
+}
