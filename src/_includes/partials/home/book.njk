@@ -10,8 +10,8 @@
             {% if book.tagline %}<p class="tagline">{% for line in book.tagline %}<span>{{ line }}</span> {% endfor %}</p>{% endif %}
             {% if book.amazon %}<a class="button" href="{{ book.amazon }}" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>{% endif %}
             {% if book.chapterEbook %}<a class="button button-outline" href="{{ book.chapterEbook }}" download>Read Chapter One <small>Free eBook download</small></a>{% endif %}
+            {% if book.chapterAudio %}<a class="button button-outline" href="{{ book.chapterAudio }}" download>Listen to Chapter One <small>Free audiobook download</small></a>{% endif %}
             <p class="more">
-                {% if book.chapterAudio %}<a href="{{ book.chapterAudio }}" download>Listen to Chapter One</a>{% endif %}
                 <a href="/publications/">All books <span aria-hidden="true">&rarr;</span></a>
             </p>
         </div>
