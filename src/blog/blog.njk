@@ -5,7 +5,7 @@ pagination:
   alias: posts
 permalink: "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}"
 eleventyComputed:
-  title: "Blog{% if pagination.pageNumber > 0 %}: Page {{ pagination.pageNumber + 1 }}{% endif %}"
+  title: "Essays{% if pagination.pageNumber > 0 %}: Page {{ pagination.pageNumber + 1 }}{% endif %}"
 ---
 {% extends "layouts/base.njk" %}
 
@@ -17,9 +17,9 @@ eleventyComputed:
 {% block content %}
 <div class="blog-container">
     <main class="blog-main" data-pagefind-body>
-        <h2 class="archive-heading">
+        <h1 class="archive-heading">
             {{ title }}
-        </h2>
+        </h1>
 
         {% for post in posts %}
             {% set post = post %}

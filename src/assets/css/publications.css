@@ -1,0 +1,97 @@
+/* Publications page only */
+
+.publications {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) 40px;
+}
+
+.publications h1 {
+    margin-bottom: 8px;
+}
+
+.epigraph {
+    margin: 0 0 48px;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.publications .label {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--text-muted);
+}
+
+.book {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+    margin: 28px 0 56px;
+    scroll-margin-top: 20px;
+}
+
+.book-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--accent-color);
+}
+
+.book h3 {
+    margin: 0;
+    font-size: 1.9rem;
+    line-height: 1.15;
+}
+
+.book p {
+    margin: 12px 0 0;
+    color: var(--text-soft);
+}
+
+.book .tagline {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--text-color);
+}
+
+.publications a:not(.button) {
+    color: var(--glow-color);
+    text-underline-offset: 4px;
+}
+
+.samples a {
+    margin-left: 12px;
+}
+
+.publications .note {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.study {
+    padding: 32px;
+    border: 1px solid var(--accent-color);
+    text-align: center;
+}
+
+.study h2 {
+    margin: 0 0 8px;
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    .book {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .book-cover {
+        max-width: 180px;
+    }
+
+    .study {
+        padding: 24px 16px;
+    }
+}

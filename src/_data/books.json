@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "the-mayfly-mutiny",
+    "title": "The Mayfly Mutiny",
+    "status": "published",
+    "released": "2026-04-28",
+    "genre": "Science Fiction",
+    "cover": "/assets/images/cover-mayfly.jpg",
+    "tagline": ["A new world was promised.", "The terms were not."],
+    "synopsis": "A dystopian science fiction novel about power, faith and resistance in a Martian colony built on rigid inequality. When caregiver Marnette Croft begins to question the truths she has always lived by, she finds herself pulled toward a dangerous movement that could change the future of the colony. If it doesn't destroy her first.",
+    "description": "A dystopian science fiction novel about power, faith and resistance in a Martian colony built on rigid inequality.",
+    "amazon": "https://www.amazon.co.uk/dp/B0GX2Z83GD?ref=moavis_nexus",
+    "chapterEbook": "/assets/books/mayfly-mutiny-chapter-1.epub",
+    "chapterAudio": "/assets/books/the-mayfly-mutiny.m4b"
+  },
+  {
+    "slug": "chilli-racers",
+    "title": "Chilli Racers",
+    "status": "in-progress",
+    "genre": "Science Fiction",
+    "cover": "/assets/images/cover-chilli.jpg",
+    "synopsis": "A near-future dystopian thriller about seduction, mentorship, and the cost of authenticity. In a world where internal combustion engines are banned and medical implants can pull you back from death, Flynn is offered something rarer than either: the feeling of being truly alive. All it will cost him is everything he thought he was.",
+    "description": "A near-future dystopian thriller about seduction, mentorship, and the cost of authenticity."
+  },
+  {
+    "slug": "carrier-to-yesterday",
+    "title": "Carrier to Yesterday",
+    "status": "in-progress",
+    "genre": "Science Fiction",
+    "cover": "/assets/images/cover-carrier.jpg",
+    "synopsis": "A science fiction novel about curiosity, chance, and consequences, as two students chase an obscure wrinkle in electromagnetic theory that seems to let a radio signal arrive before it's sent. When their late-night experiments start producing results that shouldn't be possible, they're drawn into a risky attempt to turn physics into an advantage, only to discover that borrowing time comes with a price they never calculated.",
+    "description": "A science fiction novel about curiosity, chance, and consequences, as two students chase an obscure wrinkle in electromagnetic theory."
+  }
+]

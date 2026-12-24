@@ -13,7 +13,7 @@ eleventyExcludeFromCollections: true
 {% block content %}
 <main class="picks-container">
     {% set day = pickDays[0] %}
-    <h2 class="picks-heading">Mo's Newsletter Picks</h2>
+    <h1 class="picks-heading">Mo's Newsletter Picks</h1>
     <p class="picks-date">Latest: <a href="{{ day.url }}"><time datetime="{{ day.date }}">{{ day.dateObj | readableDate }}</time></a></p>
 
     {% include "partials/pick-list.njk" %}

@@ -4,40 +4,48 @@
   "@graph": [
     {
       "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
       "name": {{ site.name | dump | safe }},
-      "url": "{{ site.url }}"
+      "url": "{{ site.url }}/",
+      "description": {{ site.description | dump | safe }},
+      "inLanguage": "en-GB",
+      "publisher": { "@id": "{{ site.url }}/#author" }
     },
     {
       "@type": "Person",
       "@id": "{{ site.url }}/#author",
       "name": {{ site.author.name | dump | safe }},
-      "url": "{{ site.url }}",
-      "sameAs": [
-        "{{ site.substackUrl }}"
-      ]
-    },
-    {
-      "@type": "Book",
-      "name": "The Mayfly Mutiny",
-      "author": { "@id": "{{ site.url }}/#author" },
-      "url": "https://www.amazon.co.uk/dp/B0GX2Z83GD?ref=moavis_nexus",
-      "genre": "Science Fiction",
-      "description": "A dystopian science fiction novel about power, faith and resistance in a Martian colony built on rigid inequality."
-    },
-    {
-      "@type": "Book",
-      "name": "Chilli Racers",
-      "author": { "@id": "{{ site.url }}/#author" },
-      "genre": "Science Fiction",
-      "description": "A near-future dystopian thriller about seduction, mentorship, and the cost of authenticity."
-    },
-    {
-      "@type": "Book",
-      "name": "Carrier to Yesterday",
-      "author": { "@id": "{{ site.url }}/#author" },
-      "genre": "Science Fiction",
-      "description": "A science fiction novel about curiosity, chance, and consequences, as two students chase an obscure wrinkle in electromagnetic theory."
+      "alternateName": "Mo Avis",
+      "url": "{{ site.url }}/",
+      "image": "{{ site.url }}{{ site.defaultOgImage }}",
+      "description": {{ site.author.description | dump | safe }},
+      "jobTitle": {{ site.author.roles | dump | safe }},
+      "knowsAbout": {{ site.author.topics | dump | safe }},
+      "sameAs": {{ site.profiles | dump | safe }}
     }
+    {%- if page.url == "/" %},
+    {
+      "@type": "WebPage",
+      "@id": "{{ site.url }}/#webpage",
+      "url": "{{ site.url }}/",
+      "name": {{ seoTitle | dump | safe }},
+      "description": {{ description | dump | safe }},
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "about": { "@id": "{{ site.url }}/#author" }
+    }
+    {%- endif %}
+    {%- for book in books %},
+    {
+      "@type": "Book",
+      "name": {{ book.title | dump | safe }},
+      "author": { "@id": "{{ site.url }}/#author" },
+      {% if book.amazon %}"url": {{ book.amazon | dump | safe }},{% endif %}
+      {% if book.released %}"datePublished": "{{ book.released }}",{% endif %}
+      "image": "{{ site.url }}{{ book.cover }}",
+      "genre": {{ book.genre | dump | safe }},
+      "description": {{ book.description | dump | safe }}
+    }
+    {%- endfor %}
   ]
 }
 </script>

@@ -1,0 +1,21 @@
+{% set wires = home.wires %}
+{% if wires %}
+<section class="wires" aria-labelledby="wires-label">
+    <div class="band-heading">
+        <h2 class="label" id="wires-label">Across the Wires</h2>
+        <p class="dateline"><time datetime="{{ wires.date }}">{{ wires.dateObj | readableDate }}</time></p>
+    </div>
+    <ul class="wire-list">
+        {% for story in wires.stories %}
+        <li>
+            <a href="{{ story.url }}" target="_blank" rel="noopener noreferrer">
+                <span class="wire-source">{{ story.outlet }}</span>
+                <span class="wire-headline">{{ story.headline }}</span>
+                <span class="wire-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+        </li>
+        {% endfor %}
+    </ul>
+    <p class="more"><a href="{{ wires.url }}">All today's stories <span aria-hidden="true">&rarr;</span></a></p>
+</section>
+{% endif %}

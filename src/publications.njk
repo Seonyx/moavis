@@ -1,0 +1,61 @@
+---
+title: "Publications"
+description: "Novels by Maureen Avis: The Mayfly Mutiny, with a free first chapter as an eBook or audiobook, and the books in progress."
+permalink: /publications/
+eleventyExcludeFromCollections: true
+---
+{% extends "layouts/base.njk" %}
+
+{% block head %}
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | assetUrl }}">
+{% include "partials/jsonld-home.njk" %}
+{% endblock %}
+
+{% block content %}
+<main class="publications">
+    <h1>Publications</h1>
+    <p class="epigraph">"A novel is never anything but a philosophy expressed in images."<br><small>Albert Camus, Lyrical and Critical Essays</small></p>
+
+    <section aria-labelledby="published">
+        <h2 class="label" id="published">Published works</h2>
+        {% for book in books | publishedBooks %}
+        <article class="book" id="{{ book.slug }}">
+            <div class="book-cover">{% picture book.cover, book.title + " cover", "(max-width: 600px) 40vw, 240px", [200, 300, 480, 800], false %}</div>
+            <div>
+                <h3>{{ book.title }}</h3>
+                {% if book.tagline %}<p class="tagline">{{ book.tagline | join(" ") }}</p>{% endif %}
+                <p>{{ book.synopsis }}</p>
+                {% if book.amazon %}<p><a class="button" href="{{ book.amazon }}" target="_blank" rel="noopener noreferrer">Buy on Amazon</a></p>{% endif %}
+                {% if book.chapterEbook or book.chapterAudio %}
+                <p class="samples">Download Chapter One for free:
+                    {% if book.chapterEbook %}<a href="{{ book.chapterEbook }}" download>eBook</a>{% endif %}
+                    {% if book.chapterAudio %}<a href="{{ book.chapterAudio }}" download>Audiobook</a>{% endif %}
+                </p>
+                {% if book.chapterEbook %}<p class="note">The eBook needs a reading app such as Apple Books or Google Play Books.</p>{% endif %}
+                {% endif %}
+            </div>
+        </article>
+        {% endfor %}
+    </section>
+
+    <section aria-labelledby="in-progress">
+        <h2 class="label" id="in-progress">Works in progress</h2>
+        {% for book in books | booksInProgress %}
+        <article class="book" id="{{ book.slug }}">
+            <div class="book-cover">{% picture book.cover, book.title + " cover", "(max-width: 600px) 40vw, 240px", [200, 300, 480, 800], false %}</div>
+            <div>
+                <h3>{{ book.title }}</h3>
+                <p>{{ book.synopsis }}</p>
+            </div>
+        </article>
+        {% endfor %}
+    </section>
+
+    <section class="study" aria-labelledby="study">
+        <h2 id="study">Enter The Study</h2>
+        <p>If you have questions about the work, the world, or the shadows between the lines, the Author is available. Please speak clearly; the mind is old and the answers are deliberate.</p>
+        <p><a class="button" href="https://discord.gg/hXXyQsQYG8" target="_blank" rel="noopener noreferrer">Talk to the Author</a></p>
+        <p class="note">For business enquiries you can reach my agent at <a href="https://www.seonyx.com/contact">seonyx.com/contact</a></p>
+    </section>
+</main>
+{% endblock %}

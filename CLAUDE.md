@@ -21,6 +21,9 @@ messages starting `picks:`, and touches nothing else. To correct a day, fix the 
 Nobby, or the job will overwrite the change. The archived summaries are exempt from the
 no-em-dash rule, which covers new writing in Mo's voice.
 
+`src/home-slots/` is also written by scripts on other servers, one small JSON file per homepage
+section. The folder only exists once a script has used it. Formats and rules: `docs/home-slots.md`.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project
@@ -43,6 +46,7 @@ Node version pinned in `.nvmrc`. Eleventy builds `src/` → `_site/`. Pagefind t
 npm install
 npm run dev      # eleventy --serve, live preview at http://localhost:8080
 npm run build    # eleventy build + pagefind index (what Cloudflare runs)
+npm test         # rules that fill the homepage sections
 ```
 
 `npm run build:eleventy` and `npm run build:pagefind` run the two stages individually.
@@ -59,7 +63,8 @@ global data `src/_data`. Template engine is Nunjucks (`.njk`); Markdown for post
 
 ```
 src/
-  index.njk              # home page (the three books)
+  index.njk              # home page: magazine front page, filled automatically (see below)
+  publications.njk       # the books: published, then in progress -> /publications/
   bio.njk                # author bio page
   links.njk              # links page
   404.njk                # "page not found" -> /404.html (Cloudflare serves it for unknown URLs)
@@ -73,6 +78,8 @@ src/
   _data/
     site.json            # site-wide metadata (name, url, GA id, feed url, OG image)
     categoryLabels.json  # slug -> display name map for blog categories
+    books.json           # the books: homepage feature, Publications page and JSON-LD
+    topics.json          # homepage topic buttons: permanent ones and merged categories
     picks/               # daily picks data, written by the archive job
     media/               # daily video details, written by the archive job
     pickDays.js          # loads picks/ and media/, newest day first
@@ -80,15 +87,18 @@ src/
   _includes/
     layouts/             # base.njk, page.njk, post.njk
     partials/            # header, footer, sidebar, post-card, JSON-LD blocks
+    partials/home/       # one partial per homepage section
   blog/
     blog.njk             # blog index
     archive.njk          # year/month archive pages
     category.njk         # per-category pages
+    topic.njk            # merged topics, e.g. Creativity -> /blog/topic/creativity/
     posts/
       *.md               # one Markdown file per post (date-prefixed filename)
       posts.json         # shared front-matter defaults for all posts
   assets/
-    css/                 # site.css, home.css, blog.css, bio.css, links.css
+    css/                 # site.css (shared), then one per page type
+    js/                  # home.js (homepage players), share.js
     images/              # covers, portraits, post images, og-default.jpg
   favicon_io/            # favicons + site.webmanifest, passthrough-copied to root
 ```
@@ -101,6 +111,18 @@ verification file), put it in `src/` and add a passthrough line — do **not** d
 project root, where Eleventy ignores it. Current passthroughs: `src/assets`,
 `src/assets/images`, `src/favicon_io` (→ `/`), `src/robots.txt`, `src/BingSiteAuth.xml`.
 
+### Homepage sections
+
+`lib/home-slots.js` decides what each dynamic section shows and exposes it as `collections.home`.
+A section uses its file in `src/home-slots/` if a script has supplied a valid, current one, and
+otherwise fills itself from posts, picks, media and books. Nothing on the homepage needs weekly
+editing. Across the Wires shows one story per news event (`lib/distinct-stories.js`), even if
+that leaves a short list.
+
+The `picture` shortcode makes smaller copies of images at build time and is asynchronous. Never put
+an `{% include %}` of a partial that uses it inside an `if` or a `for`: Nunjucks silently drops the
+content. Put the check inside the partial instead.
+
 ### Custom filters & collections
 
 `.eleventy.js` defines date filters (Luxon), `autoExcerpt`, `categoryDisplayName`,
@@ -109,10 +131,11 @@ project root, where Eleventy ignores it. Current passthroughs: `src/assets`,
 
 ## Content
 
-Three novels, in order on the home page:
-1. **The Mayfly Mutiny** — published; has Amazon buy link with GA event tracking (`amazon_click`).
-2. **Chilli Racers** — coming Summer 2026.
-3. **Carrier to Yesterday** — coming Autumn 2026.
+Three novels, in `src/_data/books.json`. To release one, set its `status` to `published` and add
+`released` and `amazon`; the homepage and Publications page follow. Don't give dates for the others.
+1. **The Mayfly Mutiny**: published 28 April 2026.
+2. **Chilli Racers**: in progress.
+3. **Carrier to Yesterday**: in progress.
 
 Blog posts live in `src/blog/posts/` as date-prefixed Markdown files. Use the
 `new-blog-post` skill to scaffold one. Remember: no em dashes in post content.

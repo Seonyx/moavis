@@ -1,0 +1,19 @@
+{% if home.recent.length %}
+<section class="recent" aria-labelledby="recent-label">
+    <div class="band-heading">
+        <h2 class="label" id="recent-label">Recent Essays</h2>
+    </div>
+    <ul class="recent-list">
+        {% for item in home.recent %}
+        <li>
+            {% if item.image %}
+            <a class="essay-image" href="{{ item.url }}" tabindex="-1" aria-hidden="true">
+                {% picture item.image, item.imageAlt, "(max-width: 700px) 40vw, 390px", [240, 400, 800], false %}
+            </a>
+            {% endif %}
+            <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}

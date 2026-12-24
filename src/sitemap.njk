@@ -14,6 +14,9 @@ eleventyExcludeFromCollections: true
     <loc>{{ site.url }}/bio/</loc>
   </url>
   <url>
+    <loc>{{ site.url }}/publications/</loc>
+  </url>
+  <url>
     <loc>{{ site.url }}/links/</loc>
   </url>
   <url>
@@ -39,6 +42,11 @@ eleventyExcludeFromCollections: true
   {% for slug in collections.postsByCategory %}
   <url>
     <loc>{{ site.url }}/blog/category/{{ slug }}/</loc>
+  </url>
+  {% endfor %}
+  {% for topic in collections.mergedTopics %}
+  <url>
+    <loc>{{ site.url }}/blog/topic/{{ topic.slug }}/</loc>
   </url>
   {% endfor %}
 </urlset>

@@ -6,6 +6,11 @@ const { DateTime } = require("luxon");
 const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
+const Image = require("@11ty/eleventy-img");
+const { resolveHome, publishedBooks, slugsOf } = require("./lib/home-slots.js");
+const loadPickDays = require("./src/_data/pickDays.js");
+const books = require("./src/_data/books.json");
+const topics = require("./src/_data/topics.json");
 
 module.exports = function (eleventyConfig) {
   // --- Plugins ---
@@ -42,6 +47,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/BingSiteAuth.xml");
   eleventyConfig.addPassthroughCopy("src/_redirects");
   eleventyConfig.addPassthroughCopy("src/_headers");
+
+  // Slot files are read by lib/home-slots.js, not by Eleventy, so watch them explicitly.
+  eleventyConfig.addWatchTarget("./src/home-slots/");
 
   // --- Date filters ---
   eleventyConfig.addFilter("readableDate", (date) =>
@@ -131,6 +139,43 @@ module.exports = function (eleventyConfig) {
     return `${url}?v=${hash}`;
   });
 
+  // --- clock filter (seconds -> "5:21") ---
+  eleventyConfig.addFilter("clock", (seconds) => {
+    const s = Math.round(Number(seconds) || 0);
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  });
+
+  // --- narrationUrl filter ---
+  // Local files get a content hash; a slot file may point at another https:// host.
+  eleventyConfig.addFilter("narrationUrl", (src) =>
+    /^https:/.test(src) || !fs.existsSync(path.join(__dirname, "src", src))
+      ? src
+      : eleventyConfig.getFilter("assetUrl")(src)
+  );
+
+  // --- picture shortcode ---
+  // Smaller WebP and original-format copies of an image, made at build time. Whole image,
+  // original proportions, never enlarged. If a file can't be read, the page still builds with
+  // a plain <img>, so one bad image can't hold up the daily deploys.
+  eleventyConfig.addAsyncShortcode("picture", async (src, alt, sizes, widths, priority) => {
+    const attributes = { alt: alt || "", sizes, decoding: "async" };
+    if (priority) attributes.fetchpriority = "high";
+    else attributes.loading = "lazy";
+    try {
+      const metadata = await Image(path.join(__dirname, "src", src), {
+        widths,
+        formats: ["webp", "auto"],
+        outputDir: path.join(__dirname, "_site", "assets", "img"),
+        urlPath: "/assets/img/",
+      });
+      return Image.generateHTML(metadata, attributes);
+    } catch (err) {
+      console.warn(`[picture] ${src}: ${err.message}. Using the original file.`);
+      const esc = (v) => String(v).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+      return `<img src="${esc(src)}" alt="${esc(attributes.alt)}"${priority ? "" : ' loading="lazy"'}>`;
+    }
+  });
+
   // --- xmlEscape filter (RSS plugin v2 no longer registers it globally) ---
   eleventyConfig.addFilter("xmlEscape", (str) =>
     (str || "")
@@ -164,6 +209,30 @@ module.exports = function (eleventyConfig) {
       .filter((p) => !p.data.draft)
       .sort((a, b) => b.date - a.date);
   });
+
+  // What each dynamic section of the homepage shows
+  eleventyConfig.addCollection("home", function (collectionApi) {
+    const posts = collectionApi
+      .getFilteredByGlob("src/blog/posts/*.md")
+      .filter((p) => !p.data.draft)
+      .sort((a, b) => b.date - a.date);
+    return resolveHome({ posts, pickDays: loadPickDays(), books, topics });
+  });
+
+  // Merged topics: several categories on one page. The categories keep their own pages.
+  eleventyConfig.addCollection("mergedTopics", function (collectionApi) {
+    const posts = collectionApi
+      .getFilteredByGlob("src/blog/posts/*.md")
+      .filter((p) => !p.data.draft)
+      .sort((a, b) => b.date - a.date);
+    return topics.merged.map((topic) => ({
+      ...topic,
+      posts: posts.filter((p) => slugsOf(p).some((s) => topic.categories.includes(s))),
+    }));
+  });
+
+  eleventyConfig.addFilter("publishedBooks", publishedBooks);
+  eleventyConfig.addFilter("booksInProgress", (list) => list.filter((b) => b.status !== "published"));
 
   // Posts grouped by YYYY/MM for archive pages
   eleventyConfig.addCollection("postsByYearMonth", function (collectionApi) {

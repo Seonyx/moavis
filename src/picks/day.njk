@@ -18,7 +18,7 @@ eleventyComputed:
 {% block content %}
 <main class="picks-container">
     <p class="picks-back"><a href="/picks/">All picks</a></p>
-    <h2 class="picks-heading">Mo's Newsletter Picks</h2>
+    <h1 class="picks-heading">Mo's Newsletter Picks</h1>
     <p class="picks-date"><time datetime="{{ day.date }}">{{ day.dateObj | readableDate }}</time></p>
 
     {% include "partials/pick-list.njk" %}

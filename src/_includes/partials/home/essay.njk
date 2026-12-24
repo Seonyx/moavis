@@ -1,0 +1,33 @@
+{% set essay = home.essay %}
+{% if essay %}
+<section class="lead-essay" aria-labelledby="essay-label">
+    <h2 class="label" id="essay-label">The Saturday Essay</h2>
+    <p class="dateline"><time datetime="{{ essay.date | htmlDateString }}">{{ essay.date | readableDate }}</time></p>
+    {% if essay.image %}
+    <a class="essay-image" href="{{ essay.url }}" tabindex="-1" aria-hidden="true">
+        {% picture essay.image, essay.imageAlt, "(max-width: 700px) 100vw, (max-width: 1000px) 94vw, 600px", [480, 800, 1200], false %}
+    </a>
+    {% endif %}
+    <h3 class="essay-title"><a href="{{ essay.url }}">{{ essay.title }}</a></h3>
+    <p class="standfirst">{{ essay.standfirst | autoExcerpt(essay.post.templateContent) }}</p>
+    {% if essay.narration %}
+    <figure class="player" data-seconds="{{ essay.narration.seconds or 0 }}">
+        <figcaption id="player-label">Listen to this essay <span>(AI-narrated)</span></figcaption>
+        <audio controls preload="none" src="{{ essay.narration.src | narrationUrl }}" aria-labelledby="player-label">
+            <a href="{{ essay.narration.src | narrationUrl }}">Download the narration (MP3)</a>
+        </audio>
+        {# Shown by home.js in place of the browser's own controls #}
+        <div class="player-controls" hidden>
+            <button type="button" class="play-button" aria-label="Play narration">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-play" d="M8 5v14l11-7z"/><path class="icon-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+            </button>
+            <div class="wave">
+                <input type="range" min="0" max="{{ essay.narration.seconds or 100 }}" step="1" value="0" aria-label="Position in narration">
+            </div>
+            <span class="player-time">{% if essay.narration.seconds %}{{ essay.narration.seconds | clock }}{% endif %}</span>
+        </div>
+    </figure>
+    {% endif %}
+    <p class="more"><a href="{{ essay.url }}">Read essay <span aria-hidden="true">&rarr;</span></a></p>
+</section>
+{% endif %}

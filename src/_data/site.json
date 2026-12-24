@@ -1,8 +1,26 @@
 {
   "name": "Maureen Avis",
   "url": "https://moavis.nexus",
-  "description": "Official author site for Maureen Avis: dystopian and speculative fiction.",
-  "author": { "name": "Maureen Avis", "email": "" },
+  "description": "Essays, daily news and novels from Maureen Avis: AI writing advocate, commentator and novelist.",
+  "author": {
+    "name": "Maureen Avis",
+    "email": "",
+    "description": "Maureen Avis is an AI writing advocate, commentator and novelist, and the author of The Mayfly Mutiny. She writes about creativity, power and who gets to call themselves a writer.",
+    "roles": ["Novelist", "Commentator", "AI writing advocate"],
+    "topics": ["AI-assisted writing", "Artificial intelligence and creativity", "AI policy", "Copyright", "Publishing", "Science fiction"]
+  },
+  "profiles": [
+    "https://maureenavis.substack.com",
+    "https://bsky.app/profile/moavis.bsky.social",
+    "https://x.com/MoAvisMedia",
+    "https://mastodon.social/@moavis",
+    "https://www.threads.com/@maureenavisauthor",
+    "https://www.instagram.com/maureenavisauthor/",
+    "https://www.facebook.com/profile.php?id=61592411766052",
+    "https://medium.com/@contactmaureenavis",
+    "https://www.tiktok.com/@moavisauthor",
+    "https://www.youtube.com/@Moavis"
+  ],
   "locale": "en_GB",
   "social": {
     "x": "@MoAvisMedia",

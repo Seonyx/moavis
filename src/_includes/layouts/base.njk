@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    {%- set metaTitle = title or site.name -%}
+    {%- set metaTitle = seoTitle or title or site.name -%}
     {%- set metaDescription = description or excerpt or site.description -%}
     {%- set metaImage = site.url ~ (ogImage or image or site.defaultOgImage) -%}
     {%- set metaImageAlt = imageAlt or title or site.name -%}
     {%- set metaUrl = site.url ~ page.url -%}
 
-    <title>{% if title %}{{ title }} | {{ site.name }}{% else %}{{ site.name }} | Official Author Site{% endif %}</title>
+    <title>{% if seoTitle %}{{ seoTitle }}{% elif title %}{{ title }} | {{ site.name }}{% else %}{{ site.name }} | Official Author Site{% endif %}</title>
     <meta name="description" content="{{ metaDescription }}">
     <meta name="author" content="{{ site.author.name }}">
     {% if keywords %}<meta name="keywords" content="{% if keywords is string %}{{ keywords }}{% else %}{{ keywords | join(', ') }}{% endif %}">{% endif %}
@@ -50,6 +50,7 @@
     <link rel="icon" href="/favicon.ico">
 
     <!-- Shared styles -->
+    <link rel="preload" href="/assets/fonts/newsreader-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/site.css' | assetUrl }}">
 
     {% block head %}{% endblock %}

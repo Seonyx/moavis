@@ -1,0 +1,9 @@
+{# Two permanent topics, then the four most active, then everything. Rules: src/_data/topics.json #}
+<nav class="topics" aria-label="Topics">
+    <ul>
+        {% for topic in home.categories %}
+        <li><a href="{{ topic.url }}">{{ topic.label or (topic.slug | categoryDisplayName) }}</a></li>
+        {% endfor %}
+        <li><a href="/blog/">All Topics</a></li>
+    </ul>
+</nav>

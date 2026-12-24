@@ -1,0 +1,20 @@
+{% set book = home.book %}
+{% if book %}
+<section class="book-feature" aria-labelledby="book-label">
+    <h2 class="label" id="book-label">Mo's Books</h2>
+    <div class="book-body">
+        <a class="book-cover" href="/publications/">
+            {% picture book.cover, book.title + " cover", "(max-width: 700px) 40vw, 260px", [200, 300, 400, 600, 800], false %}
+        </a>
+        <div class="book-text">
+            {% if book.tagline %}<p class="tagline">{% for line in book.tagline %}<span>{{ line }}</span> {% endfor %}</p>{% endif %}
+            {% if book.amazon %}<a class="button" href="{{ book.amazon }}" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>{% endif %}
+            {% if book.chapterEbook %}<a class="button button-outline" href="{{ book.chapterEbook }}" download>Read Chapter One <small>Free eBook download</small></a>{% endif %}
+            <p class="more">
+                {% if book.chapterAudio %}<a href="{{ book.chapterAudio }}" download>Listen to Chapter One</a>{% endif %}
+                <a href="/publications/">All books <span aria-hidden="true">&rarr;</span></a>
+            </p>
+        </div>
+    </div>
+</section>
+{% endif %}

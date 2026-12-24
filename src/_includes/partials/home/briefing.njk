@@ -1,0 +1,24 @@
+{% set video = home.briefing %}
+{% if video %}
+<section class="briefing" aria-labelledby="briefing-label">
+    <h2 class="label" id="briefing-label">Daily Briefing</h2>
+    <p class="dateline"><time datetime="{{ video.date }}">{{ video.dateObj | readableDate }}</time></p>
+    <div class="briefing-body">
+        <div class="briefing-video{% if video.width > video.height %} is-wide{% endif %}">
+            <video controls playsinline preload="none" width="{{ video.width }}" height="{{ video.height }}" poster="{{ video.poster }}" aria-labelledby="briefing-title">
+                <source src="{{ video.video }}" type="video/mp4">
+                <a href="{{ video.video }}">Download the video (MP4)</a>
+            </video>
+            {# Shown by home.js #}
+            <button type="button" class="video-play" aria-label="Play today's briefing" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            {% if video.seconds %}<span class="video-length" hidden>{{ video.seconds | clock }}</span>{% endif %}
+        </div>
+        <div class="briefing-text">
+            <h3 class="briefing-title" id="briefing-title"><a href="{{ video.url }}">{{ video.title }}</a></h3>
+            <p class="more"><a href="{{ video.url }}">Transcript and stories <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+    </div>
+</section>
+{% endif %}
