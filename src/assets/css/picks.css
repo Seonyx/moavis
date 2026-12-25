@@ -41,17 +41,12 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    column-gap: 16px;
+    gap: 4px 16px;
     margin: 4px 0 24px;
 }
 
 .picks-bar p {
     margin: 0;
-}
-
-.picks-all {
-    font-family: var(--display-font);
-    font-size: 0.9rem;
 }
 
 .picks-note {

@@ -16,7 +16,7 @@ eleventyExcludeFromCollections: true
     <h1 class="picks-heading">Mo's Newsletter Picks</h1>
     <div class="picks-bar">
         <p class="picks-date">Latest: <a href="{{ day.url }}"><time datetime="{{ day.date }}">{{ day.dateObj | readableDate }}</time></a></p>
-        <p class="picks-all"><a href="#all-picks">All picks <span aria-hidden="true">&darr;</span></a></p>
+        <p><a href="#all-picks">See all previous picks <span aria-hidden="true">&darr;</span></a></p>
     </div>
 
     {% include "partials/pick-list.njk" %}
