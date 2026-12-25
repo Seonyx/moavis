@@ -83,9 +83,13 @@ She said, “Well, you’d be able to hear yourself breathing.”
 
 I can still remember how lonely that made me feel.
 
-**Where did you acquire the English accent?**
+**You’re American. Why do you insist on spelling everything in British English?**
 
-According to my mother, somewhere between Heathrow and the phone box I rang her from to say I’d arrived safely. I went over for a year as a student. I brought the spelling home as well. That seems to upset people considerably more.
+I went to England for a year as a student. I came back with the spelling, the vocabulary and a perfectly respectable tea habit.
+
+**But you kept the accent?**
+
+Well, I thought I ought to bring something of my own home.
 
 **And the eyebrow?**
 
