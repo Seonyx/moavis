@@ -1,0 +1,14 @@
+{% extends "layouts/base.njk" %}
+
+{# The About page: a magazine feature. The words and photos are in src/bio.md. #}
+
+{% block head %}
+<link rel="stylesheet" href="{{ '/assets/css/profile.css' | assetUrl }}">
+{% include "partials/jsonld-home.njk" %}
+{% endblock %}
+
+{% block content %}
+<main class="profile">
+{{ content | safe }}
+</main>
+{% endblock %}

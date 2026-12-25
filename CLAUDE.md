@@ -65,7 +65,7 @@ global data `src/_data`. Template engine is Nunjucks (`.njk`); Markdown for post
 src/
   index.njk              # home page: magazine front page, filled automatically (see below)
   publications.njk       # the books: published, then in progress -> /publications/
-  bio.njk                # author bio page
+  bio.md                 # About page: a magazine-style interview, laid out by layouts/profile.njk
   links.njk              # links page
   404.njk                # "page not found" -> /404.html (Cloudflare serves it for unknown URLs)
   picks/
@@ -85,7 +85,7 @@ src/
     pickDays.js          # loads picks/ and media/, newest day first
     pickMonths.js        # the same days grouped by month
   _includes/
-    layouts/             # base.njk, page.njk, post.njk
+    layouts/             # base.njk, page.njk, post.njk, profile.njk (About page)
     partials/            # header, footer, sidebar, post-card, JSON-LD blocks
     partials/home/       # one partial per homepage section
   blog/

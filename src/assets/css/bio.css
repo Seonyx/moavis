@@ -4,13 +4,6 @@
     padding: 40px 20px 80px;
 }
 
-.bio-image {
-    width: 100%;
-    height: auto;
-    margin-bottom: 40px;
-    border: 1px solid var(--accent-color);
-}
-
 .bio-body p {
     font-family: var(--serif-font);
     font-size: 1.1rem;

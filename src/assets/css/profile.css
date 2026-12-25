@@ -1,0 +1,207 @@
+/* About page only: a magazine profile, dark at both ends with ivory pages between */
+
+.profile {
+    --ivory: #f7efe0;
+    --ink: #1c1713;
+    --vermilion: #c63519;
+    container-type: inline-size; /* so 50cqi is half the page, scrollbar excluded */
+}
+
+/* The opening photo sits flush under the header rule */
+.site-header:has(+ .profile) {
+    margin-bottom: 0;
+}
+
+/* Photos are always shown whole */
+.profile img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* --- Opening: words left, desk portrait right --- */
+.profile-opening {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(58%, 1000px);
+    align-items: center;
+}
+
+.profile-title {
+    /* Lines up with the wordmark, which is centred in --page-width */
+    padding: 32px 28px 32px max(var(--gutter), 50cqi - var(--page-width) / 2 + var(--gutter));
+}
+
+.profile-title h1 {
+    margin: 20px 0 24px;
+    font-size: clamp(2.4rem, 0.9rem + 2.8vw, 3.4rem);
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+}
+
+.profile-title p:last-child {
+    margin: 0;
+    font-size: clamp(1.2rem, 1rem + 0.6vw, 1.5rem);
+    line-height: 1.4;
+    color: var(--text-soft);
+}
+
+/* --- The interview --- */
+.profile-page {
+    padding: 72px var(--gutter);
+    background: var(--ivory);
+    color: var(--ink);
+}
+
+.profile-text {
+    display: flow-root;
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.profile-text p {
+    margin: 0 0 1em;
+}
+
+/* A question sits close to its answer and apart from what came before */
+.profile-text p:has(> strong) {
+    margin: 1.7em 0 0.3em;
+}
+
+.profile-text > :first-child {
+    margin-top: 0;
+}
+
+.profile-text > :last-child {
+    margin-bottom: 0;
+}
+
+.profile-text h2 {
+    margin: 2em 0 0.6em;
+    padding-top: 0.9em;
+    border-top: 3px solid var(--vermilion);
+    font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.7rem);
+    line-height: 1.1;
+}
+
+.profile-start > p:first-child {
+    font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem);
+    line-height: 1.25;
+}
+
+.profile-vinyl {
+    float: right;
+    width: 46%;
+    margin: 8px 0 20px 32px;
+}
+
+@media (min-width: 1100px) {
+    .profile-vinyl {
+        width: 480px;
+        margin-right: -180px;
+    }
+}
+
+/* --- Triptych: the photos stop growing at 507 x 760, the middle takes the rest --- */
+.profile-triptych {
+    display: grid;
+    grid-template-columns: min(100% / 3, 507px) minmax(0, 1fr) min(100% / 3, 507px);
+    background: var(--vermilion);
+}
+
+.profile-exchange {
+    align-self: center;
+    padding: 32px;
+    color: var(--ivory);
+    text-align: center;
+}
+
+.profile-exchange p {
+    margin: 0;
+    font-size: clamp(1.2rem, 1rem + 0.7vw, 1.6rem);
+    line-height: 1.3;
+    text-wrap: balance;
+}
+
+.profile-exchange p + p {
+    margin-top: 0.5em;
+    font-size: clamp(2.1rem, 1rem + 3.2vw, 4.4rem);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -0.015em;
+}
+
+/* --- Closing panel: telescope left, the book right --- */
+.profile-closing {
+    display: grid;
+    grid-template-columns: min(58%, 1000px) minmax(0, 1fr);
+    align-items: center;
+}
+
+.profile-book {
+    padding: 32px max(var(--gutter), 50cqi - var(--page-width) / 2 + var(--gutter)) 32px 40px;
+}
+
+.profile-book h2 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 1.2rem + 2vw, 3.2rem);
+    line-height: 1.08;
+}
+
+.profile-book p {
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    color: var(--text-soft);
+}
+
+.profile-book .profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 760px) {
+    .profile-opening,
+    .profile-closing {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .profile-opening .profile-photo {
+        order: -1;
+    }
+
+    .profile-title,
+    .profile-book {
+        padding: 28px var(--gutter) 40px;
+    }
+
+    .profile-page {
+        padding-block: 48px;
+    }
+
+    /* The two photos side by side, the exchange across the full width below */
+    .profile-triptych {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .profile-exchange {
+        grid-area: 2 / 1 / auto / span 2;
+        padding: 40px var(--gutter);
+    }
+}
+
+@media (max-width: 600px) {
+    .profile-text {
+        font-size: 1.15rem;
+    }
+
+    .profile-vinyl {
+        float: none;
+        width: auto;
+        margin: 28px calc(-1 * var(--gutter));
+    }
+}
