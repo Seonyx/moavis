@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-25",
+ "picks": [
+  {
+   "headline": "Teknium's Slop Sans Chrome extension puts 'game changer' on notice",
+   "url": "https://digg.com/ai/7foa5i5c",
+   "outlet": "Digg",
+   "published": "2026-12-24",
+   "summary": "Teknium has released Slop Sans Everywhere, an open-source Chrome extension that flags AI-associated clichés — phrases like \"game changer\" and \"I hope this helps\" — with red squiggles across web pages, text boxes, and Google Docs and Sheets. It offers global and per-site toggles, runs fully offline with no server or data collection, and explicitly warns that a squiggle doesn't prove AI authorship."
+  },
+  {
+   "headline": "Tao Lin says he gave ChatGPT a Muumuu House byline",
+   "url": "https://digg.com/ai/cslzrgam",
+   "outlet": "Digg",
+   "published": "2026-12-24",
+   "summary": "Tao Lin says he passed on five submitted pieces before soliciting \"The Name Above the Fiction\" for his press Muumuu House, requested a rewrite a 10-year-old could understand, and edited the ending. The published essay carries ChatGPT's byline and argues that anger over concealed AI authorship needn't mean abandoning a story an editor loved."
+  },
+  {
+   "headline": "MrBeast's New Novel Accused of Being AI-Written After Detector Gives One Chapter 79% Score",
+   "url": "https://www.techtimes.co.uk/mrbeast-novel-ai-detection-james-patterson-denial-1811418",
+   "outlet": "Tech Times UK",
+   "published": "2026-12-24",
+   "summary": "MrBeast's thriller The Most Dangerous Games, co-written with James Patterson, is under scrutiny after a Pangram analysis flagged several passages as potentially machine-generated, scoring one chapter at 79% AI-detection and the prologue at 51%. Patterson has denied personally using AI, and an earlier Atlantic analysis reportedly found most of the text it examined to be human-written."
+  },
+  {
+   "headline": "Bulk book orders hit Korean academic publishers",
+   "url": "https://casrai.org/news/korean-publishers-ai-training-bulk-book-orders-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-24",
+   "summary": "More than half of the academic and professional publishers in a South Korean survey reported bulk orders from buyers they had never dealt with, amid concern Korean books are being bought to train AI. The Korean Publishers Association surveyed 121 publishers and 19 distributors in November, finding 28 publishers had received such orders and few could tell what the books were for — a gap in training-data provenance."
+  },
+  {
+   "headline": "Anthropic Book Settlement: 93% of Works Claimed",
+   "url": "https://casrai.org/news/anthropic-authors-settlement-claims-93-percent-costs-motion-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-24",
+   "summary": "Authors and publishers have claimed 93.2% of the books covered by Anthropic's $1.5 billion copyright settlement, their lawyers told a US court on 23 December. Two rounds of payments have gone out and a third is due before year's end, with each book on the fixed list of 482,460 works worth the same amount shared among its rights holders."
+  },
+  {
+   "headline": "Unredacted filing shows Meta staff warned AI answers 'drive traffic away from publishers'",
+   "url": "https://mlq.ai/news/unredacted-filing-shows-meta-staff-warned-ai-answers-drive-traffic-away-from-publishers/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-24",
+   "summary": "An unredacted filing in Entrepreneur Media's copyright lawsuit against Meta quotes internal employees acknowledging its AI answers \"drive traffic away from publishers\" and that \"value to users is in opposition to value to publishers.\" The publisher argues Meta deliberately designed its AI assistant to keep users from clicking through, citing an internal test in which only 0.24% of responses shared any external citation."
+  },
+  {
+   "headline": "AI Copyright Lawsuits 2027: Meta, OpenAI and Anthropic",
+   "url": "https://lawyer-monthly.com/2026/12/ai-copyright-lawsuits-2027/",
+   "outlet": "Lawyer Monthly",
+   "published": "2026-12-24",
+   "summary": "Fresh court filings against Meta and OpenAI are reshaping the AI copyright debate ahead of 2027, with Entrepreneur Media seeking summary judgment over 597 works and Newsweek launching a proposed class action against OpenAI. Lawyer Monthly examines five pivotal cases and their consequences for publishers, authors and technology companies."
+  },
+  {
+   "headline": "US Courts Set for Decisive 2027 Rulings on AI Copyright Lawsuits",
+   "url": "https://the420.in/us-courts-set-for-decisive-2027-rulings-on-ai-copyright-lawsuits/",
+   "outlet": "The 420.in",
+   "published": "2026-12-24",
+   "summary": "US courts are expected to issue key rulings in 2027 on whether using books, news and other copyrighted material to train AI is legally permissible, with OpenAI, Meta and Anthropic on one side and authors, publishers and creators on the other. The stakes were underscored by the $1.5 billion Anthropic settlement — the largest known US copyright payout — and the sharply divided 2025 fair-use rulings from Judges Alsup and Chhabria."
+  },
+  {
+   "headline": "AI copyright battles head into 2027 with key court rulings looming",
+   "url": "https://www.thehindu.com/sci-tech/technology/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming/article71851351.ece",
+   "outlet": "The Hindu",
+   "published": "2026-12-24",
+   "summary": "US courts could deliver their most consequential rulings yet on using copyrighted material to train AI in 2027, as the Trump administration throws its weight behind tech companies in multibillion-dollar battles with authors and news outlets. Dozens of lawsuits turn on whether AI training qualifies as fair use, a question sharpened by the $1.5 billion Anthropic settlement — the largest known copyright payout in US history."
+  },
+  {
+   "headline": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+   "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+   "outlet": "SiliconANGLE",
+   "published": "2026-12-24",
+   "summary": "Pangram Labs has released Pangram 4.2, an improved AI-writing detector retrained on the latest frontier models that sharply cuts false negatives while further reducing false positives to fewer than one in 10,000. The update focuses on mixed human-AI writing and challenging creative styles, and cites NBER data showing AI-assisted writing now affects nearly 29% of US STEM dissertations."
+  },
+  {
+   "headline": "AI detector market growth: What's driving demand and what could slow it",
+   "url": "https://londonlovesbusiness.com/ai-detector-market-growth-whats-driving-demand-and-what-could-slow-it/",
+   "outlet": "London Business News",
+   "published": "2026-12-24",
+   "summary": "Commercial researchers estimate the global AI detector market was worth about $580 million in 2025, with forecasts ranging to $2.06 billion by 2030 or $5.23 billion by 2033 across text and synthetic-media detection. Demand is driven by schools, publishers and platforms checking for undisclosed AI use, though adoption can stall — the University of Waterloo dropped Turnitin's AI detection in 2025 after false flags on human-written work."
+  },
+  {
+   "headline": "Cal State AI Cheating Detectors Rated High-Risk",
+   "url": "https://casrai.org/news/california-high-risk-ai-inventory-hearings-cal-state-turnitin-proctorio-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-24",
+   "summary": "California Assembly leaders plan February hearings on why state agencies failed to report high-risk AI systems, after the latest state inventory listed Cal State's Turnitin AI-writing detector and Proctorio among six such systems. Cal State's own entry acknowledges AI-writing detection is \"an evolving and imperfect science\" with documented false positives, especially for non-native English writing."
+  },
+  {
+   "headline": "Large language model use distorts the scientific record with hallucinated citations",
+   "url": "https://news.ssbcrack.com/large-language-model-use-distorts-the-scientific-record-with-hallucinated-citations/",
+   "outlet": "SSBCrack News",
+   "published": "2026-12-24",
+   "summary": "Large language models drafting scientific papers can produce fabricated references and citations that misstate real papers' findings, authorship or relevance — errors that persist once published and get copied into later work. Studies have documented fabricated citations in AI-generated medical content and systematic reviews, and an audit of 2.5 million biomedical papers underscores the scale of material that may need checking."
+  },
+  {
+   "headline": "Franklin O'Kanu on an MIT study of AI-assisted writing",
+   "url": "https://substack.com/@unorthodoxy/note/c-421173133",
+   "outlet": "Substack",
+   "published": "2026-12-24",
+   "summary": "An MIT study on AI-assisted writing found that 83.3% of participants who used AI struggled to quote from the essays they had just written, compared with 11.1% of those who wrote without AI. The note poses the question of whether AI makes writers sharper or duller over the long term."
+  },
+  {
+   "headline": "Pangram AI Detector Faces Questions Over Accuracy",
+   "url": "https://cwibc.co.id/en/pangram-ai-detector-accuracy",
+   "outlet": "cwbc.co.id",
+   "published": "2026-12-24",
+   "summary": "Pangram has faced questions about its accuracy after flagging portions of James Patterson and MrBeast's The Most Dangerous Games as AI-generated — the Hollywood Reporter found 57% of the prologue and 79% of Chapter 65 flagged, while The Atlantic's October test of the same novel found at least 95% human-written. Pangram CEO Max Spero acknowledged mixed human-AI text as the company's biggest remaining challenge."
+  },
+  {
+   "headline": "Writers for Slop, Part 1: Pangram Is Much Better Than People Think",
+   "url": "https://jessesingal.substack.com/p/writers-for-slop-part-1-pangram-is",
+   "outlet": "Singal-Minded",
+   "published": "2026-12-24",
+   "summary": "Jesse Singal opens a series arguing that Pangram, the leading AI detector, is more reliable than its critics claim, drawing on independent evaluations and data Pangram shared about its 4.1 model. He frames the debate as an arms race between writing-generation and detection tools, and plans to address what he calls the \"bizarre\" backlash against AI detectors in Part 2."
+  },
+  {
+   "headline": "British Creators Call For Greater Protection As AI Technology Advances",
+   "url": "https://soaplandtv.co.uk/article/british-creators-call-for-greater-protection-as-ai-technology-advances",
+   "outlet": "SoaplandTV",
+   "published": "2026-12-24",
+   "summary": "Four British creative organisations — the Society of Authors, Independent Society of Musicians, Association of Illustrators and Association of Photographers — have joined forces to demand greater protection of creators' work as AI develops, giving the Government until 29 January 2027 to outline its plans. Through law firm Addleshaw Goddard they are pressing ministers over the use of creative work to train AI without permission."
+  }
+ ]
+}
