@@ -109,7 +109,7 @@ Files outside the template pipeline are copied verbatim via `addPassthroughCopy`
 `.eleventy.js`. To add a file that must live at the deployed root (e.g. a search-engine
 verification file), put it in `src/` and add a passthrough line — do **not** drop it in the
 project root, where Eleventy ignores it. Current passthroughs: `src/assets`,
-`src/assets/images`, `src/favicon_io` (→ `/`), `src/robots.txt`, `src/BingSiteAuth.xml`.
+`src/favicon_io` (→ `/`), `src/robots.txt`, `src/BingSiteAuth.xml`.
 
 ### Homepage sections
 
