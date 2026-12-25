@@ -35,6 +35,25 @@
     margin: 4px 0 24px;
 }
 
+/* Date on the left, link down to the archive on the right */
+.picks-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 16px;
+    margin: 4px 0 24px;
+}
+
+.picks-bar p {
+    margin: 0;
+}
+
+.picks-all {
+    font-family: var(--display-font);
+    font-size: 0.9rem;
+}
+
 .picks-note {
     color: var(--text-muted);
     font-size: 1rem;
