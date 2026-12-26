@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-26",
+ "picks": [
+  {
+   "headline": "Meta employees said AI answers could drive traffic away from publishers",
+   "url": "https://news.lavx.hu/article/meta-employees-said-ai-answers-could-drive-traffic-away-from-publishers",
+   "outlet": "LavX News",
+   "published": "2026-12-25",
+   "summary": "An unredacted filing in Entrepreneur magazine's copyright lawsuit against Meta quotes employees saying the company's AI answers could divert traffic from publishers. The filing alleges Meta used 715,000 Entrepreneur pages to train Llama 4, that only 0.24% of Meta AI responses cited an external source, and that sales of books most similar to Llama's answers fell 60% after Llama 3 launched."
+  },
+  {
+   "headline": "Tangtang Writing Seeks Financing to Solve Core Pain Point of Poor Endings in AI Novels",
+   "url": "https://eu.36kr.com/en/p/4114779600455425",
+   "outlet": "36Kr",
+   "published": "2026-12-25",
+   "summary": "Tangtang Writing, an AI writing agent for Chinese long-form online novels, is seeking financing to tackle the core problem of memory consistency — later chapters drifting from earlier character settings, foreshadowing, and plot rules. It opened for trial in September 2026 and entered full operation in November, positioning itself as a \"memory-equipped creation assembly line\" for serialized novelists."
+  },
+  {
+   "headline": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited",
+   "url": "https://shattered.io/meta-staff-knew-ai-cuts-publisher-traffic-0-24-percent-citations-dec-25/",
+   "outlet": "Shattered.io",
+   "published": "2026-12-25",
+   "summary": "An unredacted filing in Entrepreneur's suit against Meta quotes staff discussing how Meta AI answers could pull readers away from publishers. The story turns on three figures — 715,000 pages allegedly used to train Llama 4, 0.24% of responses sharing an external citation, and a 60% relative drop in sales of books most similar to Llama's answers."
+  },
+  {
+   "headline": "Bain Report Finds 53% of Young Americans Would Avoid AI-Generated Content",
+   "url": "https://gadget.qoo10.co.id/en/news/young-americans-avoid-ai-generated-content-bain-report/",
+   "outlet": "Qoo10 Gadget",
+   "published": "2026-12-25",
+   "summary": "A Bain report finds that 53% of young Americans would avoid AI-generated content.",
+   "headline_only": true
+  },
+  {
+   "headline": "Four Hot Topics in the Publishing Industry in 2026",
+   "url": "https://www.vietnam.vn/en/bon-diem-nong-trong-nganh-xuat-ban-2026",
+   "outlet": "Vietnam.vn",
+   "published": "2026-12-25",
+   "summary": "A year-end roundup of publishing's four hot topics in 2026: the Anthropic $1.5 billion class-action settlement (roughly $3,000 per book, split with publishers), the fair-use line drawn in the Bartz v. Anthropic ruling, print and distribution pressure, and AI seeping into the creative process — notably MIT Press's Dædalus \"Artful Intelligence\" issue that used AI to generate stories and fabricated author biographies."
+  }
+ ]
+}
