@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-27",
+ "picks": [
+  {
+   "headline": "AI signs on 35% of newer web pages",
+   "url": "https://tickernews.co/ai-signs-show-up-on-one-in-three-newer-web-pages/",
+   "outlet": "Ticker",
+   "published": "2026-12-26",
+   "summary": "About 35% of webpages published after ChatGPT's late-2022 release show signs of AI authorship, according to Pew Research Center's analysis of 490,000 English-language webpages. Pew used a machine-learning model to detect language patterns associated with AI, so the figure is an estimate rather than proof each flagged page was written by AI. Across its sample, 10% of all webpages showed significant signs of AI authorship."
+  },
+  {
+   "headline": "Striking findings from 2026",
+   "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-26-26-striking-findings/",
+   "outlet": "Pew Research Center",
+   "published": "2026-12-26",
+   "summary": "Pew Research Center's year-end roundup leads with its finding that more than a third of webpages published since ChatGPT's release show signs of AI authorship, and notes Americans' views of AI turned more negative in 2026. The rest of the roundup spans views of China versus the US, religious population projections, and a proposed social-media ban for under-16s."
+  },
+  {
+   "headline": "Springer Nature Hit by Cybersecurity Incident",
+   "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
+   "outlet": "CASRAI",
+   "published": "2026-12-26",
+   "summary": "Springer Nature is investigating a cybersecurity incident and has suspended some of its systems, with nature.com and SpringerLink unreachable since 24 December. The outage has cut researchers off from articles, e-books, and the Snapp manuscript submission platform used by more than 1,000 of its journals. The publisher says there is currently no evidence that customer data was affected."
+  },
+  {
+   "headline": "The world's copyright is not the government's property to trade",
+   "url": "https://www.smh.com.au/culture/music/the-world-s-copyright-is-not-the-government-s-property-to-trade-20261227-p61o7p.html",
+   "outlet": "The Sydney Morning Herald",
+   "published": "2026-12-26",
+   "summary": "A film and television composer argues Australia's proposed copyright reform would let AI companies train on creators' works unless they \"opt out,\" in return for a fee to a cultural fund based on data-centre energy use. The plan, presented in a 15 December briefing, is described as breaking earlier assurances from the Attorney-General and Prime Minister that creators' ownership and control would be protected. The piece contrasts creators' treatment with the \"red carpet\" given to OpenAI and Anthropic."
+  },
+  {
+   "headline": "Roxane Gay defends literary magazine against accusations of AI use",
+   "url": "https://www.pressreader.com/usa/the-boston-globe/20261225/282041924279565",
+   "outlet": "The Boston Globe",
+   "published": "2026-12-26",
+   "summary": "Author Roxane Gay has defended a literary magazine against accusations that it published AI-generated work.",
+   "headline_only": true
+  },
+  {
+   "headline": "AI is making everything sound the same",
+   "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
+   "outlet": "Big Think",
+   "published": "2026-12-26",
+   "summary": "Big Think argues that AI, trained on human cultural material, is driving a \"biotic homogenization\" of creative and scientific writing — a monoculture in which everything sounds increasingly the same. The piece frames AI as a \"portmanteau biota\" that is parasitic on human culture, citing Deezer's finding that most tracks uploaded on a busy day were not made by humans. The danger, it argues, is not strangeness but an \"irresistible sameness\" spreading through writing."
+  },
+  {
+   "headline": "Study finds 128,000 AI-made fake citations in 2025 research papers",
+   "url": "https://mlq.ai/news/study-finds-128000-ai-made-fake-citations-in-2025-research-papers/",
+   "outlet": "MLQ.ai",
+   "published": "2026-12-26",
+   "summary": "A Nature study by Cornell and UC Berkeley researchers estimates large language models inserted at least 128,193 fabricated references into papers on four major scientific archives in 2025. Peer review often failed to catch them, with about 46% of confirmed hallucinated citations in bioRxiv preprints persisting into published articles. The authors urge journals and preprint servers to screen references with tools that already exist."
+  },
+  {
+   "headline": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "outlet": "The Decoder",
+   "published": "2026-12-26",
+   "summary": "The Decoder covers the same Nature study, reporting that generative AI flooded the scientific literature with more than 100,000 fabricated citations in 2025 and peer review missed nearly half. Researchers at Cornell, UCLA, and UC Berkeley analyzed 5.5 million papers and found fabricated references especially common in AI-adjacent fields and in papers showing signs of AI-assisted writing. When fake citations named real people, they disproportionately credited well-established, highly cited men."
+  },
+  {
+   "headline": "Meta Spends Over $100 Million a Year on News for AI. What Is Journalism Worth?",
+   "url": "https://openthemagazine.com/technology/meta-spends-over-100-million-a-year-on-news-for-ai-what-is-journalism-worth",
+   "outlet": "Open Magazine",
+   "published": "2026-12-26",
+   "summary": "Open Magazine examines what journalism is worth to AI companies, drawing on court filings that show Meta pays one publisher $11.2 million a year for real-time news access plus $4.39 million more to train on its archive. A Meta licensing lead put the company's total news licensing spend at \"somewhere north of $100 million\" a year. The piece unpacks the distinction between using current reporting to answer questions and licensing archives for training."
+  },
+  {
+   "headline": "Cursed New App Creates Fake Edit History for AI-Generated Documents by Typing Them in Real Time",
+   "url": "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents",
+   "outlet": "Futurism",
+   "published": "2026-12-26",
+   "summary": "As AI detectors grow more sophisticated, accusations are flying through the literary world — most recently Roxane Gay called out a \"witch hunt\" after The Rumpus was accused of publishing AI slop based on the Pangram detector. Futurism reports on Dripwriter, an app that fakes a human editing process by gradually typing text into a Google Doc over days. English professor Matthew Kirschenbaum, who has written about writers' anxiety over technology, called the tool \"appalling, and utterly fascinating.\""
+  },
+  {
+   "headline": "Would You Know If Your Favourite Book Was Written By AI?",
+   "url": "https://soaplandtv.co.uk/article/would-you-know-if-your-favourite-book-was-written-by-ai",
+   "outlet": "SoaplandTV",
+   "published": "2026-12-26",
+   "summary": "SoaplandTV looks at how AI is complicating how publishers assess manuscripts, spotlighting Hachette's decision to cancel the US release of Mia Ballard's horror novel Shy Girl over concerns about AI use. Ballard denied writing the novel with AI herself, saying an editor she had hired used the technology. The case highlights the difficulty of distinguishing AI-assisted from AI-generated writing."
+  }
+ ]
+}
