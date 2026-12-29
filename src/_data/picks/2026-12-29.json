@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-29",
+ "picks": [
+  {
+   "headline": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "outlet": "The Verge",
+   "published": "2026-12-28",
+   "summary": "AI writing is now everywhere — fanfiction sites, op-ed pages, small literary journals — and Pangram, the AI-detection startup founded in 2023, has become the flashpoint. Rather than rebuilding trust, the tool has split the literary world into hostile camps of evangelists and detractors, while a wave of AI accusations rolled through publishing in 2026."
+  },
+  {
+   "headline": "AI Writing Floods Publishing as Pangram Emerges to Detect It",
+   "url": "https://www.techbuzz.ai/articles/ai-writing-floods-publishing-as-pangram-emerges-to-detect-it",
+   "outlet": "The Tech Buzz",
+   "published": "2026-12-28",
+   "summary": "AI-generated text has flooded publishing in 2026, from fanfiction communities to major newspaper op-eds, and Pangram — the 2023 AI-detection startup — has become the industry's lightning rod. Publishers are pulling books over AI accusations, literary prizes are going to stories that look machine-generated, and the literary world can no longer agree on where human creativity ends and AI assistance begins."
+  },
+  {
+   "headline": "How Does Gen Z Really Feel About AI-Generated Content?",
+   "url": "https://www.vice.com/en/article/how-does-gen-z-really-feel-about-ai-generated-content/",
+   "outlet": "VICE",
+   "published": "2026-12-29",
+   "summary": "A Bain & Co. report finds U.S. audiences are increasingly hostile to AI-generated content, with outright refusal jumping from 27% to 38% and 18-to-24-year-olds leading the way (43% to 53%). People tolerate AI for boring tasks, but draw a hard line at it taking over art and expression — many refuse AI-generated books and music on principle."
+  },
+  {
+   "headline": "Tech cheat: How NZers can beat the AI slop by turning up in person",
+   "url": "https://newsroom.co.nz/2026/12/29/tech-cheat-how-nzers-can-beat-the-ai-slop-by-turning-up-in-person/",
+   "outlet": "Newsroom",
+   "published": "2026-12-28",
+   "summary": "A commentary arguing that the best defence against a web increasingly awash in AI slop is showing up in person — real human presence and connection.",
+   "headline_only": true
+  }
+ ]
+}
