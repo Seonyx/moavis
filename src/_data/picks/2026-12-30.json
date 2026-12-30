@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-30",
+ "picks": [
+  {
+   "headline": "Jacaranda withdraws Kailum Graves's work over AI allegations he denies",
+   "url": "https://superpowerdaily.com/posts/jacaranda-withdraws-kailum-graves-s-work-over-ai-allegations-he-denies",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-29",
+   "summary": "Queensland literary journal Jacaranda withdrew two pieces by Australian writer Kailum Graves after investigating AI-authorship allegations, and another prize removed his winning story from its site while the Furphy Literary Award reviews his July win. Graves denies using AI and says Grammarly may have skewed detection results, while the publishers say he declined to share drafts and version history. Detector scores, including a Pangram \"100% AI\" rating, remain assessments rather than proof."
+  },
+  {
+   "headline": "X post claims AI detectors flagged Serena Moss's prizewinning entries",
+   "url": "https://digg.com/ai/2u3vnv6t",
+   "outlet": "Digg",
+   "published": "2026-12-29",
+   "summary": "An X post claims AI detectors flagged Serena Moss's 2025 Furphy-winning entry as 100% AI on GPTZero and Pangram, and her ESU Roly Sussex-winning entry at 100% on GPTZero and 97% on Pangram, with the two prizes totalling AU$22,500. These are claimed detector results, not confirmed AI authorship."
+  },
+  {
+   "headline": "Pangram AI detector: Old-fashioned style can disguise AI text",
+   "url": "https://www.heise.de/en/news/Pangram-AI-detector-Old-fashioned-style-can-disguise-AI-text-11572877.html",
+   "outlet": "heise online",
+   "published": "2026-12-29",
+   "summary": "Journalist and computer scientist Adam Conway spent three months testing Pangram and found it can flag contemporary writing style as AI-generated, even scoring articles he wrote himself as 73% AI. He had ChatGPT write the same story in a 2001 style (judged entirely human) versus a 2026 style (judged entirely AI), and his own pre-2022 articles were never flagged while about 3% of his 2023-24 pieces were. Pangram's human training data all predates 2022, which Conway argues makes the detector mistake newer linguistic habits for AI authorship."
+  },
+  {
+   "headline": "Ash Cole's photo, bio and most reviews of his top book are AI-generated",
+   "url": "https://digg.com/ai/34nrmau0",
+   "outlet": "Digg",
+   "published": "2026-12-29",
+   "summary": "A social media account claims Ash Cole published 52 books in 2026 using an AI-generated author photo and biography, and that most reviews of his top title, \"Day Trading for Beginners,\" are AI-generated. The book averages 4.6 stars across 70 reviews, most of which the account alleges are fake."
+  },
+  {
+   "headline": "AI Copyright Litigation In The U.S.: Separating The Headlines From The Law On Fair Use",
+   "url": "https://www.legal500.com/intelligence/united-states/intellectual-property/ai-copyright-litigation-in-the-us-separating-the-headlines-from-the-law-on-fair-use",
+   "outlet": "Legal 500",
+   "published": "2026-12-29",
+   "summary": "An analysis argues the emerging U.S. legal landscape is increasingly favourable to generative AI training, noting the two federal courts that directly decided the fair-use question both ruled for AI developers and the Department of Justice has backed that view. It contends many pending AI copyright lawsuits actually concern different issues such as DMCA claims, not whether AI training is fair use."
+  },
+  {
+   "headline": "Award-winning Brisbane author denies using AI after work pulled by publisher",
+   "url": "https://www.smh.com.au/national/queensland/brisbane-author-s-work-pulled-by-publisher-amid-ai-allegations-20261229-p61p6y.html",
+   "outlet": "The Sydney Morning Herald",
+   "published": "2026-12-30",
+   "summary": "The University of Queensland-based Jacaranda Journal confirmed it withdrew two short stories by Brisbane author Kailum Graves after the literary community raised concerns about generative AI use, though the publishers stressed the withdrawal was not due to proof but Graves's decision not to share drafts or version history. Graves denies the allegations and says Grammarly may have caused a false positive, while Jacaranda noted AI detection software is not always reliable. Graves also won the Furphy Literary Prize earlier this year for \"The Magpies Have Unionised.\""
+  },
+  {
+   "headline": "Is Gemini Detectable? AI Detectors and SynthID in 2026",
+   "url": "https://undetectable.ai/blog/is-gemini-detectable/",
+   "outlet": "Undetectable AI",
+   "published": "2026-12-29",
+   "summary": "Gemini text, like ChatGPT and Claude output, tends toward predictable wording and smooth rhythm, so detectors flag its raw output reliably; it is easiest to spot when long and unedited and harder when short, heavily rewritten, or only lightly polished. Google's SynthID watermark nudges word choice invisibly, but its public checker is built for images and video, and the text detector is mostly used by developers rather than schools. The piece walks through how Gemini writing gets detected and how to check your own text first."
+  },
+  {
+   "headline": "Network Only: How Medium Treats AI-Written Stories and What Bloggers Should Do About It",
+   "url": "https://goodmenproject.com/education-2/network-only-how-medium-treats-ai-written-stories-and-what-bloggers-should-do-about-it/",
+   "outlet": "The Good Men Project",
+   "published": "2026-12-29",
+   "summary": "Medium's AI content policy, updated December 2, 2026, defines AI-generated writing as content produced mostly by an AI program with little human editing, and requires clear labeling for AI-assisted work. Undisclosed AI-generated or AI-assisted stories are limited to Network Only distribution, and fully AI-generated writing cannot be placed behind the paywall. The piece advises writers to disclose AI assistance with a plain one-sentence label to protect reach and earnings."
+  },
+  {
+   "headline": "Ash Cole's 52-book year comes with an AI photo and bio",
+   "url": "https://digg.com/tech/iryzz7uy",
+   "outlet": "Digg",
+   "published": "2026-12-29",
+   "summary": "According to @omooretweets, Ash Cole published 52 books in 2026 and uses an AI-generated author photo and biography. The account says his most popular book, \"Day Trading for Beginners,\" averages 4.6 stars across 70 reviews — and alleges most of those reviews are AI-generated too."
+  },
+  {
+   "headline": "3 Truths That Reveal Why AI Cannot Replace You",
+   "url": "https://answersingenesis.org/technology/3-truths-that-reveal-why-ai-cannot-replace-you/",
+   "outlet": "Answers in Genesis",
+   "published": "2026-12-29",
+   "summary": "The rise of AI-produced novels, poems, music and research has driven labels like \"human-made\" and \"human-authored,\" and led the Cambridge Dictionary to pick \"human\" as its 2026 Word of the Year amid growing concern over AI slop. Writing from a faith perspective, the piece argues for a biblical view of human uniqueness and what sets people apart from chatbots. It frames the moment as a renewed appreciation for the human touch."
+  },
+  {
+   "headline": "Explainer: Why U.S. Big Tech's mass book-scanning spree is sounding alarms",
+   "url": "https://english.news.cn/20261229/4030af0c49714677b845452fb3f0ae66/c.html",
+   "outlet": "Xinhua",
+   "published": "2026-12-29",
+   "summary": "Disclosures of Meta's Project Vellum and Anthropic's Project Panama have renewed scrutiny of U.S. tech companies buying millions of printed books, slicing off their spines, and feeding the pages through scanners to harvest AI training data. The practice has alarmed librarians and scholars over cultural preservation, copyright, and public access, especially for rare or out-of-print works. Anthropic maintains none of its programs purchase and destroy rare or antiquarian books."
+  }
+ ]
+}
