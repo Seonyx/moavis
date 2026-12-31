@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-31",
+ "picks": [
+  {
+   "headline": "Govt sets AI guidelines for research proposals, keeps human review",
+   "url": "https://en.antaranews.com/news/452060/govt-sets-ai-guidelines-for-research-proposals-keeps-human-review",
+   "outlet": "Antara News",
+   "published": "2026-12-30",
+   "summary": "Indonesia's higher-education ministry has issued guidelines for generative AI in research proposals, banning AI from being listed as an author while keeping grant-selection decisions firmly in human hands. Non-substantive help — grammar, citation formatting, translation, and code debugging — stays permitted, and applicants must declare the AI models they used and their purpose, with penalties up to proposal rejection and funding termination."
+  },
+  {
+   "headline": "Kailum Graves AI Allegations Put Prizes Under Scrutiny",
+   "url": "https://www.remio.ai/articles/kailum-graves-ai-allegations-put-prizes-under-scrutiny",
+   "outlet": "Remio",
+   "published": "2026-12-30",
+   "summary": "Brisbane writer Kailum Graves faces disputed AI authorship allegations after winning at least eight literary awards in 2026; publishers and prize organizers are reviewing his work and some have withdrawn it, though he denies using generative AI. The piece frames the episode as a test of how institutions establish authorship when neither literary judgment nor automated detection settles the question alone."
+  },
+  {
+   "headline": "Kailum Graves faces AI allegations after award-winning literary debut",
+   "url": "https://www.dukagjini.com/en/2026/12/kailum-graves-allegations-award-winning-literary-debut/",
+   "outlet": "Dukagjini",
+   "published": "2026-12-30",
+   "summary": "Brisbane writer Kailum Graves, whose 2026 debut won at least eight literary awards, is accused of using generative AI in his poetry and prose — claims he denies. The Furphy Literary Award committee is reviewing its $15,000 win after a detector flagged the story as likely AI-generated, and Queensland journal Jacaranda withdrew two of his pieces after he declined to share drafts."
+  },
+  {
+   "headline": "Meta's 'Parchment Project' Sparks Copyright Dispute with Authors and Publishers",
+   "url": "https://www.kucoin.com/news/flash/meta-s-parchment-project-sparks-copyright-dispute-with-authors-and-publishers",
+   "outlet": "KuCoin",
+   "published": "2026-12-31",
+   "summary": "Court documents unsealed in U.S. AI copyright lawsuits reveal Meta launched \"Project Parchment\" in mid-2025, bulk-buying physical books, cutting off their spines, and scanning the pages for model training — about 2.39 million books purchased and 1.23 million scanned by late October 2025. Meta argues that purchasing books to disassemble and scan counts as fair use, while plaintiffs estimate the project cost roughly $1 billion."
+  },
+  {
+   "headline": "Anthropic Copyright Settlement: Author Alan Boyle Receives $1,101.78 After Duplicate Claim Delay",
+   "url": "https://windowsforum.com/news/anthropic-copyright-settlement-author-alan-boyle-receives-1-101-78-after-duplicate-claim-delay.459211/",
+   "outlet": "Windows Forum",
+   "published": "2026-12-30",
+   "summary": "In the Bartz v. Anthropic settlement over pirated books, author Alan Boyle's first-round check came to $1,101.78 after a duplicate-claim glitch delayed his payout and his publisher split the roughly $2,203.56-per-book figure 50/50. The piece maps how the $1.5 billion settlement figure shrinks per author, and notes similar claims-portal trouble reported by others including author Nancy Kress."
+  },
+  {
+   "headline": "An author's yearlong pursuit of a payout after Anthropic's AI piracy comes to an ambiguous ending",
+   "url": "https://www.geekwire.com/2026/anthropic-ai-piracy-payout/",
+   "outlet": "GeekWire",
+   "published": "2026-12-30",
+   "summary": "In his own first-person account, author Alan Boyle describes cashing an $1,101.78 check — his share of the $1.5 billion Bartz v. Anthropic settlement over pirated books used to train Claude, covering his 2009 book \"The Case for Pluto.\" More than 130,000 claims have been filed across nearly 450,000 books, and science-fiction author Nancy Kress, with more than a dozen novels on the list, calls the payout \"found money\" that still feels too small from a company of Anthropic's size."
+  },
+  {
+   "headline": "Meta's book scanning plans face scrutiny in AI copyright case",
+   "url": "https://pressinsider.com/technology/meta-book-scanning-project-vellum-kadrey-copyright/",
+   "outlet": "PRESS Insider",
+   "published": "2026-12-30",
+   "summary": "Authors suing Meta in Kadrey v. Meta Platforms argue in a 16 December motion that the company's bulk purchase and digitization of books for AI training goes beyond fair use. Unsealed documents describe \"Project Vellum\" — buying books in bulk, cutting off their spines, and running pages through high-speed scanners, with about 2.39 million books bought or ordered and 1.23 million scanned by October 2025."
+  },
+  {
+   "headline": "Innodata Meta Books — Tech Giant Linked to Korean Book Buying Spree for AI",
+   "url": "https://en.koreadaily.com/innodata-meta-books/",
+   "outlet": "Korea Daily",
+   "published": "2026-12-30",
+   "summary": "Reports link a tech giant, via data provider Innodata, to a bulk book-buying spree in South Korea to acquire books for AI training.",
+   "headline_only": true
+  },
+  {
+   "headline": "From Pink's biggest year to a banger Hamptons summer — Hollywood insiders give their 2027 predictions",
+   "url": "https://pagesix.com/2026/12/30/hollywood/from-pinks-biggest-year-to-a-banger-hamptons-summer-hollywood-insiders-give-their-2027-predictions/",
+   "outlet": "Page Six",
+   "published": "2026-12-30",
+   "summary": "Publishing insiders predict 2027 will bring a major AI author scandal, forecasting that publishers will lean more heavily on AI for audiobooks — and that an acclaimed debut novel will be upended by accusations of AI writing. The prediction follows 2026's high-profile case of a hot debut novel whose film-rights deal fizzled after questions arose over whether the author used AI."
+  },
+  {
+   "headline": "2026 Year in Review",
+   "url": "https://janefriedman.com/2026-year-in-review/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-30",
+   "summary": "In her 2026 year-in-review, Jane Friedman argues that AI's disruption of writing and publishing has only just begun, and that the copyright lawsuits — however necessary — are a distraction from the larger problem of writers using AI to produce work accepted by top publishers, contests, and journals. The core unresolved question, she writes, is provenance: how we establish proof that a piece of work is human-written."
+  },
+  {
+   "headline": "Academia's panic over AI slop is a conservative reaction",
+   "url": "https://theloop.ecpr.eu/academias-panic-over-ai-slop-is-a-conservative-reaction/",
+   "outlet": "The Loop (ECPR)",
+   "published": "2026-12-30",
+   "summary": "Christof Royer argues that academia's hunt for \"AI slop\" in essays, papers and peer reviews has become a conservative reflex that prizes style over substance. The panic, he writes, undermines academia's commitment to equality — since AI can help non-native English speakers produce clean academic prose — and blinds scholars to AI's potential to raise the bar."
+  },
+  {
+   "headline": "Jacaranda Journal Withdraws Two Stories Amid AI Allegations",
+   "url": "https://peradaban.id/en/jacaranda-journal-ai-allegations",
+   "outlet": "Oduu",
+   "published": "2026-12-30",
+   "summary": "The University of Queensland-based Jacaranda Journal withdrew two short stories by Brisbane writer Kailum Graves following AI allegations, while emphasizing it had not established definitive proof of AI generation. Publishers Euri Glenn and Dr Niamh Wood said Graves declined to share drafts and version history, and Graves denied the allegations, saying he wrote the stories himself and was stepping back from public engagement."
+  },
+  {
+   "headline": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
+   "url": "https://www.ncregister.com/features/mckeown-2026-favorite-story-of-the-year",
+   "outlet": "National Catholic Register",
+   "published": "2026-12-30",
+   "summary": "In a year-end reflection, the Register's reporter highlights coverage of the Church's response to AI, including how Catholic book publishers are distinguishing their human-created work amid an influx of AI-generated books into online marketplaces. The piece also profiles the emerging \"Catholic anti-AI movement\" — Catholics choosing to step back from generative AI on practical and spiritual grounds."
+  },
+  {
+   "headline": "Authors Guild Foundation Receives $4 Million Gift from MacKenzie Scott",
+   "url": "https://lunch.publishersmarketplace.com/2026/12/authors-guild-foundation-receives-4-million-gift-from-mackenzie-scott/",
+   "outlet": "Publishers Lunch",
+   "published": "2026-12-30",
+   "summary": "The Authors Guild Foundation announced a $4 million gift from MacKenzie Scott's Yield Giving, received \"at a critical juncture in the battle over the future of literature.\" The funds will back a capital campaign to bolster the Foundation's advocacy and programming and to \"expand public awareness of the enduring value of human-authored work,\" with CEO Mary Rasenberger noting resources are stretched as the organization's workload has exploded."
+  },
+  {
+   "headline": "Anthropic Copyright Settlement: Author Alan Boyle Receives $1,101.78 After Duplicate Claim Delay",
+   "url": "https://windowsforum.com/news/anthropic-copyright-settlement-author-alan-boyle-receives-1-101-78-after-duplicate-claim-delay.459211/latest",
+   "outlet": "Windows Forum",
+   "published": "2026-12-30",
+   "summary": "The same report on the Bartz v. Anthropic settlement payout for author Alan Boyle, whose $1,101.78 first-round check was delayed by a duplicate-claim glitch and split 50/50 with his publisher."
+  },
+  {
+   "headline": "Should you sign up with ClaimsHero?",
+   "url": "https://janefriedman.com/should-you-sign-up-with-claimshero/",
+   "outlet": "Jane Friedman",
+   "published": "2026-12-30",
+   "summary": "Now that the deadline has passed for authors to opt out of the Anthropic settlement, ClaimsHero is recruiting claimants for lawsuits against Meta and possibly others — a question Jane Friedman takes up in a paid-newsletter post on whether authors should sign up."
+  },
+  {
+   "headline": "Internal Meta Document Admits That AI Is a Huge Theft From Human Creatives",
+   "url": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
+   "outlet": "Futurism",
+   "published": "2026-12-30",
+   "summary": "Unsealed legal documents quote Meta employees acknowledging the company was \"disintermediating websites\" and driving traffic away from publishers, with a Microsoft director calling AI training \"an astonishing theft of unprecedented proportions.\" The Entrepreneur lawsuit accuses Meta of crawling about 715,000 of its web pages and using its published books to train Llama 4, while one internal backtest showed only 0.24% of Meta AI responses cited an external source."
+  },
+  {
+   "headline": "The spilled ink of 2026, from David Walliams to AI accusations",
+   "url": "https://www.firstpost.com/lifestyle/literary-scandals-2026-biggest-book-controversies-14069963.html",
+   "outlet": "Firstpost",
+   "published": "2026-12-30",
+   "summary": "A year-in-review of 2026's literary scandals, covering how AI accusations upended prize winners and debut authors — from Jamir Nazir's Commonwealth Short Story Prize win, cleared after a Pangram flag and review, to Hachette pulling Mia Ballard's \"Shy Girl,\" the Caine Prize's Simbarashe Kundizeza being cleared after scrutiny, and Roxane Gay defending The Rumpus against a detector-driven witch hunt."
+  },
+  {
+   "headline": "Brisbane writer's prize run under scrutiny over suspected AI use",
+   "url": "https://www.firstpost.com/lifestyle/brisbane-writers-prize-run-under-scrutiny-over-suspected-ai-use-14069889.html",
+   "outlet": "Firstpost",
+   "published": "2026-12-30",
+   "summary": "Brisbane writer Kailum Graves's run of 2026 literary prizes comes under scrutiny over suspected AI use, amid AI authorship allegations.",
+   "headline_only": true
+  }
+ ]
+}
