@@ -1,0 +1,135 @@
+{
+ "date": "2027-01-01",
+ "picks": [
+  {
+   "headline": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+   "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+   "outlet": "the Guardian",
+   "published": "2026-12-31",
+   "summary": "Keen readers are leaving Goodreads, an Amazon-owned app, for alternatives like StoryGraph and Fable. Florence New, a 22-year-old journalist, moved to StoryGraph, citing concerns over Amazon's impact on independent booksellers and its treatment of older Kindle devices. StoryGraph, founded by Nadia Odunayo in 2019, offers detailed review features and user analytics, while Fable focuses on book clubs and social reading communities."
+  },
+  {
+   "headline": "The Good Oil editor cites handwritten notes to defend award winner against AI-writing allegation",
+   "url": "https://superpowerdaily.com/posts/jacaranda-withdraws-two-works-while-saying-it-cannot-prove-ai-authorship",
+   "outlet": "Superpower Daily",
+   "published": "2026-12-31",
+   "summary": "The Good Oil editor Jane Favotto defended award winner Lauren Thomasse against an AI-authorship accusation, citing the writer's handwritten notes and her use of Grammarly for proofreading. Poet Aimee Perpetue Balthazar had claimed Pangram flagged the entry as 65% AI-generated, but that score is a detector result, not proof of authorship. The dispute illustrates how literary journals weigh detector scores against other evidence."
+  },
+  {
+   "headline": "AI Detector Flags Writer's Work at 65% After Grammarly Use Amid Kailum Graves Literary ...",
+   "url": "https://www.ibtimes.co.uk/australian-editor-defends-award-winner-ai-detector-1842140",
+   "outlet": "International Business Times UK",
+   "published": "2026-12-31",
+   "summary": "An AI detector reportedly classified 65% of an award-winning writer's work as AI-generated despite her editor citing handwritten notes and Grammarly-only proofreading. The piece also recaps the separate allegations against Brisbane writer Kailum Graves, who denies using AI and had two works withdrawn by Jacaranda Journal."
+  },
+  {
+   "headline": "Pangram Classifies a Text as 100% AI or 100% Human",
+   "url": "https://www.briefia.fr/en/article/pangram-classe-un-meme-texte-100-ia-puis-100-humain",
+   "outlet": "Brief AI",
+   "published": "2026-12-31",
+   "summary": "Tests on X showed Pangram flipping a text from 100% AI to 100% human after swapping a word that appeared twice, with other small edits also reversing its verdict. CEO Max Spero acknowledged the team doesn't fully understand how the detector works and said he is working to improve the human training corpus."
+  },
+  {
+   "headline": "'I Wrote My Stories Myself': Writer Behind AUD 15,000 Prize-Winning Story Denies AI Claims",
+   "url": "https://www.ndtvprofit.com/world/i-wrote-my-stories-myself-writer-behind-aud-15-000-prize-winning-story-denies-ai-claims-12535872",
+   "outlet": "NDTV Profit",
+   "published": "2026-12-31",
+   "summary": "Brisbane writer Kailum Graves denies using AI to write his AUD 15,000 prize-winning story.",
+   "headline_only": true
+  },
+  {
+   "headline": "Kailum Graves AI Allegations Lead to Story Removal",
+   "url": "https://www.remio.ai/articles/kailum-graves-ai-allegations-lead-to-story-removal",
+   "outlet": "Remio",
+   "published": "2026-12-31",
+   "summary": "Jacaranda Journal removed Kailum Graves's stories following AI-authorship allegations, and the Jane Austen Literacy Foundation confirmed he withdrew his winning entry, according to BBC reporting. Graves denies using AI, and the withdrawals establish an editorial consequence without proving how the stories were composed."
+  },
+  {
+   "headline": "Former Spotify chief economist warns Labor against mooted $350m AI copyright fund",
+   "url": "https://www.theaustralian.com.au/nation/former-spotify-chief-economist-warns-labor-against-mooted-350m-ai-copyright-fund/news-story/5448a592a7cafb8fa2f7aeaf1051822a",
+   "outlet": "The Australian",
+   "published": "2026-12-31",
+   "summary": "A former Spotify chief economist is warning Australia's Labor party against a proposed $350 million AI copyright fund.",
+   "headline_only": true
+  },
+  {
+   "headline": "The Web's Broken Bargain, in Google's Own Words. AI-RTZ #1317",
+   "url": "https://michaelparekh.substack.com/p/ai-the-webs-broken-bargain-in-googles",
+   "outlet": "michaelparekh.substack.com",
+   "published": "2026-12-31",
+   "summary": "A since-deleted Google Cloud blog post acknowledged that AI answer engines summarize pages directly and hand users a single answer, so far fewer people click through to source sites. The author frames it as the collapse of the open web's twenty-five-year bargain and explores what comes next for publisher business models."
+  },
+  {
+   "headline": "Pangram AI Detector: One Word Flips 100% AI to Human",
+   "url": "https://explainx.ai/blog/pangram-one-word-claude-chrome-flips-ai-detector-verdict-claimed-vs-verified-december-2026",
+   "outlet": "ExplainX",
+   "published": "2026-12-31",
+   "summary": "A reported public test showed Pangram flipping a post from \"100% AI\" to \"100% human\" after swapping two mentions of \"Claude\" for \"Chrome\". The post cautions that a single anecdote cannot establish how the detector works, and notes CEO Max Spero has called the tool a black box even to his own team."
+  },
+  {
+   "headline": "Judge Flagged for AI in 95 Opinions? What Princeton Found",
+   "url": "https://explainx.ai/blog/princeton-invisible-clerk-pangram-federal-court-opinions-ai-flagged-judge-95-claimed-vs-verified-december-2026",
+   "outlet": "ExplainX",
+   "published": "2026-12-31",
+   "summary": "Princeton researchers estimate about 2% of US court opinions filed in the first nine months of 2026 show signs of AI-assisted writing, with one unnamed judge flagged in all 95 opinions written from July to November. The findings rely on the Pangram detector, and the authors caution that a flag is not proof a judge used AI."
+  },
+  {
+   "headline": "Let people write with AI - by Noah Smith - Noahpinion",
+   "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+   "outlet": "Noahpinion",
+   "published": "2026-12-31",
+   "summary": "Noah Smith argues AI is already reshaping creative professions, including writing, where AI-generated work has begun winning literary prizes and getting flagged by detectors. He contends the literary community's response — attacking people who call out AI use rather than embracing or condemning it — leaves the field in a bind."
+  },
+  {
+   "headline": "Primex Media Services launches AI-powered PR platform Primex Pravaah",
+   "url": "https://indiantelevision.com/technology/primex-media-services-launches-ai-powered-pr-platform-primex-pravaah/",
+   "outlet": "Indian Television Dot Com",
+   "published": "2026-12-31",
+   "summary": "Primex Media Services has launched Primex Pravaah, an AI-enabled platform that bundles media buying, content workflows, publishing coordination, and payment reconciliation for PR agencies and publishers. AI is integrated for content writing and proofreading, with publisher routing and tracking slated for later phases."
+  },
+  {
+   "headline": "New Titles Rise, but Revenue and Operating Profit Fall: Publishing Industry's 'All Show, No Substance'",
+   "url": "https://www.news1.kr/en/national/1000024923",
+   "outlet": "English News1",
+   "published": "2026-12-31",
+   "summary": "A report finds the publishing industry's new titles are rising even as revenue and operating profit fall, a trend it characterizes as \"all show, no substance.\"",
+   "headline_only": true
+  },
+  {
+   "headline": "One word flips AI detector Pangram's verdict from 100 per cent AI to fully human",
+   "url": "https://www.arageek.com/en/one-word-flips-ai-detector-pangrams-verdict-from-100-per-cent-ai-to-fully-human",
+   "outlet": "Arageek",
+   "published": "2026-12-31",
+   "summary": "Pangram reached opposite conclusions about two versions of the same social media post, differing only by a single word used twice, in a test shared on X. Replacing \"Claude\" with \"Chrome\" flipped the verdict from 100% AI to 100% human, and other small edits, including a deleted comma, also reversed the outcome."
+  },
+  {
+   "headline": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "outlet": "The Decoder",
+   "published": "2026-12-31",
+   "summary": "The Decoder reports on the X test showing Pangram flipping its verdict from 100% AI to 100% human when \"Claude\" was replaced with \"Chrome\", with other small edits doing the same. The piece notes CEO Max Spero has acknowledged Pangram is a black box even to his own team and is working on improvements."
+  },
+  {
+   "headline": "Debate Sparks Amidst AI Allegations Against Australian Writer's Debut Year Success",
+   "url": "https://ground.news/article/australian-author-who-has-won-multiple-literary-prizes-accused-of-using-ai-to-generate-entire-output",
+   "outlet": "Ground News",
+   "published": "2026-12-31",
+   "summary": "An Australian author who has won multiple literary prizes is accused of using AI to generate his entire output.",
+   "headline_only": true
+  },
+  {
+   "headline": "Science & Tech: AI actors and writers not eligible for Oscar",
+   "url": "https://www.newvision.co.ug/category/science/ai-actors-and-writers-not-eligible-for-oscars-NV_232909_122026",
+   "outlet": "New Vision",
+   "published": "2026-12-31",
+   "summary": "The Academy of Motion Picture Arts and Sciences has ruled that AI-created actors will not be eligible for Oscars, and that screenplays in the Writing categories must be human-authored. The crackdown requires demonstrably human performers and penmanship rather than AI avatars or chatbots."
+  },
+  {
+   "headline": "From the Furphy to the Goncourt: Major literary AI scandals plagued 2026",
+   "url": "https://indianexpress.com/article/books-and-literature/from-the-furphy-to-the-goncourt-major-literary-ai-scandals-plagued-2026-11028614/",
+   "outlet": "The Indian Express",
+   "published": "2026-12-31",
+   "summary": "A year-end roundup of 2026's literary AI scandals, from Kailum Graves's Furphy Award allegations and Jacaranda Journal withdrawals to controversies at the Commonwealth Short Story Prize, the Prix Goncourt, and the Caine Prize. The piece traces how internet sleuths and Pangram scores challenged the authorship of several award-winning works."
+  }
+ ]
+}

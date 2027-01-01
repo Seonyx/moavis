@@ -1,0 +1,19 @@
+{
+ "date": "2027-01-01",
+ "videos": [
+  {
+   "title": "If an expert can't write, should they be allowed to use AI?",
+   "transcript": [
+    "Noah Smith says yes, and he writes his own blog by hand. Plenty of experts can't explain their subject on the page. Ban the help, and we lose what they know.",
+    "He does have a limit. A person has to bring the ideas and the editing. He thinks we may settle on a cutoff, maybe ninety percent AI.",
+    "I write with AI, and that's where he loses me. A percentage can't tell you if anyone checked the facts. I'd ask who checked it, and whether they'll sign their name to it.",
+    "Follow for more daily AI writing news."
+   ],
+   "video": "https://media.moavis.nexus/2027-01-01-noah-b25d3d70.mp4",
+   "poster": "https://media.moavis.nexus/2027-01-01-noah-74a37e10.jpg",
+   "width": 720,
+   "height": 1280,
+   "seconds": 30
+  }
+ ]
+}
