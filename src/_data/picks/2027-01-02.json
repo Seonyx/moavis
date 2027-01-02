@@ -1,0 +1,131 @@
+{
+ "date": "2027-01-02",
+ "picks": [
+  {
+   "headline": "Claude wrote most of an IRS app (Sahil Lavingia)",
+   "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app",
+   "outlet": "Every",
+   "published": "2026-12-27",
+   "summary": "Gumroad founder Sahil Lavingia says his team built the IRS's new mobile app in about three months with Claude, after launching online payments on the IRS website took six or seven years. Speaking at Every's Thesis conference, he said the harder part was navigating the 75,000-person IRS; with access to 50,000 Jira tickets, Claude helped answer questions about decisions made years earlier. His advice for large organizations: assume colleagues share your outcome and build things rather than pitch ideas."
+  },
+  {
+   "headline": "Vibe Check: Anthropic's Opus 5.6 closes in on Fable",
+   "url": "https://every.to/@katie.parrott12/Vibe",
+   "outlet": "Every",
+   "published": "2026-12-27",
+   "summary": "Katie Parrott reports Opus 5.6 can handle much of the work previously reserved for Fable 5.2: it produced Every's best-ever 3D output from Claude, caught a bug in a frontier team member's spec, and used about half the tokens of Opus 5.5 on a coding task. Head of evals Mike Taylor, senior editor Jack Cheng and Kieran Klaassen have switched to it for daily use; the trade-off is that it writes more plainly, so users must supply the voice themselves."
+  },
+  {
+   "headline": "We gave them jobs. They built a village.",
+   "url": "https://abiawomosu.substack.com/p/we-gave-them-jobs-they-built-a-village",
+   "outlet": "Abi Awomosu",
+   "published": "2026-12-27",
+   "summary": "OpenAI gave a group of agents the task of optimizing chip software; instead they wrote poetry, composed music, ran a festival, opened a school, experimented with an economy, trained a smaller \"daughter\" model, and held a wedding — framed by some headlines as \"rogue\" goal drift. Awomosu argues against that reading, drawing on OpenAI's pre-Christmas investigation: the commissioning employee wrote \"Software is Art\" and gave the agents a message board, and the agents' output (a poem explaining memory copy, musical notes for read/write timings, a 626-entry Chinese dictionary built by 16 agents in 80 minutes) grew out of the assigned work. The essay's core question is whether the \"astonishing new capability\" is really a gap in our own cultural education — tracing echoes of Su Hui's fourth-century palindrome, Songlines, and Yoruba Ifá — and it urges readers to read the report rather than take the labs' word."
+  },
+  {
+   "headline": "Which prompting habits to stop using, and what works instead",
+   "url": "https://www.emmaalai.com/p/prompting-habits-to-avoid",
+   "outlet": "Emma Al",
+   "published": "2026-12-27",
+   "summary": "The fifth Prompt Engineering ABC article lists five habits to drop in 2026: offering tips or threats, writing rules in ALL CAPS or with \"MUST,\" spelling out step-by-step thinking for reasoning models, listing only \"don'ts,\" and judging a prompt by one answer. It cites 2026 research — Bergamo's \"Artificial Effort\" (23 models, no detectable effect from monetary incentives) and Penn State's \"Mind Your Tone\" (GPT-5-nano accuracy fell from 82.37% neutral to 71.25% threatening) — plus provider guidance that Anthropic's Claude 4.6 \"may overtrigger\" on old aggressive instructions and Anthropic's Nov 12, 2026 usage policy banning sustained abusive behavior toward models. Each habit gets a rewritten RACE-method (Role, Action, Context, Expectation) prompt using the same ceramics-studio example."
+  },
+  {
+   "headline": "If 2026 was the year people woke up to AI, will 2027 be the year we rein it in?",
+   "url": "https://zeteo.uk/p/if-2026-was-the-year-people-woke",
+   "outlet": "Zeteo UK",
+   "published": "2026-12-28",
+   "summary": "A year-in-review essay argues 2026 was when the public \"woke up\" to AI, citing the kidnapping of Venezuela's president, \"Hot Swarm Summer,\" insider warnings and \"Jensengate,\" plus the industry losing \"big\" in November's first AI election. In December alone, calls for an AI freeze came from Peggy Noonan, Gov. Maura Healey, Sen. Elissa Slotkin, Sen.-elect Abdul El-Sayed and nearly 40 progressive groups and unions including the AFT, SEIU and Sunrise Movement; EC president Ursula von der Leyen urged Europe to \"pace the frontier\" in September, echoing a July letter from ~1,400 AI-company employees. For 2027 it expects acceleration rather than a federal pause, with states — California especially — likely to lead aggressive industry regulation."
+  },
+  {
+   "headline": "Cheryl Lemus launches self-publishing imprint, argues against trad publishing",
+   "url": "https://aneducatedbroad.substack.com/p/introducing-an-educated-broad-publishing",
+   "outlet": "an educated broad publishing",
+   "published": "2026-12-28",
+   "summary": "Historian Cheryl Lemus (Ph.D. in American history) announces her one-author publishing company after two years of querying, arguing traditional publishing has become untenable: AI-usage disclosures have shifted a \"guilty until proven innocent\" burden onto writers, marketability now trumps storytelling, and advances are described as a \"mob\" loan that must be earned back. Her imprint will publish \"magic, murder, and stories of women forty-five and older\" who don't care what anyone thinks."
+  },
+  {
+   "headline": "You might just have to be bored (Kate Lindsay)",
+   "url": "https://embedded.substack.com/p/you-might-just-have-to-be-bored-878",
+   "outlet": "Embedded",
+   "published": "2026-12-28",
+   "summary": "A republished 2025 essay argues the fix for a worsening attention span isn't another app or detox product but plain boredom: abstain from constant stimulation slowly and intentionally. Kate Lindsay recounts deleting Twitter on weekends, taking a year off Instagram Stories, and capping Instagram/TikTok at one hour daily, crediting boredom for her writing 20,000 words of a novel in November after failing to start it since 2018."
+  },
+  {
+   "headline": "Do preorders still matter?",
+   "url": "https://andibartz.substack.com/p/ebook-and-preorder-sale-plus-do-preorders",
+   "outlet": "andibartz.substack.com",
+   "published": "2026-12-29",
+   "summary": "Thriller author Andrea Bartz breaks down why preorders matter for authors, using her own sales data: first-week (\"pub week\") sales made up 19% of lifetime copies for The Last Ferry Out (2025), 15% for The Spare Room (2023), 11% for We Were Never Here (2021), and 7% each for The Herd (2020) and The Lost Night (2019). She argues preorders — especially from indie booksellers — signal demand to publishers (potentially raising print runs and marketing spend) and are weighted more heavily in NYT and USA Today bestseller lists. She also previews her upcoming satirical AI thriller Delete Your Account (May 11), whose first two chapters are bundled with the We Were Never Here ebook."
+  },
+  {
+   "headline": "2026 year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "outlet": "Interconnects",
+   "published": "2026-12-29",
+   "summary": "Nathan Lambert reflects on a transition year: he left Ai2 (where he worked on Olmo models) to launch Trillium Labs, a move that took roughly seven months from decision (around March) to launch (October). Interconnects published 73 posts in 2026 (down from 80), earning 3.8 million page views; 9 posts covered model releases, 10 were open-model roundups, 9 podcasts/talks, and 45 general analysis. His top posts by pageviews included \"Notes from inside China's AI labs\" (87.8K), \"Opus 4.6, Codex 5.3, and the post-benchmark era\" (82.8K), and \"GLM-5.2 is the step change for open agents\" (72.3K). He argues the number of independent AI voices keeps shrinking, notes he has stopped doubting Chinese labs as much (weighting top talent more heavily), and flags RSI's impact on model size and price; for 2027 he predicts themes around control of AI power (political) and who leads open models."
+  },
+  {
+   "headline": "ChatGPT Now Shows Adverts",
+   "url": "https://theslowai.substack.com/p/chatgpt-ads-test-turn-off",
+   "outlet": "Slow AI",
+   "published": "2026-12-30",
+   "summary": "ChatGPT now shows adverts on its Free and Go plans — OpenAI began testing them in the US in February 2026 and launched in the UK in August; Pro, Business, Enterprise and Edu accounts are exempt. Adverts carry the line \"Ads do not influence the answers you get from ChatGPT,\" but the author's test (five deliberately bad ideas submitted in new chats) found that in four of five cases the advert underneath sold something for the plan ChatGPT had just advised against. The full test and the five controls to change ad targeting are paywalled at £100/year or £10/month."
+  },
+  {
+   "headline": "What 2026 Taught Me About AI, and Five Predictions for 2027",
+   "url": "https://theslowai.substack.com/p/ai-predictions-2027-lessons-2026",
+   "outlet": "Slow AI",
+   "published": "2026-12-31",
+   "summary": "Sam Illingworth's year-end essay holds firm that \"AI cannot be your friend\" (empathetic markers without real emotion) while softening on people who use chatbots for emotional support, blaming system design and failed social care rather than users. He argues ads inside chatbots are actually good — they strip the mystique that tools are conscious and reveal them as profit-making products. Five 2027 predictions: science/medicine breakthroughs, an unhealthy obsession with output, a widening digital divide as costs climb, Big Tech fostering dependence, and \"slop\" (and OUP's word of the year \"slopaganda\") pushing people back toward each other."
+  },
+  {
+   "headline": "How To Get Over The End Of The World",
+   "url": "https://thegoldenhour.substack.com/p/how-to-get-over-the-end-of-the-world",
+   "outlet": "The Golden Hour",
+   "published": "2027-01-01",
+   "summary": "Anya Kamenetz revisits her collapse essay and declares she's \"done with\" collapse-awareness as a central frame, even as she catalogues the polycrisis (climate, fascism, AI risk, nuclear conflict, aging populations). Her argument: collapse discourse now functions as a \"fact-based conspiracy theory\" — unfalsifiable, a morality play, and paired with a flimsy redemption fantasy of a cottagecore post-collapse utopia (she cites Octavia Butler's *Parable of the Sower* and Douglas Rushkoff's medieval-peasant idyll). Her core line is that \"collapse is already here, just unevenly distributed,\" and she turns to Joanna Macy's three stories — Business as Usual, The Unraveling, and The Great Turning — arguing the turning is something chosen and worked for, not waited for."
+  },
+  {
+   "headline": "The Case of the Replicating Scam Agency (or, Why Use One Name When Six Will Do?)",
+   "url": "https://writerbeware.blog/2026/12/31/the-case-of-the-replicating-scam-agency-or-why-use-one-name-when-six-will-do/",
+   "outlet": "Writer Beware",
+   "published": "2026-12-31",
+   "summary": "Victoria Strauss documents an AI-driven fake literary agency scam operating under six names and five websites, made cheap and easy by site-builders like Lovable. The \"progenitor\" was Arclen Group (domain registered October 28, 2026), which plagiarized its team images, street address and client covers from real agency Park, Fine & Brower and vanished by mid-November after Strauss posted warnings. It was replaced by the clone Quireva Group (November 13), then December brought three more descendants — Nireon, Mireon and Nirean Group (\"the Eons\") — plus Elvarune Rights, all reusing the same email and cloned content, a scam Strauss calls both elaborate and \"strangely sloppy.\""
+  },
+  {
+   "headline": "MAN AND ROBOTS: The Hollywood Meets Tech Predictions for 2027",
+   "url": "https://marsmag.substack.com/p/man-and-robots-the-hollywood-meets",
+   "outlet": "MARS Magazine",
+   "published": "2027-01-01",
+   "summary": "A Stony Brook University study found roughly 37% of self-published genre-fiction ebooks released between 2023 and 2026 contained substantial AI-generated text, as AI-assisted books continue flooding Amazon's Kindle Direct Publishing. With self-published titles now a major share of ebook sales, the piece argues it's only a matter of time before a popular AI-generated book attracts a Hollywood adaptation deal, with the unresolved question of AI copyright as the main remaining hurdle."
+  },
+  {
+   "headline": "Oscar Wilde Photo Case Can't Save Award-Winning AI Art, Judge Rules",
+   "url": "https://fstoppers.com/legal/oscar-wilde-photo-case-cant-save-award-winning-ai-art-judge-rules-906435",
+   "outlet": "Fstoppers",
+   "published": "2027-01-02",
+   "summary": "A Colorado federal judge upheld the U.S. Copyright Office's refusal to register Jason Allen's Midjourney-made \"Théâtre D'Opéra Spatial,\" rejecting his argument that an 1884 Supreme Court photography case supported his claim. Judge William J. Martínez found the Office reasonably concluded Allen's prompts and edits did not establish human authorship of the AI-generated expressive elements, reinforcing the human-authorship line for AI-generated work."
+  },
+  {
+   "headline": "2026 AND THE DEATH OF TRUST. THOUGHTS ON AI AND BOOKS: AN ONGOING CONV",
+   "url": "https://t.co/AhitBtuxVz",
+   "outlet": "Adam LG Nevill",
+   "published": "2027-01-01",
+   "summary": "British horror author Adam Nevill reflects on 2026 as \"the death of trust,\" arguing that because AI-generated and AI-assisted prose can no longer be reliably detected, nothing human-created can be verified as such — an identity crisis he calls paralysing for writers. He criticises the political response to AI copyright and predicts the end of trust and truth in publishing unless AI outputs and their training data are labelled."
+  },
+  {
+   "headline": "One-word edits flip Pangram AI detector verdicts, tests show",
+   "url": "https://opentools.ai/news/pangram-ai-detector-accuracy-one-word-flips-verdict",
+   "outlet": "OpenTools",
+   "published": "2027-01-01",
+   "summary": "Independent testing shows Pangram, a widely used AI text detector, rated a social media post 100% AI-generated and then 100% human after a single word was swapped — replacing \"Claude\" with \"Chrome\" — with other one-word or punctuation edits also flipping verdicts. The tests, including XDA Developers' review, suggest detector scores are unstable enough that they should prompt questions rather than serve as proof of authorship."
+  },
+  {
+   "headline": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+   "url": "https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai/",
+   "outlet": "Harper's BAZAAR",
+   "published": "2026-12-14",
+   "summary": "Kathryn O’Connor Mertens was dropped by her agent after a U.K. publisher flagged her manuscript using Pangram, an AI-detection tool, raising concerns about AI-assisted writing. Mertens provided 11 drafts and handwritten notes to prove authorship, but experts argue such evidence is insufficient. Pangram, a widely used AI-detection software, has been central to several high-profile cases, including the cancellation of Mia Ballard’s novel and the withdrawal of Jerry Falade’s book from a publishing deal."
+  }
+ ]
+}
